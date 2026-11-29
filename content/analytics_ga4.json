@@ -1,11 +1,7 @@
 {
- "generated_at": "2026-11-28",
+ "generated_at": "2026-11-29",
  "period_days": 30,
  "visitors_daily": [
-  {
-   "date": "2026-10-29",
-   "users": 11
-  },
   {
    "date": "2026-10-30",
    "users": 1
@@ -101,12 +97,16 @@
   {
    "date": "2026-11-27",
    "users": 1
+  },
+  {
+   "date": "2026-11-28",
+   "users": 1
   }
  ],
  "channels": [
   {
    "name": "Direct",
-   "sessions": 62
+   "sessions": 45
   },
   {
    "name": "Organic Search",
@@ -171,15 +171,15 @@
    "views": 2
   },
   {
-   "path": "/makale/akvaryum-kurulumu-baslangic-seti/",
-   "slug": "akvaryum-kurulumu-baslangic-seti",
-   "title": "Akvaryum Kurulumu: Tetra Starter Line 54 L Seti",
-   "views": 2
-  },
-  {
    "path": "/makale/bonsai-baslangic-seti-ilk-alinacaklar-2026/",
    "slug": "bonsai-baslangic-seti-ilk-alinacaklar-2026",
    "title": "bonsai-baslangic-seti-ilk-alinacaklar-2026",
+   "views": 2
+  },
+  {
+   "path": "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w46/",
+   "slug": "bu-haftanin-en-cok-satan-kitaplari-2026-w46",
+   "title": "Bu Haftanın En Çok Satan 3 Kitabı (9 Kasım 2026)",
    "views": 2
   }
  ]
