@@ -1,15 +1,7 @@
 {
- "generated_at": "2026-11-30",
+ "generated_at": "2026-12-01",
  "period_days": 30,
  "visitors_daily": [
-  {
-   "date": "2026-10-31",
-   "users": 1
-  },
-  {
-   "date": "2026-11-01",
-   "users": 1
-  },
   {
    "date": "2026-11-02",
    "users": 2
@@ -106,11 +98,11 @@
  "channels": [
   {
    "name": "Organic Search",
-   "sessions": 46
+   "sessions": 43
   },
   {
    "name": "Direct",
-   "sessions": 37
+   "sessions": 21
   },
   {
    "name": "AI Assistant",
@@ -129,33 +121,9 @@
    "views": 6
   },
   {
-   "path": "/makale/en-iyi-lego-setleri-yetiskin-icin-bonsai-sukulent-ve-speed-champions/",
-   "slug": "en-iyi-lego-setleri-yetiskin-icin-bonsai-sukulent-ve-speed-champions",
-   "title": "en-iyi-lego-setleri-yetiskin-icin-bonsai-sukulent-ve-speed-champions",
-   "views": 4
-  },
-  {
-   "path": "/makale/deri-isciligi-baslangic-seti-ilk-alinacaklar-2026/",
-   "slug": "deri-isciligi-baslangic-seti-ilk-alinacaklar-2026",
-   "title": "Deri İşçiliği Başlangıç Seti: İlk Alınacaklar (2026)",
-   "views": 3
-  },
-  {
    "path": "/makale/gitar-nasil-tutulur/",
    "slug": "gitar-nasil-tutulur",
    "title": "gitar-nasil-tutulur",
-   "views": 3
-  },
-  {
-   "path": "/makale/kopek-bakimi-baslangic-seti-ilk-alinacaklar-2026/",
-   "slug": "kopek-bakimi-baslangic-seti-ilk-alinacaklar-2026",
-   "title": "Köpek Bakımı Başlangıç Seti: İlk Alınacaklar (2026)",
-   "views": 3
-  },
-  {
-   "path": "/makale/lego-model-araba/",
-   "slug": "lego-model-araba",
-   "title": "lego-model-araba",
    "views": 3
   },
   {
@@ -171,15 +139,39 @@
    "views": 2
   },
   {
-   "path": "/makale/bonsai-baslangic-seti-ilk-alinacaklar-2026/",
-   "slug": "bonsai-baslangic-seti-ilk-alinacaklar-2026",
-   "title": "bonsai-baslangic-seti-ilk-alinacaklar-2026",
-   "views": 2
-  },
-  {
    "path": "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w46/",
    "slug": "bu-haftanin-en-cok-satan-kitaplari-2026-w46",
    "title": "Bu Haftanın En Çok Satan 3 Kitabı (9 Kasım 2026)",
+   "views": 2
+  },
+  {
+   "path": "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w47/",
+   "slug": "bu-haftanin-en-cok-satan-kitaplari-2026-w47",
+   "title": "Bu Haftanın En Çok Satan 3 Kitabı (16 Kasım 2026)",
+   "views": 2
+  },
+  {
+   "path": "/makale/deri-isciligi-baslangic-seti-ilk-alinacaklar-2026/",
+   "slug": "deri-isciligi-baslangic-seti-ilk-alinacaklar-2026",
+   "title": "Deri İşçiliği Başlangıç Seti: İlk Alınacaklar (2026)",
+   "views": 2
+  },
+  {
+   "path": "/makale/emekliler-icin-hobiler/",
+   "slug": "emekliler-icin-hobiler",
+   "title": "Emekliler ve Yaşlılar İçin 20 Hobi: Zihni ve Bedeni Aktif Tutan Fikirler",
+   "views": 2
+  },
+  {
+   "path": "/makale/lego-model-araba/",
+   "slug": "lego-model-araba",
+   "title": "lego-model-araba",
+   "views": 2
+  },
+  {
+   "path": "/makale/lego-model-baslangic-seti-ilk-alinacaklar-2026/",
+   "slug": "lego-model-baslangic-seti-ilk-alinacaklar-2026",
+   "title": "LEGO & Model Başlangıç Seti: İlk Alınacaklar (2026)",
    "views": 2
   }
  ]
