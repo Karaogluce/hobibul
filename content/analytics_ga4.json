@@ -1,11 +1,7 @@
 {
- "generated_at": "2026-12-01",
+ "generated_at": "2026-12-03",
  "period_days": 30,
  "visitors_daily": [
-  {
-   "date": "2026-11-02",
-   "users": 2
-  },
   {
    "date": "2026-11-03",
    "users": 2
@@ -98,11 +94,11 @@
  "channels": [
   {
    "name": "Organic Search",
-   "sessions": 43
+   "sessions": 38
   },
   {
    "name": "Direct",
-   "sessions": 21
+   "sessions": 20
   },
   {
    "name": "AI Assistant",
@@ -121,21 +117,9 @@
    "views": 6
   },
   {
-   "path": "/makale/gitar-nasil-tutulur/",
-   "slug": "gitar-nasil-tutulur",
-   "title": "gitar-nasil-tutulur",
-   "views": 3
-  },
-  {
    "path": "/makale/aile-kutu-oyunlari/",
    "slug": "aile-kutu-oyunlari",
    "title": "Aile Kutu Oyunları: Türkiye'de Çocuklu Masaya Uyanlar",
-   "views": 2
-  },
-  {
-   "path": "/makale/akvaryum-ekipmani-secimi-tank-filtre-isitici/",
-   "slug": "akvaryum-ekipmani-secimi-tank-filtre-isitici",
-   "title": "Akvaryum Ekipmanı Seçimi: Tank, Filtre, Isıtıcı ve Hava Pompası",
    "views": 2
   },
   {
@@ -148,12 +132,6 @@
    "path": "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w47/",
    "slug": "bu-haftanin-en-cok-satan-kitaplari-2026-w47",
    "title": "Bu Haftanın En Çok Satan 3 Kitabı (16 Kasım 2026)",
-   "views": 2
-  },
-  {
-   "path": "/makale/deri-isciligi-baslangic-seti-ilk-alinacaklar-2026/",
-   "slug": "deri-isciligi-baslangic-seti-ilk-alinacaklar-2026",
-   "title": "Deri İşçiliği Başlangıç Seti: İlk Alınacaklar (2026)",
    "views": 2
   },
   {
@@ -173,6 +151,24 @@
    "slug": "lego-model-baslangic-seti-ilk-alinacaklar-2026",
    "title": "LEGO & Model Başlangıç Seti: İlk Alınacaklar (2026)",
    "views": 2
+  },
+  {
+   "path": "/makale/mikroskopta-preparat-hazirlarken-hava-kabarcigindan-kacinma/",
+   "slug": "mikroskopta-preparat-hazirlarken-hava-kabarcigindan-kacinma",
+   "title": "Mikroskopta Preparat Hazırlarken Hava Kabarcığından Kaçınma",
+   "views": 2
+  },
+  {
+   "path": "/makale/punch-nakisi-nasil-yapilir-baslangic-seti/",
+   "slug": "punch-nakisi-nasil-yapilir-baslangic-seti",
+   "title": "Punch Nakışı Nasıl Yapılır? Başlangıç Seti ve İlk Proje Rehberi",
+   "views": 2
+  },
+  {
+   "path": "/makale/bonsai-icin-yeni-baslayanlar-rehberi-ilk-alinacak-ekipmanlar/",
+   "slug": "bonsai-icin-yeni-baslayanlar-rehberi-ilk-alinacak-ekipmanlar",
+   "title": "Bonsai İçin Yeni Başlayanlar Rehberi: İlk Alınacak Ekipmanlar",
+   "views": 1
   }
  ]
 }
