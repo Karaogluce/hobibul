@@ -1,11 +1,7 @@
 {
- "generated_at": "2026-12-03",
+ "generated_at": "2026-12-04",
  "period_days": 30,
  "visitors_daily": [
-  {
-   "date": "2026-11-03",
-   "users": 2
-  },
   {
    "date": "2026-11-04",
    "users": 2
@@ -94,11 +90,11 @@
  "channels": [
   {
    "name": "Organic Search",
-   "sessions": 38
+   "sessions": 34
   },
   {
    "name": "Direct",
-   "sessions": 20
+   "sessions": 18
   },
   {
    "name": "AI Assistant",
@@ -141,12 +137,6 @@
    "views": 2
   },
   {
-   "path": "/makale/lego-model-araba/",
-   "slug": "lego-model-araba",
-   "title": "lego-model-araba",
-   "views": 2
-  },
-  {
    "path": "/makale/lego-model-baslangic-seti-ilk-alinacaklar-2026/",
    "slug": "lego-model-baslangic-seti-ilk-alinacaklar-2026",
    "title": "LEGO & Model Başlangıç Seti: İlk Alınacaklar (2026)",
@@ -168,6 +158,12 @@
    "path": "/makale/bonsai-icin-yeni-baslayanlar-rehberi-ilk-alinacak-ekipmanlar/",
    "slug": "bonsai-icin-yeni-baslayanlar-rehberi-ilk-alinacak-ekipmanlar",
    "title": "Bonsai İçin Yeni Başlayanlar Rehberi: İlk Alınacak Ekipmanlar",
+   "views": 1
+  },
+  {
+   "path": "/makale/deri-isciligi-baslangic-seti-ilk-alinacaklar-2026/",
+   "slug": "deri-isciligi-baslangic-seti-ilk-alinacaklar-2026",
+   "title": "Deri İşçiliği Başlangıç Seti: İlk Alınacaklar (2026)",
    "views": 1
   }
  ]
