@@ -1,11 +1,7 @@
 {
- "generated_at": "2026-12-04",
+ "generated_at": "2026-12-05",
  "period_days": 30,
  "visitors_daily": [
-  {
-   "date": "2026-11-04",
-   "users": 2
-  },
   {
    "date": "2026-11-05",
    "users": 2
@@ -85,6 +81,10 @@
   {
    "date": "2026-11-30",
    "users": 1
+  },
+  {
+   "date": "2026-12-04",
+   "users": 1
   }
  ],
  "channels": [
@@ -94,15 +94,11 @@
   },
   {
    "name": "Direct",
-   "sessions": 18
+   "sessions": 13
   },
   {
    "name": "AI Assistant",
    "sessions": 4
-  },
-  {
-   "name": "Unassigned",
-   "sessions": 1
   }
  ],
  "top_pages": [
@@ -110,7 +106,7 @@
    "path": "/makale/2-kisilik-kutu-oyunlari/",
    "slug": "2-kisilik-kutu-oyunlari",
    "title": "2 Kişilik Kutu Oyunları: Türkiye'de Satılan Kutular",
-   "views": 6
+   "views": 3
   },
   {
    "path": "/makale/aile-kutu-oyunlari/",
