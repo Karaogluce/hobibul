@@ -1,11 +1,7 @@
 {
- "generated_at": "2026-12-06",
+ "generated_at": "2026-12-07",
  "period_days": 30,
  "visitors_daily": [
-  {
-   "date": "2026-11-06",
-   "users": 2
-  },
   {
    "date": "2026-11-07",
    "users": 4
@@ -81,6 +77,10 @@
   {
    "date": "2026-12-04",
    "users": 1
+  },
+  {
+   "date": "2026-12-07",
+   "users": 1
   }
  ],
  "channels": [
@@ -90,7 +90,7 @@
   },
   {
    "name": "Direct",
-   "sessions": 9
+   "sessions": 8
   },
   {
    "name": "AI Assistant",
