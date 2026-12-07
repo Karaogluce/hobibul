@@ -1,11 +1,11 @@
 {
  "tanim": "govde_gelen, başka bir makalenin gövdesinden gelen benzersiz iç linktir. Üst menü, altbilgi ve ekmek kırıntısı bu sayıda yoktur. yetim: yayındaki makale ya da içinde makalesi olan kategori sayfası, govde_gelen 0 veya 1 ise. Makalesi olmayan kategori sayfası menüden ulaşılır; alakasız gövde linki eklenmez ve makalesiz listesindedir. toplam_gelen, üretilmiş HTML içindeki diğer sayfalardan gelen benzersiz linktir. tik, ana sayfadan tıklama derinliğidir. gsc_oncelik, analytics_gsc.json içinde ortalama pozisyonu 8-20 olan sorguya denk sayfadır; dosya yoksa veya ok değilse boş kalır.",
  "ozet": {
-  "makale": 96,
+  "makale": 100,
   "kategori": 82,
-  "yetim_makale": 50,
+  "yetim_makale": 53,
   "yetim_kategori": 19,
-  "yetim": 69,
+  "yetim": 72,
   "makalesiz_kategori": 33,
   "sitemap_linksiz": [],
   "uc_tik_disi": [],
@@ -45,7 +45,7 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
    "govde_gelen": 0,
-   "toplam_gelen": 6,
+   "toplam_gelen": 7,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -57,8 +57,20 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
    "govde_gelen": 0,
-   "toplam_gelen": 5,
+   "toplam_gelen": 6,
    "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
+   "yol": "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w50/",
+   "tur": "makale",
+   "baslik": "Bu Haftanın En Çok Satan 3 Kitabı (7 Aralık 2026)",
+   "kategori": "yazi-edebiyat",
+   "alt_kategori": "okuma",
+   "govde_gelen": 0,
+   "toplam_gelen": 194,
+   "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -93,7 +105,7 @@
    "kategori": "bahce-bitki",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 5,
+   "toplam_gelen": 2,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -105,7 +117,7 @@
    "kategori": "bahce-bitki",
    "alt_kategori": "bahcecilik",
    "govde_gelen": 0,
-   "toplam_gelen": 9,
+   "toplam_gelen": 10,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -117,7 +129,19 @@
    "kategori": "bahce-bitki",
    "alt_kategori": "bahcecilik",
    "govde_gelen": 0,
-   "toplam_gelen": 190,
+   "toplam_gelen": 194,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
+   "yol": "/makale/en-cok-satan-bahce-alet-2026-w50/",
+   "tur": "makale",
+   "baslik": "Bu Haftanın En Çok Satan 3 Bahçe Aleti Ürünü (7 Aralık 2026)",
+   "kategori": "bahce-bitki",
+   "alt_kategori": "bahcecilik",
+   "govde_gelen": 0,
+   "toplam_gelen": 194,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -129,7 +153,7 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
-   "toplam_gelen": 6,
+   "toplam_gelen": 3,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -153,8 +177,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
-   "toplam_gelen": 190,
-   "tik": 1,
+   "toplam_gelen": 10,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -165,7 +189,19 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
-   "toplam_gelen": 190,
+   "toplam_gelen": 194,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
+   "yol": "/makale/en-cok-satan-el-isi-2026-w50/",
+   "tur": "makale",
+   "baslik": "Bu Haftanın En Çok Satan 3 Sanat ve El İşi Ürünü (7 Aralık 2026)",
+   "kategori": "el-sanatlari",
+   "alt_kategori": "resim-boyama",
+   "govde_gelen": 0,
+   "toplam_gelen": 194,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -189,7 +225,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 0,
-   "toplam_gelen": 9,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -202,7 +238,7 @@
    "alt_kategori": "lego-model",
    "govde_gelen": 0,
    "toplam_gelen": 12,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -213,7 +249,19 @@
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
    "govde_gelen": 0,
-   "toplam_gelen": 190,
+   "toplam_gelen": 13,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
+   "yol": "/makale/en-cok-satan-lego-2026-w50/",
+   "tur": "makale",
+   "baslik": "Bu Haftanın En Çok Satan 3 LEGO ve model Ürünü (7 Aralık 2026)",
+   "kategori": "koleksiyon",
+   "alt_kategori": "lego-model",
+   "govde_gelen": 0,
+   "toplam_gelen": 194,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -237,8 +285,8 @@
    "kategori": "muzik",
    "alt_kategori": "gitar",
    "govde_gelen": 0,
-   "toplam_gelen": 12,
-   "tik": 1,
+   "toplam_gelen": 11,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -249,7 +297,7 @@
    "kategori": "muzik",
    "alt_kategori": "gitar",
    "govde_gelen": 0,
-   "toplam_gelen": 190,
+   "toplam_gelen": 12,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -369,7 +417,7 @@
    "kategori": "bahce-bitki",
    "alt_kategori": "bahcecilik",
    "govde_gelen": 1,
-   "toplam_gelen": 7,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -643,20 +691,6 @@
    ]
   },
   {
-   "yol": "/makale/bonsai-icin-yeni-baslayanlar-rehberi-ilk-alinacak-ekipmanlar/",
-   "tur": "makale",
-   "baslik": "Bonsai İçin Yeni Başlayanlar Rehberi: İlk Alınacak Ekipmanlar",
-   "kategori": "bahce-bitki",
-   "alt_kategori": "bonsai",
-   "govde_gelen": 1,
-   "toplam_gelen": 8,
-   "tik": 2,
-   "gsc_oncelik": false,
-   "govde_kaynaklar": [
-    "/makale/en-cok-satan-bahce-alet-2026-w49/"
-   ]
-  },
-  {
    "yol": "/makale/dj-seti-adi/",
    "tur": "makale",
    "baslik": "İlk DJ Seti: DDJ-FLX4, MixTrack Go ve FLX2",
@@ -845,7 +879,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
    "govde_gelen": 1,
-   "toplam_gelen": 10,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -859,7 +893,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
    "govde_gelen": 1,
-   "toplam_gelen": 7,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1068,7 +1102,7 @@
    "yol": "/kategori/seyahat-gezi/",
    "baslik": "Seyahat & Gezi",
    "govde_gelen": 0,
-   "toplam_gelen": 190,
+   "toplam_gelen": 194,
    "tik": 1
   },
   {
@@ -1103,7 +1137,7 @@
    "yol": "/kategori/yazilim-kodlama/",
    "baslik": "Yazılım & Kodlama",
    "govde_gelen": 0,
-   "toplam_gelen": 190,
+   "toplam_gelen": 194,
    "tik": 1
   },
   {
@@ -1163,9 +1197,9 @@
    "baslik": "2 Kişilik Kutu Oyunları: Türkiye'de Satılan Kutular",
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
-   "govde_gelen": 6,
-   "icerik_gelen": 12,
-   "toplam_gelen": 12,
+   "govde_gelen": 7,
+   "icerik_gelen": 13,
+   "toplam_gelen": 13,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1173,6 +1207,7 @@
     "/makale/en-cok-satan-kutu-oyun-2026-w46/",
     "/makale/en-cok-satan-lego-2026-w48/",
     "/makale/en-cok-satan-lego-2026-w49/",
+    "/makale/en-cok-satan-lego-2026-w50/",
     "/makale/en-iyi-kutu-oyunlari-2026/",
     "/makale/evde-yapilacak-hobiler/"
    ],
@@ -1284,14 +1319,15 @@
    "baslik": "Amigurumi Başlangıç Seti: İlk Alınacaklar ve Temel Teknikler",
    "kategori": "el-sanatlari",
    "alt_kategori": "orgu-tig",
-   "govde_gelen": 4,
-   "icerik_gelen": 12,
-   "toplam_gelen": 12,
+   "govde_gelen": 5,
+   "icerik_gelen": 10,
+   "toplam_gelen": 10,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/en-cok-satan-el-isi-2026-w48/",
     "/makale/en-cok-satan-el-isi-2026-w49/",
+    "/makale/en-cok-satan-el-isi-2026-w50/",
     "/makale/evde-yapilacak-hobiler/",
     "/makale/orgu-tig-isi-baslangic-seti-ilk-alinacaklar-2026/"
    ],
@@ -1303,14 +1339,15 @@
    "baslik": "Bonsai Başlangıç Seti: Makas, Tel, Toprak ve Gübre",
    "kategori": "bahce-bitki",
    "alt_kategori": "bonsai",
-   "govde_gelen": 4,
-   "icerik_gelen": 16,
-   "toplam_gelen": 16,
+   "govde_gelen": 5,
+   "icerik_gelen": 17,
+   "toplam_gelen": 17,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/emekliler-icin-hobiler/",
     "/makale/en-cok-satan-bahce-alet-2026-w49/",
+    "/makale/en-cok-satan-bahce-alet-2026-w50/",
     "/makale/en-iyi-lego-setleri-yetiskin-bonsai-ve-speed-champions/",
     "/makale/evde-yapilacak-hobiler/"
    ],
@@ -1322,13 +1359,14 @@
    "baslik": "Bonsai İçin Yeni Başlayanlar Rehberi: İlk Alınacak Ekipmanlar",
    "kategori": "bahce-bitki",
    "alt_kategori": "bonsai",
-   "govde_gelen": 1,
+   "govde_gelen": 2,
    "icerik_gelen": 8,
    "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
-    "/makale/en-cok-satan-bahce-alet-2026-w49/"
+    "/makale/en-cok-satan-bahce-alet-2026-w49/",
+    "/makale/en-cok-satan-bahce-alet-2026-w50/"
    ],
    "makale_sayisi": null
   },
@@ -1338,14 +1376,15 @@
    "baslik": "Bonsai nasıl toprak sever?",
    "kategori": "bahce-bitki",
    "alt_kategori": "bonsai",
-   "govde_gelen": 3,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "govde_gelen": 4,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/bonsai-baslangic-seti-makas-tel-ve-toprak/",
     "/makale/en-cok-satan-bahce-alet-2026-w49/",
+    "/makale/en-cok-satan-bahce-alet-2026-w50/",
     "/makale/en-iyi-bonsai-ekipmanlari-2026-alim-rehberi/"
    ],
    "makale_sayisi": null
@@ -1357,8 +1396,8 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
    "govde_gelen": 0,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1371,9 +1410,23 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
    "govde_gelen": 0,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w50/",
+   "tur": "makale",
+   "baslik": "Bu Haftanın En Çok Satan 3 Kitabı (7 Aralık 2026)",
+   "kategori": "yazi-edebiyat",
+   "alt_kategori": "okuma",
+   "govde_gelen": 0,
+   "icerik_gelen": 16,
+   "toplam_gelen": 194,
+   "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
    "makale_sayisi": null
@@ -1384,9 +1437,9 @@
    "baslik": "Deri İşçiliği Başlangıç Seti: İlk Alınacaklar (2026)",
    "kategori": "el-sanatlari",
    "alt_kategori": "deri-isleri",
-   "govde_gelen": 5,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "govde_gelen": 6,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1394,6 +1447,7 @@
     "/makale/en-cok-satan-el-isi-2026-w47/",
     "/makale/en-cok-satan-el-isi-2026-w48/",
     "/makale/en-cok-satan-el-isi-2026-w49/",
+    "/makale/en-cok-satan-el-isi-2026-w50/",
     "/makale/evde-yapilacak-hobiler/"
    ],
    "makale_sayisi": null
@@ -1404,9 +1458,9 @@
    "baslik": "Diamond Painting Nedir, Nasıl Yapılır?",
    "kategori": "el-sanatlari",
    "alt_kategori": "diamond-painting",
-   "govde_gelen": 6,
-   "icerik_gelen": 12,
-   "toplam_gelen": 12,
+   "govde_gelen": 7,
+   "icerik_gelen": 13,
+   "toplam_gelen": 13,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1414,6 +1468,7 @@
     "/makale/en-cok-satan-el-isi-2026-w47/",
     "/makale/en-cok-satan-el-isi-2026-w48/",
     "/makale/en-cok-satan-el-isi-2026-w49/",
+    "/makale/en-cok-satan-el-isi-2026-w50/",
     "/makale/evde-yapilacak-hobiler/",
     "/makale/puzzle-aksesuarlari-masa-yapistirici-cerceve/"
    ],
@@ -1574,8 +1629,8 @@
    "kategori": "bahce-bitki",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "icerik_gelen": 2,
+   "toplam_gelen": 2,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1588,8 +1643,8 @@
    "kategori": "bahce-bitki",
    "alt_kategori": "bahcecilik",
    "govde_gelen": 0,
-   "icerik_gelen": 9,
-   "toplam_gelen": 9,
+   "icerik_gelen": 10,
+   "toplam_gelen": 10,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1602,8 +1657,22 @@
    "kategori": "bahce-bitki",
    "alt_kategori": "bahcecilik",
    "govde_gelen": 0,
-   "icerik_gelen": 19,
-   "toplam_gelen": 190,
+   "icerik_gelen": 8,
+   "toplam_gelen": 194,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/en-cok-satan-bahce-alet-2026-w50/",
+   "tur": "makale",
+   "baslik": "Bu Haftanın En Çok Satan 3 Bahçe Aleti Ürünü (7 Aralık 2026)",
+   "kategori": "bahce-bitki",
+   "alt_kategori": "bahcecilik",
+   "govde_gelen": 0,
+   "icerik_gelen": 8,
+   "toplam_gelen": 194,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1616,8 +1685,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 3,
+   "toplam_gelen": 3,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1644,9 +1713,9 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
-   "icerik_gelen": 12,
-   "toplam_gelen": 190,
-   "tik": 1,
+   "icerik_gelen": 10,
+   "toplam_gelen": 10,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
    "makale_sayisi": null
@@ -1658,8 +1727,22 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
-   "icerik_gelen": 12,
-   "toplam_gelen": 190,
+   "icerik_gelen": 13,
+   "toplam_gelen": 194,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/en-cok-satan-el-isi-2026-w50/",
+   "tur": "makale",
+   "baslik": "Bu Haftanın En Çok Satan 3 Sanat ve El İşi Ürünü (7 Aralık 2026)",
+   "kategori": "el-sanatlari",
+   "alt_kategori": "resim-boyama",
+   "govde_gelen": 0,
+   "icerik_gelen": 13,
+   "toplam_gelen": 194,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1686,8 +1769,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 0,
-   "icerik_gelen": 9,
-   "toplam_gelen": 9,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1702,7 +1785,7 @@
    "govde_gelen": 0,
    "icerik_gelen": 12,
    "toplam_gelen": 12,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
    "makale_sayisi": null
@@ -1714,8 +1797,22 @@
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
    "govde_gelen": 0,
-   "icerik_gelen": 12,
-   "toplam_gelen": 190,
+   "icerik_gelen": 13,
+   "toplam_gelen": 13,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/en-cok-satan-lego-2026-w50/",
+   "tur": "makale",
+   "baslik": "Bu Haftanın En Çok Satan 3 LEGO ve model Ürünü (7 Aralık 2026)",
+   "kategori": "koleksiyon",
+   "alt_kategori": "lego-model",
+   "govde_gelen": 0,
+   "icerik_gelen": 13,
+   "toplam_gelen": 194,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1742,9 +1839,9 @@
    "kategori": "muzik",
    "alt_kategori": "gitar",
    "govde_gelen": 0,
-   "icerik_gelen": 12,
-   "toplam_gelen": 12,
-   "tik": 1,
+   "icerik_gelen": 11,
+   "toplam_gelen": 11,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
    "makale_sayisi": null
@@ -1757,7 +1854,7 @@
    "alt_kategori": "gitar",
    "govde_gelen": 0,
    "icerik_gelen": 12,
-   "toplam_gelen": 190,
+   "toplam_gelen": 12,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1856,15 +1953,16 @@
    "baslik": "En İyi LEGO Setleri: Yetişkin İçin Bonsai, Sukulent ve Speed Champions",
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
-   "govde_gelen": 5,
-   "icerik_gelen": 9,
-   "toplam_gelen": 9,
+   "govde_gelen": 6,
+   "icerik_gelen": 10,
+   "toplam_gelen": 10,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/bonsai-baslangic-seti-makas-tel-ve-toprak/",
     "/makale/en-cok-satan-lego-2026-w48/",
     "/makale/en-cok-satan-lego-2026-w49/",
+    "/makale/en-cok-satan-lego-2026-w50/",
     "/makale/evde-yapilacak-hobiler/",
     "/makale/lego-model-ai/"
    ],
@@ -2296,14 +2394,15 @@
    "baslik": "LEGO Mini Bonsai, Sukulent ve Supra: Üç Masa Üstü Set",
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
-   "govde_gelen": 4,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "govde_gelen": 5,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/en-cok-satan-lego-2026-w48/",
     "/makale/en-cok-satan-lego-2026-w49/",
+    "/makale/en-cok-satan-lego-2026-w50/",
     "/makale/en-iyi-lego-setleri-yetiskin-bonsai-ve-speed-champions/",
     "/makale/lego-model-icin-yeni-baslayanlar-rehberi-ilk-alinacak-ekipmanlar/"
    ],
@@ -2316,8 +2415,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
    "govde_gelen": 1,
-   "icerik_gelen": 10,
-   "toplam_gelen": 10,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2332,8 +2431,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
    "govde_gelen": 1,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 4,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2409,8 +2508,8 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
    "govde_gelen": 2,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2561,8 +2660,8 @@
    "kategori": "bahce-bitki",
    "alt_kategori": "bahcecilik",
    "govde_gelen": 3,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2657,14 +2756,15 @@
    "baslik": "Yetişkin Hobi Setleri: Hangisi Alınır? (Boyama, Maket, Diamond Painting)",
    "kategori": "el-sanatlari",
    "alt_kategori": "diamond-painting",
-   "govde_gelen": 3,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "govde_gelen": 4,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w46/",
     "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w47/",
+    "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w50/",
     "/makale/diamond-painting-nedir-nasil-yapilir/"
    ],
    "makale_sayisi": null
@@ -2694,7 +2794,7 @@
    "alt_kategori": "yoga-pilates",
    "govde_gelen": 2,
    "icerik_gelen": 8,
-   "toplam_gelen": 190,
+   "toplam_gelen": 8,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2742,7 +2842,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 5,
-   "toplam_gelen": 190,
+   "toplam_gelen": 194,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2833,8 +2933,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "",
    "govde_gelen": 3,
-   "icerik_gelen": 15,
-   "toplam_gelen": 190,
+   "icerik_gelen": 16,
+   "toplam_gelen": 194,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2842,7 +2942,7 @@
     "/makale/hobi-odasi-nasil-kurulur/",
     "/makale/orgu-tig-isi-baslangic-seti-ilk-alinacaklar-2026/"
    ],
-   "makale_sayisi": 13
+   "makale_sayisi": 14
   },
   {
    "yol": "/kategori/el-sanatlari/orgu-tig/",
@@ -2901,8 +3001,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 5,
-   "icerik_gelen": 16,
-   "toplam_gelen": 16,
+   "icerik_gelen": 17,
+   "toplam_gelen": 17,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2912,7 +3012,7 @@
     "/makale/hobi-odasi-nasil-kurulur/",
     "/makale/yetiskin-hobi-setleri/"
    ],
-   "makale_sayisi": 4
+   "makale_sayisi": 5
   },
   {
    "yol": "/kategori/el-sanatlari/mum-sabun/",
@@ -2972,7 +3072,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 17,
-   "toplam_gelen": 190,
+   "toplam_gelen": 194,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3065,7 +3165,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 15,
-   "toplam_gelen": 190,
+   "toplam_gelen": 194,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3162,15 +3262,15 @@
    "kategori": "koleksiyon",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 17,
-   "toplam_gelen": 190,
+   "icerik_gelen": 18,
+   "toplam_gelen": 194,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/aile-kutu-oyunlari/",
     "/makale/en-iyi-kutu-oyunlari-2026/"
    ],
-   "makale_sayisi": 15
+   "makale_sayisi": 16
   },
   {
    "yol": "/kategori/koleksiyon/pul-para/",
@@ -3193,8 +3293,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
    "govde_gelen": 3,
-   "icerik_gelen": 14,
-   "toplam_gelen": 14,
+   "icerik_gelen": 15,
+   "toplam_gelen": 15,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3202,7 +3302,7 @@
     "/makale/lego-model-ai/",
     "/makale/lego-model-baslangic-seti-ilk-alinacaklar-2026/"
    ],
-   "makale_sayisi": 8
+   "makale_sayisi": 9
   },
   {
    "yol": "/kategori/koleksiyon/kart-oyunlari/",
@@ -3273,7 +3373,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 7,
-   "toplam_gelen": 190,
+   "toplam_gelen": 194,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3394,7 +3494,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 5,
-   "toplam_gelen": 190,
+   "toplam_gelen": 194,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3488,7 +3588,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 9,
-   "toplam_gelen": 190,
+   "toplam_gelen": 194,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3569,8 +3669,8 @@
    "kategori": "bahce-bitki",
    "alt_kategori": "",
    "govde_gelen": 3,
-   "icerik_gelen": 10,
-   "toplam_gelen": 190,
+   "icerik_gelen": 11,
+   "toplam_gelen": 194,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3578,7 +3678,7 @@
     "/makale/bonsai-nasil-toprak-sever/",
     "/makale/emekliler-icin-hobiler/"
    ],
-   "makale_sayisi": 8
+   "makale_sayisi": 9
   },
   {
    "yol": "/kategori/bahce-bitki/bahcecilik/",
@@ -3587,14 +3687,14 @@
    "kategori": "bahce-bitki",
    "alt_kategori": "bahcecilik",
    "govde_gelen": 1,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/en-cok-satan-bahce-alet-2026-w46/"
    ],
-   "makale_sayisi": 3
+   "makale_sayisi": 4
   },
   {
    "yol": "/kategori/bahce-bitki/ev-bitkileri/",
@@ -3651,7 +3751,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 10,
-   "toplam_gelen": 190,
+   "toplam_gelen": 194,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3733,7 +3833,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 5,
-   "toplam_gelen": 190,
+   "toplam_gelen": 194,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3812,7 +3912,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 1,
-   "toplam_gelen": 190,
+   "toplam_gelen": 194,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -3882,7 +3982,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 1,
-   "toplam_gelen": 190,
+   "toplam_gelen": 194,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -3950,16 +4050,17 @@
    "baslik": "Yazı & Edebiyat",
    "kategori": "yazi-edebiyat",
    "alt_kategori": "",
-   "govde_gelen": 2,
-   "icerik_gelen": 5,
-   "toplam_gelen": 190,
+   "govde_gelen": 3,
+   "icerik_gelen": 6,
+   "toplam_gelen": 194,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w46/",
-    "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w47/"
+    "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w47/",
+    "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w50/"
    ],
-   "makale_sayisi": 3
+   "makale_sayisi": 4
   },
   {
    "yol": "/kategori/yazi-edebiyat/yazarlik/",
@@ -4009,17 +4110,18 @@
    "baslik": "Okuma & Kitap Kulübü",
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
-   "govde_gelen": 3,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "govde_gelen": 4,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w46/",
     "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w47/",
+    "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w50/",
     "/makale/okuma-hizini-artirirken-anlamayi-kaybetmemek/"
    ],
-   "makale_sayisi": 3
+   "makale_sayisi": 4
   }
  ]
 }

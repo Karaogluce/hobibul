@@ -1,0 +1,329 @@
+{
+ "hafta": "2026-W50",
+ "tarih": "2026-12-07",
+ "listeler": [
+  {
+   "id": "kitap",
+   "ad": "Kitap",
+   "cat": "yazi-edebiyat",
+   "sub": "okuma",
+   "yol": "/gp/bestsellers/books",
+   "urunler": [
+    {
+     "sira": 1,
+     "asin": "6052657480",
+     "ad": "Portakal ve Ekmek Bıçağı",
+     "yazar": "Cheong Ye",
+     "yol": "https://www.amazon.com.tr/Portakal-ve-Ekmek-B%C4%B1%C3%A7a%C4%9F%C4%B1-Cheong/dp/6052657480/ref=zg_bs_g_books_d_sccl_1/701-1546603-4534212",
+     "url": "https://www.amazon.com.tr/dp/6052657480?tag=hobibulsite-21",
+     "ayrinti": {}
+    },
+    {
+     "sira": 2,
+     "asin": "9750768167",
+     "ad": "Kervankıran",
+     "yazar": "Zülfü Livaneli",
+     "yol": "https://www.amazon.com.tr/Kervank%C4%B1ran-Z%C3%BClf%C3%BC-Livaneli/dp/9750768167/ref=zg_bs_g_books_d_sccl_2/701-1546603-4534212",
+     "url": "https://www.amazon.com.tr/dp/9750768167?tag=hobibulsite-21",
+     "ayrinti": {}
+    },
+    {
+     "sira": 3,
+     "asin": "6259568126",
+     "ad": "Murdle 1",
+     "yazar": "G.T Karber",
+     "yol": "https://www.amazon.com.tr/Murdle-1-G-T-Karber/dp/6259568126/ref=zg_bs_g_books_d_sccl_3/701-1546603-4534212",
+     "url": "https://www.amazon.com.tr/dp/6259568126?tag=hobibulsite-21",
+     "ayrinti": {}
+    }
+   ],
+   "ilgili": [
+    {
+     "baslik": "Okuma Hızını Artırırken Anlamayı Kaybetmemek",
+     "slug": "okuma-hizini-artirirken-anlamayi-kaybetmemek"
+    },
+    {
+     "baslik": "Yazı & Edebiyat",
+     "url": "/kategori/yazi-edebiyat/"
+    },
+    {
+     "baslik": "Okuma & Kitap Kulübü",
+     "url": "/kategori/yazi-edebiyat/okuma/"
+    }
+   ]
+  },
+  {
+   "id": "puzzle",
+   "ad": "Puzzle",
+   "cat": "koleksiyon",
+   "sub": "puzzle",
+   "yol": "/gp/bestsellers/toys/12923346031",
+   "urunler": [
+    {
+     "sira": 4,
+     "asin": "B08BZSFJRK",
+     "ad": "Art Puzzle Kış Eğlencesi 1000 Parça Puzzle",
+     "yazar": "",
+     "yol": "https://www.amazon.com.tr/Art-Puzzle-E%C4%9Flencesi-1000-Par%C3%A7a/dp/B08BZSFJRK/ref=zg_bs_g_12923346031_d_sccl_4/701-1546603-4534212",
+     "url": "https://www.amazon.com.tr/dp/B08BZSFJRK?tag=hobibulsite-21"
+    },
+    {
+     "sira": 8,
+     "asin": "B09FM1B38W",
+     "ad": "SIZS Puzzle Halısı 1000’lik den 6000'liğe Kadar Farklı Boyutlar",
+     "yazar": "",
+     "yol": "https://www.amazon.com.tr/SIZS-6000li%C4%9Fe-Boyutlar-A%C3%A7t%C4%B1%C4%9F%C4%B1nda-Kald%C4%B1%C4%9F%C4%B1n/dp/B09FM1B38W/ref=zg_bs_g_12923346031_d_sccl_8/701-1546603-4534212",
+     "url": "https://www.amazon.com.tr/dp/B09FM1B38W?tag=hobibulsite-21"
+    },
+    {
+     "sira": 10,
+     "asin": "B0B9CH98LG",
+     "ad": "Trefl 17371 Marvel'in Masal Kahramanlarını İçeren 60 Parça Renkli Yapbozlar Süper Arkadaşlar Eğlence 4 Yaş ve Üzeri Çocuklar İçin Eğlence Spidey ve Örümcek",
+     "yazar": "",
+     "yol": "https://www.amazon.com.tr/Trefl-17371-Kahramanlar%C4%B1n%C4%B1-D%C3%BCnyas%C4%B1ndaki-Arkada%C5%9Flar%C4%B1/dp/B0B9CH98LG/ref=zg_bs_g_12923346031_d_sccl_10/701-1546603-4534212",
+     "url": "https://www.amazon.com.tr/dp/B0B9CH98LG?tag=hobibulsite-21"
+    }
+   ]
+  },
+  {
+   "id": "lego",
+   "ad": "LEGO ve model",
+   "cat": "koleksiyon",
+   "sub": "lego-model",
+   "yol": "/gp/bestsellers/toys/12923347031",
+   "urunler": [
+    {
+     "sira": 1,
+     "asin": "B0FSSJZ7TQ",
+     "ad": "Magly Manyetik Yapı Blokları – Çocuklar İçin Renkli 3 Boyutlu 72 Parça Manyetik Karo Oyun Seti",
+     "yazar": "",
+     "yol": "https://www.amazon.com.tr/Magly-Manyetik-Yap%C4%B1-Bloklar%C4%B1-%C3%87ocuklar/dp/B0FSSJZ7TQ/ref=zg_bs_g_12923347031_d_sccl_1/701-1546603-4534212",
+     "url": "https://www.amazon.com.tr/dp/B0FSSJZ7TQ?tag=hobibulsite-21",
+     "ayrinti": {}
+    },
+    {
+     "sira": 2,
+     "asin": "B0DHSBBV6R",
+     "ad": "LEGO Speed Champions Ferrari SF-24 F1 Yarış Arabası 77242",
+     "yazar": "",
+     "yol": "https://www.amazon.com.tr/LEGO-Champions-Ferrari-Arabas%C4%B1-77242/dp/B0DHSBBV6R/ref=zg_bs_g_12923347031_d_sccl_2/701-1546603-4534212",
+     "url": "https://www.amazon.com.tr/dp/B0DHSBBV6R?tag=hobibulsite-21",
+     "ayrinti": {}
+    },
+    {
+     "sira": 3,
+     "asin": "B0D4YFDPPP",
+     "ad": "LEGO Kiraz Çiçekleri Kutlama Hediyesi 40725 – 8 Yaş ve Üzeri Çocuklar için Doğum Günü Hediyesi Fikri, Pastel Tonlarda Çiçeklerle Kaplı 2 Dal İçeren Dekoratif",
+     "yazar": "",
+     "yol": "https://www.amazon.com.tr/LEGO-Botanicals-Kiraz-%C3%87i%C3%A7ekleri-40725/dp/B0D4YFDPPP/ref=zg_bs_g_12923347031_d_sccl_3/701-1546603-4534212",
+     "url": "https://www.amazon.com.tr/dp/B0D4YFDPPP?tag=hobibulsite-21",
+     "ayrinti": {}
+    }
+   ],
+   "ilgili": [
+    {
+     "baslik": "En İyi LEGO Setleri: Yetişkin İçin Bonsai, Sukulent ve Speed Champions",
+     "slug": "en-iyi-lego-setleri-yetiskin-bonsai-ve-speed-champions"
+    },
+    {
+     "baslik": "LEGO Mini Bonsai, Sukulent ve Supra: Üç Masa Üstü Set",
+     "slug": "lego-model-ai"
+    },
+    {
+     "baslik": "2 Kişilik Kutu Oyunları: Türkiye'de Satılan Kutular",
+     "slug": "2-kisilik-kutu-oyunlari"
+    }
+   ]
+  },
+  {
+   "id": "el-isi",
+   "ad": "Sanat ve El İşi",
+   "cat": "el-sanatlari",
+   "sub": "resim-boyama",
+   "yol": "/gp/bestsellers/toys/12923343031",
+   "urunler": [
+    {
+     "sira": 2,
+     "asin": "B0C782BP5Z",
+     "ad": "Faber-Castell Resim Defteri, 25x35 cm, 30 Yaprak, PP Kapak, Spiral Cilt, 120g Kağıt, Kolay Koparılabilir Sayfalar, Boyama Teknikleri Sayfası İçerir",
+     "yazar": "",
+     "yol": "https://www.amazon.com.tr/Faber-Castell-Resim-Defteri-Kapak-Yaprak/dp/B0C782BP5Z/ref=zg_bs_g_12923343031_d_sccl_2/701-1546603-4534212",
+     "url": "https://www.amazon.com.tr/dp/B0C782BP5Z?tag=hobibulsite-21",
+     "ayrinti": {}
+    },
+    {
+     "sira": 4,
+     "asin": "B002042GYM",
+     "ad": "BIC Kids Kid Couleur Ultra Yıkanabilir Keçeli Boya Kalemi 24 Renk, Kolayca Çoğu Kumaştan Çıkar, Su Bazlı Keçeli Kalem",
+     "yazar": "",
+     "yol": "https://www.amazon.com.tr/Couleur-Ke%C3%A7eli-Boya-Kalemi-24l%C3%BC/dp/B002042GYM/ref=zg_bs_g_12923343031_d_sccl_4/701-1546603-4534212",
+     "url": "https://www.amazon.com.tr/dp/B002042GYM?tag=hobibulsite-21",
+     "ayrinti": {}
+    },
+    {
+     "sira": 7,
+     "asin": "B00008D0TK",
+     "ad": "BIC Plastidecor Elleri Kirletmeyen Pastel Boya, 12'li Kutu, Elleri Boyamaz, 30 Aydan Büyük Çocuklar İçin İdeal",
+     "yazar": "",
+     "yol": "https://www.amazon.com.tr/BIC-Plastidecor-Kirletmeyen-Boyamaz-%C3%87ocuklar/dp/B00008D0TK/ref=zg_bs_g_12923343031_d_sccl_7/701-1546603-4534212",
+     "url": "https://www.amazon.com.tr/dp/B00008D0TK?tag=hobibulsite-21",
+     "ayrinti": {}
+    }
+   ],
+   "ilgili": [
+    {
+     "baslik": "Amigurumi Başlangıç Seti: İlk Alınacaklar ve Temel Teknikler",
+     "slug": "amigurumi-baslangic-seti"
+    },
+    {
+     "baslik": "Deri İşçiliği Başlangıç Seti: İlk Alınacaklar (2026)",
+     "slug": "deri-isciligi-baslangic-seti-ilk-alinacaklar-2026"
+    },
+    {
+     "baslik": "Diamond Painting Nedir, Nasıl Yapılır?",
+     "slug": "diamond-painting-nedir-nasil-yapilir"
+    }
+   ]
+  },
+  {
+   "id": "muzik",
+   "ad": "Müzik aleti",
+   "cat": "muzik",
+   "sub": "gitar",
+   "yol": "/gp/bestsellers/musical-instruments/21428844031",
+   "urunler": [
+    {
+     "sira": 1,
+     "asin": "B0BFXK7TYP",
+     "ad": "Chroma Kaliteli Metal Gitar Bağlama Saz Kaposu - Capo Kelepçe & Sağlam Metal",
+     "yazar": "",
+     "yol": "https://www.amazon.com.tr/Chroma-Kaliteli-METAL-Ba%C4%9Flama-Kaposu/dp/B0BFXK7TYP/ref=zg_bs_g_21428844031_d_sccl_1/701-1546603-4534212",
+     "url": "https://www.amazon.com.tr/dp/B0BFXK7TYP?tag=hobibulsite-21"
+    },
+    {
+     "sira": 2,
+     "asin": "B0002E1O3G",
+     "ad": "Elixir 010-046 Nanoweb Elektro Gitar Teli (12052)",
+     "yazar": "",
+     "yol": "https://www.amazon.com.tr/Elixir-Nanoweb-Electric-Strings-12052/dp/B0002E1O3G/ref=zg_bs_g_21428844031_d_sccl_2/701-1546603-4534212",
+     "url": "https://www.amazon.com.tr/dp/B0002E1O3G?tag=hobibulsite-21"
+    },
+    {
+     "sira": 3,
+     "asin": "B0DY7N6RZB",
+     "ad": "Lastvoice Portatif Demonte Gitar Standı Sehpası Pena Hediye (GTR-01)",
+     "yazar": "",
+     "yol": "https://www.amazon.com.tr/Lastvoice-Portatif-Demonte-Stand%C4%B1-Sehpas%C4%B1/dp/B0DY7N6RZB/ref=zg_bs_g_21428844031_d_sccl_3/701-1546603-4534212",
+     "url": "https://www.amazon.com.tr/dp/B0DY7N6RZB?tag=hobibulsite-21"
+    }
+   ]
+  },
+  {
+   "id": "bahce-alet",
+   "ad": "Bahçe Aleti",
+   "cat": "bahce-bitki",
+   "sub": "bahcecilik",
+   "yol": "/gp/bestsellers/garden/21440344031",
+   "urunler": [
+    {
+     "sira": 10,
+     "asin": "B0G5HKQ52V",
+     "ad": "Orret Home Katlanabilir Budama Testeresi – Bahçe ve Ağaç İşleri İçin Taşınabilir El Testeresİ, Kilit Mekanizmalı Bıçkı, Keskin Diş Yapılı Katlanabilir Bahçe",
+     "yazar": "",
+     "yol": "https://www.amazon.com.tr/Orret-Home-Katlanabilir-Budama-Testeresi/dp/B0G5HKQ52V/ref=zg_bs_g_21440344031_d_sccl_10/701-1546603-4534212",
+     "url": "https://www.amazon.com.tr/dp/B0G5HKQ52V?tag=hobibulsite-21",
+     "ayrinti": {}
+    },
+    {
+     "sira": 13,
+     "asin": "B0FHVLX995",
+     "ad": "Einhell Professional Akülü Budama Testeresi GP-PS 18/20 Li BL-Solo 4600080",
+     "yazar": "",
+     "yol": "https://www.amazon.com.tr/Einhell-Professional-X-Change-uzunlu%C4%9Fu-K%C3%B6m%C3%BCrs%C3%BCz/dp/B0FHVLX995/ref=zg_bs_g_21440344031_d_sccl_13/701-1546603-4534212",
+     "url": "https://www.amazon.com.tr/dp/B0FHVLX995?tag=hobibulsite-21",
+     "ayrinti": {}
+    },
+    {
+     "sira": 14,
+     "asin": "B0HMS7QZDF",
+     "ad": "Kınetex 1/2 İnç Lüks Hortum Adaptörü, Bahçe Sulama Hortum Bağlantı Aparatı, Plastik Hortum Rekoru, Pratik Tak Çıkar Sulama Bağlantı Adaptörü, Dayanıklı Hortum",
+     "yazar": "",
+     "yol": "https://www.amazon.com.tr/Adapt%C3%B6r%C3%BC-Ba%C4%9Flant%C4%B1-Dayan%C4%B1kl%C4%B1-Birle%C5%9Ftirme-Ekipman%C4%B1/dp/B0HMS7QZDF/ref=zg_bs_g_21440344031_d_sccl_14/701-1546603-4534212",
+     "url": "https://www.amazon.com.tr/dp/B0HMS7QZDF?tag=hobibulsite-21",
+     "ayrinti": {}
+    }
+   ],
+   "ilgili": [
+    {
+     "baslik": "Bonsai Başlangıç Seti: Makas, Tel, Toprak ve Gübre",
+     "slug": "bonsai-baslangic-seti-makas-tel-ve-toprak"
+    },
+    {
+     "baslik": "Bonsai nasıl toprak sever?",
+     "slug": "bonsai-nasil-toprak-sever"
+    },
+    {
+     "baslik": "Bonsai İçin Yeni Başlayanlar Rehberi: İlk Alınacak Ekipmanlar",
+     "slug": "bonsai-icin-yeni-baslayanlar-rehberi-ilk-alinacak-ekipmanlar"
+    }
+   ]
+  }
+ ],
+ "hatalar": [
+  {
+   "id": "kutu-oyun",
+   "neden": "captcha",
+   "url": "https://www.amazon.com.tr/gp/bestsellers/toys/12923340031"
+  },
+  {
+   "id": "kamp",
+   "neden": "kategori uyumsuz",
+   "url": "https://www.amazon.com.tr/gp/bestsellers/sporting-goods/13484282031"
+  },
+  {
+   "id": "foto",
+   "neden": "kategori uyumsuz",
+   "url": "https://www.amazon.com.tr/gp/bestsellers/electronics/13709883031"
+  }
+ ],
+ "secilen": [
+  {
+   "id": "bahce-alet",
+   "cat": "bahce-bitki"
+  },
+  {
+   "id": "el-isi",
+   "cat": "el-sanatlari"
+  },
+  {
+   "id": "kitap",
+   "cat": "yazi-edebiyat"
+  },
+  {
+   "id": "lego",
+   "cat": "koleksiyon"
+  }
+ ],
+ "yazilan": [
+  {
+   "slug": "en-cok-satan-bahce-alet-2026-w50",
+   "yeni": true,
+   "cat": "bahce-bitki"
+  },
+  {
+   "slug": "en-cok-satan-el-isi-2026-w50",
+   "yeni": true,
+   "cat": "el-sanatlari"
+  },
+  {
+   "slug": "bu-haftanin-en-cok-satan-kitaplari-2026-w50",
+   "yeni": true,
+   "cat": "yazi-edebiyat"
+  },
+  {
+   "slug": "en-cok-satan-lego-2026-w50",
+   "yeni": true,
+   "cat": "koleksiyon"
+  }
+ ]
+}
