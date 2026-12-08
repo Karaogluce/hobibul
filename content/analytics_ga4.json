@@ -1,11 +1,7 @@
 {
- "generated_at": "2026-12-07",
+ "generated_at": "2026-12-08",
  "period_days": 30,
  "visitors_daily": [
-  {
-   "date": "2026-11-07",
-   "users": 4
-  },
   {
    "date": "2026-11-08",
    "users": 3
@@ -81,20 +77,24 @@
   {
    "date": "2026-12-07",
    "users": 1
+  },
+  {
+   "date": "2026-12-08",
+   "users": 2
   }
  ],
  "channels": [
   {
    "name": "Organic Search",
-   "sessions": 34
+   "sessions": 33
   },
   {
    "name": "Direct",
-   "sessions": 8
+   "sessions": 9
   },
   {
    "name": "AI Assistant",
-   "sessions": 4
+   "sessions": 2
   }
  ],
  "top_pages": [
@@ -102,12 +102,6 @@
    "path": "/makale/2-kisilik-kutu-oyunlari/",
    "slug": "2-kisilik-kutu-oyunlari",
    "title": "2 Kişilik Kutu Oyunları: Türkiye'de Satılan Kutular",
-   "views": 3
-  },
-  {
-   "path": "/makale/aile-kutu-oyunlari/",
-   "slug": "aile-kutu-oyunlari",
-   "title": "Aile Kutu Oyunları: Türkiye'de Çocuklu Masaya Uyanlar",
    "views": 2
   },
   {
@@ -129,6 +123,12 @@
    "views": 2
   },
   {
+   "path": "/makale/kadinlar-icin-evde-yapilacak-hobiler/",
+   "slug": "kadinlar-icin-evde-yapilacak-hobiler",
+   "title": "Kadınlar İçin Evde Yapılacak 20 Hobi (Başlangıç Malzemeleriyle)",
+   "views": 2
+  },
+  {
    "path": "/makale/lego-model-baslangic-seti-ilk-alinacaklar-2026/",
    "slug": "lego-model-baslangic-seti-ilk-alinacaklar-2026",
    "title": "LEGO & Model Başlangıç Seti: İlk Alınacaklar (2026)",
@@ -147,15 +147,15 @@
    "views": 2
   },
   {
-   "path": "/makale/bonsai-icin-yeni-baslayanlar-rehberi-ilk-alinacak-ekipmanlar/",
-   "slug": "bonsai-icin-yeni-baslayanlar-rehberi-ilk-alinacak-ekipmanlar",
-   "title": "Bonsai İçin Yeni Başlayanlar Rehberi: İlk Alınacak Ekipmanlar",
+   "path": "/makale/aile-kutu-oyunlari/",
+   "slug": "aile-kutu-oyunlari",
+   "title": "Aile Kutu Oyunları: Türkiye'de Çocuklu Masaya Uyanlar",
    "views": 1
   },
   {
-   "path": "/makale/deri-isciligi-baslangic-seti-ilk-alinacaklar-2026/",
-   "slug": "deri-isciligi-baslangic-seti-ilk-alinacaklar-2026",
-   "title": "Deri İşçiliği Başlangıç Seti: İlk Alınacaklar (2026)",
+   "path": "/makale/bonsai-icin-yeni-baslayanlar-rehberi-ilk-alinacak-ekipmanlar/",
+   "slug": "bonsai-icin-yeni-baslayanlar-rehberi-ilk-alinacak-ekipmanlar",
+   "title": "Bonsai İçin Yeni Başlayanlar Rehberi: İlk Alınacak Ekipmanlar",
    "views": 1
   }
  ]
