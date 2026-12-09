@@ -1,11 +1,7 @@
 {
- "generated_at": "2026-12-08",
+ "generated_at": "2026-12-09",
  "period_days": 30,
  "visitors_daily": [
-  {
-   "date": "2026-11-08",
-   "users": 3
-  },
   {
    "date": "2026-11-10",
    "users": 1
@@ -81,6 +77,10 @@
   {
    "date": "2026-12-08",
    "users": 2
+  },
+  {
+   "date": "2026-12-09",
+   "users": 1
   }
  ],
  "channels": [
@@ -90,20 +90,10 @@
   },
   {
    "name": "Direct",
-   "sessions": 9
-  },
-  {
-   "name": "AI Assistant",
-   "sessions": 2
+   "sessions": 8
   }
  ],
  "top_pages": [
-  {
-   "path": "/makale/2-kisilik-kutu-oyunlari/",
-   "slug": "2-kisilik-kutu-oyunlari",
-   "title": "2 Kişilik Kutu Oyunları: Türkiye'de Satılan Kutular",
-   "views": 2
-  },
   {
    "path": "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w46/",
    "slug": "bu-haftanin-en-cok-satan-kitaplari-2026-w46",
@@ -145,6 +135,12 @@
    "slug": "punch-nakisi-nasil-yapilir-baslangic-seti",
    "title": "Punch Nakışı Nasıl Yapılır? Başlangıç Seti ve İlk Proje Rehberi",
    "views": 2
+  },
+  {
+   "path": "/makale/2-kisilik-kutu-oyunlari/",
+   "slug": "2-kisilik-kutu-oyunlari",
+   "title": "2 Kişilik Kutu Oyunları: Türkiye'de Satılan Kutular",
+   "views": 1
   },
   {
    "path": "/makale/aile-kutu-oyunlari/",
