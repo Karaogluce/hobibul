@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09",
+ "generated_at": "2026-12-10",
  "period_days": 30,
  "visitors_daily": [
   {
@@ -81,19 +81,29 @@
   {
    "date": "2026-12-09",
    "users": 1
+  },
+  {
+   "date": "2026-12-10",
+   "users": 2
   }
  ],
  "channels": [
   {
    "name": "Organic Search",
-   "sessions": 33
+   "sessions": 35
   },
   {
    "name": "Direct",
-   "sessions": 8
+   "sessions": 9
   }
  ],
  "top_pages": [
+  {
+   "path": "/makale/kadinlar-icin-evde-yapilacak-hobiler/",
+   "slug": "kadinlar-icin-evde-yapilacak-hobiler",
+   "title": "Kadınlar İçin Evde Yapılacak 20 Hobi (Başlangıç Malzemeleriyle)",
+   "views": 3
+  },
   {
    "path": "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w46/",
    "slug": "bu-haftanin-en-cok-satan-kitaplari-2026-w46",
@@ -110,12 +120,6 @@
    "path": "/makale/emekliler-icin-hobiler/",
    "slug": "emekliler-icin-hobiler",
    "title": "Emekliler ve Yaşlılar İçin 20 Hobi: Zihni ve Bedeni Aktif Tutan Fikirler",
-   "views": 2
-  },
-  {
-   "path": "/makale/kadinlar-icin-evde-yapilacak-hobiler/",
-   "slug": "kadinlar-icin-evde-yapilacak-hobiler",
-   "title": "Kadınlar İçin Evde Yapılacak 20 Hobi (Başlangıç Malzemeleriyle)",
    "views": 2
   },
   {
