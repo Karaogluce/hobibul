@@ -1,11 +1,7 @@
 {
- "generated_at": "2026-12-11",
+ "generated_at": "2026-12-12",
  "period_days": 30,
  "visitors_daily": [
-  {
-   "date": "2026-11-11",
-   "users": 2
-  },
   {
    "date": "2026-11-12",
    "users": 1
@@ -86,11 +82,11 @@
  "channels": [
   {
    "name": "Organic Search",
-   "sessions": 30
+   "sessions": 28
   },
   {
    "name": "Direct",
-   "sessions": 9
+   "sessions": 8
   }
  ],
  "top_pages": [
@@ -99,12 +95,6 @@
    "slug": "kadinlar-icin-evde-yapilacak-hobiler",
    "title": "Kadınlar İçin Evde Yapılacak 20 Hobi (Başlangıç Malzemeleriyle)",
    "views": 3
-  },
-  {
-   "path": "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w46/",
-   "slug": "bu-haftanin-en-cok-satan-kitaplari-2026-w46",
-   "title": "Bu Haftanın En Çok Satan 3 Kitabı (9 Kasım 2026)",
-   "views": 2
   },
   {
    "path": "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w47/",
@@ -137,21 +127,27 @@
    "views": 2
   },
   {
-   "path": "/makale/2-kisilik-kutu-oyunlari/",
-   "slug": "2-kisilik-kutu-oyunlari",
-   "title": "2 Kişilik Kutu Oyunları: Türkiye'de Satılan Kutular",
-   "views": 1
-  },
-  {
    "path": "/makale/aile-kutu-oyunlari/",
    "slug": "aile-kutu-oyunlari",
    "title": "Aile Kutu Oyunları: Türkiye'de Çocuklu Masaya Uyanlar",
    "views": 1
   },
   {
-   "path": "/makale/bonsai-icin-yeni-baslayanlar-rehberi-ilk-alinacak-ekipmanlar/",
-   "slug": "bonsai-icin-yeni-baslayanlar-rehberi-ilk-alinacak-ekipmanlar",
-   "title": "Bonsai İçin Yeni Başlayanlar Rehberi: İlk Alınacak Ekipmanlar",
+   "path": "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w46/",
+   "slug": "bu-haftanin-en-cok-satan-kitaplari-2026-w46",
+   "title": "Bu Haftanın En Çok Satan 3 Kitabı (9 Kasım 2026)",
+   "views": 1
+  },
+  {
+   "path": "/makale/deri-isciligi-baslangic-seti-ilk-alinacaklar-2026/",
+   "slug": "deri-isciligi-baslangic-seti-ilk-alinacaklar-2026",
+   "title": "Deri İşçiliği Başlangıç Seti: İlk Alınacaklar (2026)",
+   "views": 1
+  },
+  {
+   "path": "/makale/en-cok-satan-kutu-oyun-2026-w47/",
+   "slug": "en-cok-satan-kutu-oyun-2026-w47",
+   "title": "Bu Haftanın En Çok Satan 3 Kutu Oyunu Ürünü (16 Kasım 2026)",
    "views": 1
   }
  ]
