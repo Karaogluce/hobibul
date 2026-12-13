@@ -1,11 +1,7 @@
 {
- "generated_at": "2026-12-12",
+ "generated_at": "2026-12-13",
  "period_days": 30,
  "visitors_daily": [
-  {
-   "date": "2026-11-12",
-   "users": 1
-  },
   {
    "date": "2026-11-13",
    "users": 1
@@ -77,12 +73,20 @@
   {
    "date": "2026-12-10",
    "users": 2
+  },
+  {
+   "date": "2026-12-12",
+   "users": 1
+  },
+  {
+   "date": "2026-12-13",
+   "users": 1
   }
  ],
  "channels": [
   {
    "name": "Organic Search",
-   "sessions": 28
+   "sessions": 27
   },
   {
    "name": "Direct",
@@ -90,6 +94,12 @@
   }
  ],
  "top_pages": [
+  {
+   "path": "/makale/emekliler-icin-hobiler/",
+   "slug": "emekliler-icin-hobiler",
+   "title": "Emekliler ve Yaşlılar İçin 20 Hobi: Zihni ve Bedeni Aktif Tutan Fikirler",
+   "views": 3
+  },
   {
    "path": "/makale/kadinlar-icin-evde-yapilacak-hobiler/",
    "slug": "kadinlar-icin-evde-yapilacak-hobiler",
@@ -100,12 +110,6 @@
    "path": "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w47/",
    "slug": "bu-haftanin-en-cok-satan-kitaplari-2026-w47",
    "title": "Bu Haftanın En Çok Satan 3 Kitabı (16 Kasım 2026)",
-   "views": 2
-  },
-  {
-   "path": "/makale/emekliler-icin-hobiler/",
-   "slug": "emekliler-icin-hobiler",
-   "title": "Emekliler ve Yaşlılar İçin 20 Hobi: Zihni ve Bedeni Aktif Tutan Fikirler",
    "views": 2
   },
   {
@@ -127,12 +131,6 @@
    "views": 2
   },
   {
-   "path": "/makale/aile-kutu-oyunlari/",
-   "slug": "aile-kutu-oyunlari",
-   "title": "Aile Kutu Oyunları: Türkiye'de Çocuklu Masaya Uyanlar",
-   "views": 1
-  },
-  {
    "path": "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w46/",
    "slug": "bu-haftanin-en-cok-satan-kitaplari-2026-w46",
    "title": "Bu Haftanın En Çok Satan 3 Kitabı (9 Kasım 2026)",
@@ -148,6 +146,12 @@
    "path": "/makale/en-cok-satan-kutu-oyun-2026-w47/",
    "slug": "en-cok-satan-kutu-oyun-2026-w47",
    "title": "Bu Haftanın En Çok Satan 3 Kutu Oyunu Ürünü (16 Kasım 2026)",
+   "views": 1
+  },
+  {
+   "path": "/makale/en-cok-satan-lego-2026-w48/",
+   "slug": "en-cok-satan-lego-2026-w48",
+   "title": "Bu Haftanın En Çok Satan 3 LEGO ve model Ürünü (23 Kasım 2026)",
    "views": 1
   }
  ]
