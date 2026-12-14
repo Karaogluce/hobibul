@@ -88,6 +88,29 @@ def otomatik_konu(cat, sub, n):
     return {"key": f"k:{cat}:{sub}:{n}", "cat": cat, "sub": sub, "title": f"{cat} {sub} {n}"}
 
 
+class AltiKategoriTest(unittest.TestCase):
+    def _aday(self):
+        return [konu(f"k{i}", "alt", i) for i in range(14)]
+
+    def test_on_iki_cezaliyken_alti_ayri_kategori_secilir(self):
+        aday = self._aday()
+        gecmis = Counter({f"k{i}": 1 for i in range(12)})
+        sec = otomatik.sec_cesitli(
+            aday, 6, set(), gecmis, {}, set(), bugun="2026-12-14", son_alt={})
+        self.assertEqual(len(sec), 6)
+        self.assertEqual(len({t["cat"] for t in sec}), 6)
+
+    def test_bugun_dolu_sekiz_kategori_kalan_altiyi_birakir(self):
+        aday = self._aday()
+        dolu = {f"k{i}" for i in range(8)}
+        gecmis = Counter({f"k{i}": 2 for i in range(14)})
+        sec = otomatik.sec_cesitli(
+            aday, 6, dolu, gecmis, {}, set(), bugun="2026-12-14", son_alt={})
+        self.assertEqual(len(sec), 6)
+        self.assertEqual(len({t["cat"] for t in sec}), 6)
+        self.assertTrue(all(t["cat"] not in dolu for t in sec))
+
+
 class DenemeTest(unittest.TestCase):
     def test_soguyan_kategori_ucuncu_denemeyi_alir(self):
         self.assertTrue(otomatik.konu_denenebilir("k", {"k": 2}, "outdoor", {}))

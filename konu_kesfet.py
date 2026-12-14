@@ -2,7 +2,8 @@
 """Faz 2 — Google Autocomplete ile konu keşfi.
 
 Her alt kategori için "<ad> a" … "<ad> z" ve soru eklerini Autocomplete'e sorar,
-sonuçları süzer, benzer sorguları kümelere indirger ve content/konu_havuzu.json yazar.
+sonuçları süzer, benzer sorguları kümelere indirger ve content/konu_havuzu.json'a
+yeni sorguları ekler. Havuzdaki mevcut kayıtlar silinmez.
 Mağaza/marka adlarını, 2015-2025 yıllarını, kiralama/satın alma ve kulüp/dernek/belge
 gibi istenmeyen kelimeleri eler; alt kategori başına en fazla 15 sorgu tutar
 (nasıl/nedir/listesi/malzemeleri/için en iyi öne alınır).
@@ -216,6 +217,39 @@ def topla(base, cache, stats, seen, raw):
             raw.append(n)
 
 
+def havuza_ekle(eski, yeni):
+    """Yeni sorguları mevcut havuzun sonuna ekler. Aynı kategori/alt/sorgu tekrar yazılmaz."""
+    def anahtar(e):
+        if not isinstance(e, dict):
+            return None
+        return (
+            str(e.get("kategori") or "").strip(),
+            str(e.get("alt") or "").strip(),
+            normal(e.get("sorgu") or "").casefold(),
+        )
+
+    gorulen = set()
+    birlesik = []
+    for e in eski or []:
+        if not isinstance(e, dict):
+            continue
+        birlesik.append(e)
+        k = anahtar(e)
+        if k and k[2]:
+            gorulen.add(k)
+    eklenen = 0
+    for e in yeni or []:
+        if not isinstance(e, dict):
+            continue
+        k = anahtar(e)
+        if not k or not k[2] or k in gorulen:
+            continue
+        gorulen.add(k)
+        birlesik.append(e)
+        eklenen += 1
+    return birlesik, eklenen
+
+
 def build_pool(cats):
     cache = load_json(CACHE_PATH, {})
     stats = {"istek": 0, "onbellek": 0, "hata": 0, "ham": 0, "suzulen": 0,
@@ -265,7 +299,11 @@ def build_pool(cats):
     finally:
         save_json(CACHE_PATH, cache)
 
-    save_json(POOL_PATH, pool)
+    eski = load_json(POOL_PATH, [])
+    if not isinstance(eski, list):
+        eski = []
+    birlesik, eklenen = havuza_ekle(eski, pool)
+    save_json(POOL_PATH, birlesik)
     tipler = {}
     for e in pool:
         tipler[e["tip_onerisi"]] = tipler.get(e["tip_onerisi"], 0) + 1
@@ -275,7 +313,8 @@ def build_pool(cats):
     nedenler = ", ".join(f"{k}={v}" for k, v in sorted(stats["akil_neden"].items()))
     print(f"{stats['akil']} sorgu akıl kontrolünde elendi (argo/anlamsız)" + (f": {nedenler}" if nedenler else ""))
     print("Tipler: " + ", ".join(f"{k or 'yok'}={v}" for k, v in sorted(tipler.items(), key=lambda x: str(x[0]))))
-    return pool
+    print(f"Havuza {eklenen} yeni konu eklendi; toplam {len(birlesik)}. Mevcut kayıtlar korundu.")
+    return birlesik
 
 
 def main():

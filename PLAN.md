@@ -4,7 +4,7 @@ Hedef: kategorilere uygun, aranan konulara cevap veren, okuyucuya doğal gelen m
 
 ## Faz 0 — Altyapı ✅
 - [x] Üretici (`build.py`) şablonlara taşındı, makale sayfası site düzeniyle açılıyor
-- [x] `otomatik.py` + GitHub Actions: İstanbul gününde 3 makale; her 30 dk eksik kalanı tamamlar
+- [x] `otomatik.py` + GitHub Actions: İstanbul gününde 6 makale; her 30 dk eksik kalanı tamamlar
 - [x] Unsplash görselleri ve fotoğrafçı kredisi
 
 ## Faz 1 — Yazım kalitesi ✅ (bu sürüm)

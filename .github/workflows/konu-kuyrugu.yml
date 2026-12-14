@@ -1,0 +1,61 @@
+name: Haftalık konu kuyruğu
+
+on:
+  schedule:
+    # Pazar 03:17 UTC = 06:17 İstanbul. Günlük makalenin :07/:37 dilimine denk gelmez.
+    - cron: "17 3 * * 0"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+# Günlük makale ile aynı anda main'e yazabilir. Ayrı grup; push çakışırsa betik yeniden dener.
+concurrency:
+  group: konu-kuyrugu
+  cancel-in-progress: false
+
+jobs:
+  doldur:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Keşfet, sınıflandır, yayınla
+        # Gemini çağrılmaz, makale yayınlanmaz. Autocomplete yeni sorgu ekler;
+        # havuz_siniflandir ürünü olmayan veya tipsiz sorguyu bilgi yazısına alır.
+        run: |
+          git config user.name "hobibul-bot"
+          git config user.email "hobibul-bot@users.noreply.github.com"
+          deneme=1
+          while [ "$deneme" -le 3 ]; do
+            git fetch origin main
+            git reset --hard origin/main
+            python konu_kesfet.py
+            python havuz_siniflandir.py --yaz
+            set +e
+            python otomatik.py --kuyruk-denetle
+            denetim=$?
+            set -e
+            git add content/konu_havuzu.json
+            if git diff --cached --quiet; then
+              echo "Havuz değişmedi"
+              exit "$denetim"
+            fi
+            git commit -m "Konu kuyruğu yenileme $(date -u +%F)"
+            if git push origin HEAD:main; then
+              exit "$denetim"
+            fi
+            echo "Push başarısız (deneme ${deneme}/3)."
+            if [ "$deneme" -eq 3 ]; then
+              echo "Push 3 denemede olmadı."
+              exit 1
+            fi
+            deneme=$((deneme + 1))
+            sleep $((deneme * 5))
+          done
