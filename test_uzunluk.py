@@ -118,19 +118,26 @@ def _tam_makale():
 
 class UzunlukTest(unittest.TestCase):
     def test_gunluk_hedef_ve_yumusak_hedef(self):
-        self.assertEqual(otomatik.GUNLUK_HEDEF, 3)
+        self.assertEqual(otomatik.GUNLUK_HEDEF, 6)
+        self.assertEqual(otomatik.TAMAM_MESAJI, "Bugünün 6 makalesi tamam")
         self.assertEqual(otomatik.TIPLER["ticari"]["hedef"], 1200)
         self.assertEqual(otomatik.TIPLER["rehber"]["hedef"], 1000)
+        self.assertEqual(otomatik.TIPLER["bilgi"]["taban"], 800)
         self.assertEqual(otomatik.kelime_hedef("ticari"), 1200)
         self.assertEqual(otomatik.kelime_hedef("rehber"), 1000)
         adet, _ = otomatik.kosu_plani(8, {"done": [], "makaleler": []}, "2026-10-29")
-        self.assertEqual(adet, 3)
+        self.assertEqual(adet, 6)
 
     def test_kisa_kapisi_guvenlik_tabanini_soyler(self):
         why = otomatik.gate("kelime " * 500, "ticari", [], [])
         self.assertEqual(why, "kısa (500 kelime, güvenlik tabanı 1000)")
         yedi_yuz = otomatik.gate("kelime " * 700, "rehber", [{"id": "a"}, {"id": "b"}], [])
         self.assertTrue(yedi_yuz and yedi_yuz.startswith("kısa"))
+        self.assertEqual(
+            otomatik.gate("kelime " * 799, "bilgi", [], []),
+            "kısa (799 kelime, güvenlik tabanı 800)")
+        sekiz_yuz = otomatik.gate("kelime " * 800, "bilgi", [], [])
+        self.assertFalse(str(sekiz_yuz or "").startswith("kısa"))
 
     def test_kisa_ama_tam_makale_reddedilmez(self):
         body = _tam_makale()
@@ -175,7 +182,10 @@ class UzunlukTest(unittest.TestCase):
     def test_prompt_yumusak_hedefi_ve_dolgu_yasagini_soyler(self):
         t = _konu()
         metin = otomatik.build_prompt(t, _urun(), ["teleskop nasıl seçilir"], "rehber")
-        self.assertIn("Yaklaşık 1200 kelime yeterli", metin)
+        self.assertIn("En az 1000 kelime yaz", metin)
+        self.assertIn("Yaklaşık 1200 kelime hedefle", metin)
+        self.assertIn("bu alt sınırın altı yayınlanmaz", metin)
+        self.assertNotIn("Yaklaşık 1200 kelime yeterli", metin)
         self.assertIn("sırf kelime sayısını artırmak için uzatma", metin)
         self.assertIn("dolgu cümle yazma", metin)
         self.assertNotIn("1700–2000", metin)
@@ -190,7 +200,11 @@ class UzunlukTest(unittest.TestCase):
         self.assertIn("denedim", devam)
         durmus = otomatik.devam_prompt("kısa taslak", t, _urun(), "", "STOP")
         self.assertIn("Erken durmuş", durmus)
+        self.assertIn("yayın alt sınırı 1000", durmus)
         self.assertNotIn("token sınırında", durmus)
+        bilgi = dict(t, tip="bilgi")
+        bilgi_devam = otomatik.devam_prompt("kısa taslak", bilgi, [], "", "STOP")
+        self.assertIn("yayın alt sınırı 800", bilgi_devam)
 
     def test_prompt_sablon_basliklari_tekrarsiz(self):
         talep = dict(_konu(), tip="talep")

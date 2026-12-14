@@ -11,9 +11,12 @@ eklenir; `tip_onerisi` yalnızca kesin atamada güncellenir. Böylece eski havuz
 tüketicileri alanı yok saymaya devam eder, yeni kuyruk ise elenenleri atlar.
 
 Durumlar:
-  uygun        tip atandı, ürün eşiği tutuyor, makale/kuyrukla yinelenmiyor
+  uygun        tip atandı, ürün eşiği tutuyor, makale/kuyrukla yinelenmiyor.
+               Tip sinyali yoksa veya doğrulanmış ürün yoksa (ticari niyet hariç)
+               bilgi yazısına düşer; bilgi yazısı ürün istemez.
   yinelenen    mevcut makale, tamamlanmış sorgu veya yakın niyetle çakışıyor
-  incelenecek  tip sinyali yok ya da ürün sayısı eşiğin altında
+  incelenecek  başka bağlam, genel yorum, ticari niyette ürün yokluğu
+               veya eşiğin altındaki kısmi ürün sayısı
   elendi       bozuk, alakasız veya istenmeyen niyet
 """
 import argparse
@@ -238,16 +241,32 @@ def siniflandir(pool, categories, products, articles_dir=ARTICLES, log=None):
     }
     kabul_edilen = defaultdict(list)  # (kategori, alt) -> kabul edilen sorgular
 
-    # Kendi katmanımızı baştan değerlendir: ham tipi geri yükle. Böylece aynı
-    # havuz üzerinde ikinci çalıştırma aynı sonucu verir.
+    # Uygun kayıtlar (elle eklenen bilgi konuları dahil) yeniden elenmez.
+    # Diğerleri ham tipe dönüp baştan sınıflanır.
+    korunan = set()
     for e in pool:
         s = e.get("siniflandirma")
+        if isinstance(s, dict) and s.get("durum") == "uygun" and s.get("tip"):
+            # Başlıksız bilgi yeniden kurulur; elle yazılmış H1'li kayıt korunur.
+            if not (s.get("tip") == "bilgi" and not str(e.get("h1") or "").strip()):
+                e["tip_onerisi"] = s["tip"]
+                korunan.add(id(e))
+                rapor["dokunulmayan"] += 1
+                rapor["durum"]["uygun"] += 1
+                rapor["tip"][s["tip"]] += 1
+                cat = str(e.get("kategori") or "").strip()
+                sub = str(e.get("alt") or "").strip()
+                if cat and sub:
+                    kabul_edilen[(cat, sub)].append(_kelimeler(e.get("sorgu")))
+                continue
         if isinstance(s, dict):
             if "ham_tip_onerisi" not in s:
                 s["ham_tip_onerisi"] = None  # ilk sürüm yalnızca None kayıtları işledi
             e["tip_onerisi"] = s["ham_tip_onerisi"]
 
     for e in pool:
+        if id(e) in korunan:
+            continue
         if e.get("tip_onerisi") and not e.get("siniflandirma"):
             rapor["dokunulmayan"] += 1
             continue
@@ -284,19 +303,30 @@ def siniflandir(pool, categories, products, articles_dir=ARTICLES, log=None):
                     tip = tip_belirle(sorgu)
                     urun_sayisi = urun.get((cat, sub), 0)
                     if not tip:
-                        durum, neden = "incelenecek", "tip sinyali yok"
+                        tip = "bilgi"
+                        neden = "tip sinyali yok; bilgi yazısı"
                     else:
                         gerekli = gerekli_urun(tip)
                         if urun_sayisi < gerekli:
-                            durum = "incelenecek"
-                            neden = f"ürün eşiği ({urun_sayisi}/{gerekli})"
-                        else:
-                            q = _kelimeler(sorgu)
-                            for onceki in kabul_edilen[(cat, sub)]:
-                                if _jaccard(q, onceki) >= 0.7:
-                                    durum, neden = "yinelenen", "yakın niyet"
-                                    eslesen = "yakın niyet"
-                                    break
+                            if urun_sayisi == 0 and tip != "ticari":
+                                tip = "bilgi"
+                                neden = "doğrulanmış ürün yok; bilgi yazısı"
+                            else:
+                                durum = "incelenecek"
+                                neden = f"ürün eşiği ({urun_sayisi}/{gerekli})"
+                    if durum == "uygun":
+                        q = _kelimeler(sorgu)
+                        for onceki in kabul_edilen[(cat, sub)]:
+                            if _jaccard(q, onceki) >= 0.7:
+                                durum, neden = "yinelenen", "yakın niyet"
+                                eslesen = "yakın niyet"
+                                break
+                if durum == "uygun" and tip == "bilgi":
+                    baslik = _yayin_basligi(sorgu, e.get("h1"))
+                    if not baslik:
+                        durum, neden = "incelenecek", "başlık kurulamadı"
+                    elif not str(e.get("h1") or "").strip():
+                        e["h1"] = baslik
 
         sinif = {
             "durum": durum, "tip": tip, "neden": neden, "urun": urun_sayisi,
@@ -321,6 +351,15 @@ def siniflandir(pool, categories, products, articles_dir=ARTICLES, log=None):
         if durum == "uygun" and len(rapor["ornek"]) < 15:
             rapor["ornek"].append((tip, sorgu, cat, sub, urun_sayisi))
     return rapor
+
+
+def _yayin_basligi(sorgu, h1=""):
+    """Bilgi yazısının H1'i. Kurulamazsa veya sorgu eleniyorsa boş."""
+    import otomatik
+    baslik = str(h1 or "").strip() or otomatik.dogal_baslik(sorgu)
+    if not baslik or otomatik.baslik_bozuk(baslik) or otomatik.cop_mu(sorgu):
+        return ""
+    return baslik
 
 
 def _yaz(pool, path=POOL_PATH):

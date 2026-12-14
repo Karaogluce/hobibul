@@ -193,30 +193,36 @@ düzenleme; değişiklikleri `templates/`, `static/` ve `content/` altında yap.
 
 `.github/workflows/gunluk-makale.yml` her 30 dakikada bir (UTC **:07** ve **:37**) `otomatik.py` çalıştırır.
 `*/30` dakika :00 ve :30'a denk gelir; GitHub Actions bu dilimleri yük altında geciktirir veya düşürür.
-Hedef, Türkiye takvim gününde (Europe/Istanbul) **3 yayınlanmış makale** ve bunların üstüne
-**2 arama-talebi makalesi**dir (toplam 5). Talep akışı düzenli 3 bittikten sonra çalışır;
+Hedef, Türkiye takvim gününde (Europe/Istanbul) **6 yayınlanmış makale** (her biri ayrı ana kategoride) ve bunların üstüne
+**2 arama-talebi makalesi**dir (toplam 8). Talep akışı düzenli 6 bittikten sonra çalışır;
 `GSC_HEDEF` ile değişir (varsayılan 2). Kaynak `content/analytics_gsc.json` (gösterim, sonra
 tıklama); dosya yoksa `content/gsc_seed_queries.json`. Yakın sorgular tek hedefte birleşir.
 Sorgu daha önce yazıldıysa veya mevcut bir makale onu zaten karşılıyorsa yeni yazı açılmaz;
 ikinci durumda loga `mevcut makaleyi güçlendir` düşer. Kota dolarsa talep akışı durur, düzenli
 makaleler kalır. Betik
 `content/uretim_log.json` içindeki `makaleler` kayıtlarının `tarih` alanından bugün üretilenleri sayar
-ve yalnızca kalanı yazar (`3 - bugün`). Kayıtta tarih yoksa üretim anındaki İstanbul günü yazılır.
-Düzenli gün doluysa `Bugünün 3 makalesi tamam` denir; arama talebi kotası açıksa Gemini yalnızca o akış için çağrılır. Elle tetikte düzenli tavan yine 3'tür.
+ve yalnızca kalanı yazar (`6 - bugün`). Kayıtta tarih yoksa üretim anındaki İstanbul günü yazılır.
+Düzenli gün doluysa `Bugünün 6 makalesi tamam` denir; arama talebi kotası açıksa Gemini yalnızca o akış için çağrılır. Elle tetikte düzenli tavan yine 6'dır.
 
 Her biten makale hemen diske ve loga yazılır. Gemini 503/UNAVAILABLE, zaman aşımı, bağlantı hatası
-veya 429 kotasında bitenler korunur ve iş **exit 0** ile biter; sonraki tur kaldığı yerden devam eder.
-Eksik `GEMINI_API_KEY` hâlâ kırmızı fail. Üretilen dosyalar her çalışmada commit edilip push edilir
+veya 429 kotasında bitenler korunur ve gün bitmeden iş **exit 0** ile biter; sonraki tur kaldığı yerden devam eder.
+Kuyruk boşsa veya İstanbul saati 23:00'tan sonra hâlâ 0 makale yayınlandıysa iş **kırmızı** biter.
+Eksik `GEMINI_API_KEY` de kırmızı fail. Üretilen dosyalar her çalışmada commit edilip push edilir
 (`git fetch` + `reset --hard origin/main`, yeniden üret, push 3 deneme). GA4 işi ile aynı
 `site-yayin` grubunda sıraya girer (`cancel-in-progress: false`).
-İş zaman aşımı 45 dakikadır.
+İş zaman aşımı 90 dakikadır.
+
+`.github/workflows/konu-kuyrugu.yml` her pazar `konu_kesfet.py` ile havuza yeni sorgu ekler (mevcut kayıtları silmez)
+ve `havuz_siniflandir.py --yaz` ile sınıflandırır. Tip sinyali olmayan veya doğrulanmış ürünü olmayan
+(ticari niyet hariç) sorgular bilgi yazısı olur. Bu iş Gemini çağırmaz ve makale yayınlamaz.
+Kuyruk hâlâ boşsa o iş de kırmızı biter.
 
 Sıra ticari niyettedir: önce `content/konu_havuzu.json` içinde `tip_onerisi: "ticari"` olan konular, sonra her alt
 kategori için bir başlangıç seti. `nedir`, `nasıl yazılır`, il adı ve yabancı dil sorguları havuzdan ve Google
 önerilerinden elenir. Aynı alt kategoriye art arda günlerde yazı eklenmez; son iki günde üretim yapılan grup
 kuyrukta taze grupların arkasına düşer. Başlıktaki belirgin kelimelerle eşleşmeyen ürünler makaleye alınmaz,
-böylece "lego model ai" gibi otomatik tamamlama artıkları ve başlıkla ilgisiz setler elenir. Kapıdan geçen metin düzenli akışta en az 1000 kelimedir; arama talebi akışında taban 1500'dür. Yumuşak hedef ticari konularda 1200, diğer tiplerde 1000, arama talebinde 1500 kelimedir.
-Kısa kalan veya `finishReason: MAX_TOKENS` ile kesilen taslak, reddedilmeden önce eksik bölümleri tamamlayan bir devam çağrısından geçer. Alt sınır düşürülmez.
+böylece "lego model ai" gibi otomatik tamamlama artıkları ve başlıkla ilgisiz setler elenir. Kapı alt sınırı bilgi yazısında 800, diğer düzenli tiplerde 1000, arama talebinde 1500 kelimedir. Prompt aynı sayıyı zorunlu alt sınır olarak söyler; hedefe ulaştıktan sonra dolgu yazılmaz. Yumuşak hedef ticari konularda 1200, diğer tiplerde 1000, arama talebinde 1500 kelimedir.
+Kısa kalan veya `finishReason: MAX_TOKENS` ile kesilen taslak, reddedilmeden önce eksik bölümleri tamamlayan bir devam çağrısından geçer. Devam çağrısı da aynı alt sınırı söyler.
 
 Kurulum (bir kerelik): GitHub → Settings → Secrets and variables → Actions
 - **Secrets (zorunlu):** `GEMINI_API_KEY` — [Google AI Studio](https://aistudio.google.com) anahtarı. Yoksa iş makale üretmeden durur.
@@ -230,8 +236,9 @@ Kurulum (bir kerelik): GitHub → Settings → Secrets and variables → Actions
   AI Studio'daki ad değiştiyse güncel flash adını bu variable'a yaz. Ana model zaten
   `gemini-flash-lite-latest` ise yedeği ondan farklı bir güncel flash yap.
   Günlük kota algılanınca beklenmeden yedek modele geçilir. Kota dolunca, ya da 503/UNAVAILABLE,
-  zaman aşımı veya bağlantı hatası sürerse biten makaleler kaydedilir ve iş **exit 0** ile biter
-  (schedule kırmızı görünmez; sonraki tur dener). Eksik `GEMINI_API_KEY` hâlâ kırmızı fail.
+  zaman aşımı veya bağlantı hatası sürerse biten makaleler kaydedilir ve gün bitmeden iş **exit 0** ile biter
+  (sonraki tur dener). Kuyruk boşsa veya gün sonunda 0 yayın varsa schedule kırmızı biter.
+  Eksik `GEMINI_API_KEY` hâlâ kırmızı fail.
   Kota her gece Pasifik saatiyle 00:00'da sıfırlanır. Dakikalık 429 yine bekleyip yeniden dener.
 
 Kalite kapıları (geçemeyen makale yayınlanmaz, `content/uretim_log.json` → `atlanan`): minimum kelime,

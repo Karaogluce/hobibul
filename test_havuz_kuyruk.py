@@ -7,6 +7,7 @@ import unittest
 from unittest import mock
 
 import havuz_siniflandir as hs
+import konu_kesfet
 import otomatik
 
 KATEGORILER = [
@@ -132,12 +133,53 @@ class HavuzSiniflandirmaTest(_GeciciMakaleler):
     def test_elenen_ve_inceleme_bekleyen_sinif_verisi_bozulmaz(self):
         pool = [
             havuz_kaydi("çadır fiyatları ucuz", "outdoor", "cadir"),
-            havuz_kaydi("çadır kumaş türleri", "outdoor", "cadir"),
+            havuz_kaydi("çadır nasıl çizilir", "outdoor", "cadir"),
         ]
         self.siniflandir(pool, urunler(outdoor__cadir=3))
         self.assertEqual(pool[0]["siniflandirma"]["durum"], "elendi")
         self.assertEqual(pool[1]["siniflandirma"]["durum"], "incelenecek")
-        self.assertEqual(pool[1]["siniflandirma"]["neden"], "tip sinyali yok")
+        self.assertEqual(pool[1]["siniflandirma"]["neden"], "başka bağlam (inceleme)")
+
+    def test_tipsiz_sorgu_bilgi_yazisi_olur(self):
+        pool = [havuz_kaydi("çadır kumaş türleri", "outdoor", "cadir")]
+        self.siniflandir(pool, urunler(outdoor__cadir=3))
+        self.assertEqual(pool[0]["siniflandirma"]["durum"], "uygun")
+        self.assertEqual(pool[0]["tip_onerisi"], "bilgi")
+        self.assertIn("bilgi yazısı", pool[0]["siniflandirma"]["neden"])
+        self.assertTrue(pool[0].get("h1"))
+        self.assertIsNone(otomatik.baslik_bozuk(pool[0]["h1"]))
+
+    def test_il_adi_bilgi_yazisi_olmaz(self):
+        pool = [havuz_kaydi("çadır ankara kampı", "outdoor", "cadir")]
+        self.siniflandir(pool, urunler(outdoor__cadir=3))
+        self.assertEqual(pool[0]["siniflandirma"]["durum"], "incelenecek")
+        self.assertEqual(pool[0]["siniflandirma"]["neden"], "başlık kurulamadı")
+        self.assertIsNone(pool[0]["tip_onerisi"])
+
+    def test_urunsuz_bilgiye_duser_ticari_kalir(self):
+        pool = [
+            havuz_kaydi("matara nasıl temizlenir", "outdoor", "matara"),
+            havuz_kaydi("en iyi matara markası", "outdoor", "matara"),
+        ]
+        self.siniflandir(pool, urunler())
+        self.assertEqual(pool[0]["tip_onerisi"], "bilgi")
+        self.assertEqual(pool[0]["siniflandirma"]["durum"], "uygun")
+        self.assertEqual(pool[1]["siniflandirma"]["durum"], "incelenecek")
+        self.assertIn("ürün eşiği (0/3)", pool[1]["siniflandirma"]["neden"])
+        self.assertIsNone(pool[1]["tip_onerisi"])
+
+    def test_uygun_kayit_ikinci_turda_dusmez(self):
+        pool = [havuz_kaydi("kamp ateşi nasıl yakılır", "outdoor", "cadir", tip="bilgi")]
+        pool[0]["h1"] = "Kamp Ateşi Nasıl Yakılır?"
+        pool[0]["siniflandirma"] = {
+            "durum": "uygun", "tip": "bilgi", "neden": "elle eklendi",
+            "urun": 0, "ham_tip_onerisi": "bilgi",
+        }
+        rapor = self.siniflandir(pool, urunler())
+        self.assertEqual(pool[0]["tip_onerisi"], "bilgi")
+        self.assertEqual(pool[0]["siniflandirma"]["durum"], "uygun")
+        self.assertEqual(pool[0]["siniflandirma"]["neden"], "elle eklendi")
+        self.assertEqual(rapor["dokunulmayan"], 1)
 
 
 class AdilSiraTest(unittest.TestCase):
@@ -308,6 +350,20 @@ subcategory: cadir
         self.assertEqual(otomatik.baslik_bozuk("Lego model ai"), "artefakt")
         self.assertEqual(otomatik.baslik_bozuk("Dj seti adı"), "artefakt")
         self.assertIsNone(otomatik.baslik_bozuk("Çadır Nasıl Kurulur?"))
+
+    def test_havuza_yeni_sorgu_eklenir_eski_korunur(self):
+        eski = [{"sorgu": "Kamp Ateşi", "kategori": "outdoor", "alt": "kampcilik",
+                 "tip_onerisi": "bilgi", "h1": "Kamp Ateşi"}]
+        yeni = [
+            {"sorgu": "kamp ateşi", "kategori": "outdoor", "alt": "kampcilik", "tip_onerisi": None},
+            {"sorgu": "çadır nasıl kurulur", "kategori": "outdoor", "alt": "cadir",
+             "tip_onerisi": "nasil_yapilir"},
+        ]
+        birlesik, ek = konu_kesfet.havuza_ekle(eski, yeni)
+        self.assertEqual(ek, 1)
+        self.assertEqual(len(birlesik), 2)
+        self.assertEqual(birlesik[0]["h1"], "Kamp Ateşi")
+        self.assertEqual(birlesik[1]["sorgu"], "çadır nasıl kurulur")
 
     def test_kuyruk_deterministik(self):
         pool = [

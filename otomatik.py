@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Hobi Bul — günlük otomatik makale hattı.
 
-  python otomatik.py                  # bugünün kalanını üret (hedef 3, Europe/Istanbul)
+  python otomatik.py                  # bugünün kalanını üret (hedef 6, Europe/Istanbul)
   python otomatik.py --adet 2         # en fazla 2; günlük kalan daha azsa o kadar
   python otomatik.py --adet 2 --yayinla
   python otomatik.py --konu-listesi   # sıradaki konuları göster (API çağırmaz)
@@ -12,11 +12,12 @@ Akış: konu seç → Google Autocomplete'ten gerçek Türkçe sorguları çek �
 bölümleri tamamlayan devam çağrısı → kalite kapıları → Unsplash görselini yerel webp'ye indir → .md yaz.
 Kapıdan geçemeyen makale YAYINLANMAZ, content/uretim_log.json'a işlenir.
 
-Günlük hedef: İstanbul takvim gününde 3 düzenli makale, ardından GSC_HEDEF (varsayılan 2)
-arama-talebi / SEO brif. Sayı logdaki tarih kayıtlarından gelir.
+Günlük hedef: İstanbul takvim gününde 6 düzenli makale, her biri ayrı ana kategoride,
+ardından GSC_HEDEF (varsayılan 2) arama-talebi / SEO brif. Sayı logdaki tarih kayıtlarından gelir.
 Hedef doluysa Gemini çağrılmaz. 503/UNAVAILABLE, zaman aşımı ve 429 aynı modelde
 uzunca beklenmez; yedek modele geçilir. Modeller de susarsa biten makaleler kalır,
-çıkış kodu 0 olur; sonraki çalışma (saatlik ve telafi dilimi) kalanı dener.
+gün bitmeden çıkış kodu 0 olur; sonraki çalışma kalanı dener.
+Kuyruk boşsa veya İstanbul saati 23:00'tan sonra hâlâ 0 makale yayınlandıysa çıkış kodu 1'dir.
 
 Ortam değişkenleri: GEMINI_API_KEY, UNSPLASH_ACCESS_KEY, GEMINI_MODEL (ops.), GEMINI_MODEL_YEDEK (ops.), TASLAK_MODU (true/false)
 """
@@ -46,14 +47,18 @@ CONTENT, ARTICLES = ym.CONTENT, ym.ARTICLES
 STATIC = os.path.join(ym.BASE, "static")
 LOG_PATH = os.path.join(CONTENT, "uretim_log.json")
 POOL_PATH = os.path.join(CONTENT, "konu_havuzu.json")
-GUNLUK_HEDEF = 3
+GUNLUK_HEDEF = 6
 # Aynı gün aynı ana kategoriden en fazla bir makale.
 # Ana kategori 7 gün, alt kategori 14 gün boyunca yeniden seçilmez;
 # başka konu kalmazsa ana kategori yasağı, o da yetmezse alt kategori yasağı kalkar.
+# 14 ana kategori ve günde 6 yazı: 7 günlük pencerede taze kategori yetmeyebilir.
+# sec_cesitli yasağı kaldırınca bugün yazılmamış kategoriden seçmeye devam eder.
 GUNLUK_KATEGORI_TAVAN = 1
 KATEGORI_CEZA_GUN = 7
 ALT_ARA_GUN = 14
-TAMAM_MESAJI = "Bugünün 3 makalesi tamam"
+TAMAM_MESAJI = "Bugünün 6 makalesi tamam"
+# İstanbul saati bu saate gelmiş ve gün hâlâ 0 makaleyse iş kırmızı biter.
+GUN_SONU_SAAT = 23
 UA = {"User-Agent": "Mozilla/5.0 (HobiBul-bot)"}
 
 
@@ -73,6 +78,29 @@ def istanbul_bugun(an=None):
     elif an.tzinfo is None:
         an = an.replace(tzinfo=timezone.utc)
     return an.astimezone(_istanbul_tz()).date()
+
+
+def istanbul_an(an=None):
+    """Europe/Istanbul zamanı. an verilirse o an (test için)."""
+    if an is None:
+        an = datetime.now(timezone.utc)
+    elif an.tzinfo is None:
+        an = an.replace(tzinfo=timezone.utc)
+    return an.astimezone(_istanbul_tz())
+
+
+def gun_sonu_mu(an=None, saat=GUN_SONU_SAAT):
+    """İstanbul günü kapanış saatine geldi mi?"""
+    return istanbul_an(an).hour >= int(saat)
+
+
+def yayin_cikis_kodu(kuyruk_sayisi, yayinlanan, an=None):
+    """1: kuyruk boş veya gün sonunda hiç yayın yok. 0: iş yeşil kalabilir."""
+    if int(kuyruk_sayisi or 0) <= 0:
+        return 1
+    if int(yayinlanan or 0) <= 0 and gun_sonu_mu(an):
+        return 1
+    return 0
 
 
 YEAR = istanbul_bugun().year
@@ -149,9 +177,9 @@ TIPLER = {
              "('Sonuç' başlığı kullanma). Kategori sayfasına bir iç link ve en az 2 aff:// ürün linki ver.",
     ),
     # Doğrulanmış ürünü olmayan kategorilerde günlük üretimi sürdüren bilgi yazısı.
-    # Ürün, marka ve fiyat yazmaz; 1000 kelime, SSS ve uydurma karşıtı kontroller aynı kalır.
+    # Ürün, marka ve fiyat yazmaz. Alt sınır 800; diğer kalite kuralları aynı kalır.
     "bilgi": dict(
-        hedef=1000, hepsi=False,
+        hedef=1000, hepsi=False, taban=800,
         baslik=lambda s: f"{s} Hakkında Bilmen Gerekenler",
         yapi="Giriş (hedef sorguya ilk iki cümlede yanıt) → '## Temel Bilgiler' → '## Kimler İçin Uygun, Kimler İçin Değil?' → "
              "'## Pratik İpuçları' → '## Sıkça Sorulan Sorular' (3-4 soru) → kapanış: tek cümlelik net tavsiye "
@@ -300,7 +328,7 @@ def bugun_uretilen_say(log, bugun):
         if tarih != bugun:
             continue
         anahtar = str(item.get("anahtar") or item.get("slug") or "").strip()
-        # Arama-talebi makaleleri günlük 3'lük tavana yazılmaz; kendi kotası vardır.
+        # Arama-talebi makaleleri günlük 6'lık tavana yazılmaz; kendi kotası vardır.
         if not anahtar or anahtar.startswith("talep:") or anahtar in seen:
             continue
         seen.add(anahtar)
@@ -1393,28 +1421,80 @@ def kelime_hedef(tip):
 
 
 DUZENLI_TABAN = 1000
-# Kuyruk bu sayının altına düşünce GitHub Actions'a görünür uyarı yazılır.
-KUYRUK_UYARI_ESIGI = 15
+# 6 makale/gün için yaklaşık 4 günlük tampon. Altına düşünce uyarı yazılır.
+KUYRUK_UYARI_ESIGI = GUNLUK_HEDEF * 4
+_KISA_KELIME = re.compile(r"kısa \((\d+) kelime")
 
 
 def kuyruk_uyarilari(sayi):
-    """Kalan düzenli konu sayısına göre ::warning:: satırları. Boş liste: uyarı yok."""
+    """Kalan düzenli konu sayısına göre uyarı satırları. Boş liste: uyarı yok.
+
+    Boş kuyruk ::error:: basar; işin kırmızı bitmesi yayin_cikis_kodu ile olur.
+    """
     sayi = int(sayi or 0)
     if sayi <= 0:
-        return ["::warning::Konu kuyruğu boş: yeni konu eklenmeden düzenli makale üretilemez. "
-                "content/konu_havuzu.json dosyasına elle konu ekleyin."]
+        return ["::error::Konu kuyruğu boş: düzenli makale üretilemez. "
+                "Haftalık konu kuyruğu işi yeni konu ekleyene kadar iş kırmızı biter."]
     if sayi < KUYRUK_UYARI_ESIGI:
-        return [f"::warning::Konu kuyruğu azaldı: {sayi} konu kaldı (eşik {KUYRUK_UYARI_ESIGI}). "
-                "content/konu_havuzu.json dosyasına yeni konu ekleyin."]
+        gun = max(1, KUYRUK_UYARI_ESIGI // GUNLUK_HEDEF)
+        return [f"::warning::Konu kuyruğu azaldı: {sayi} konu kaldı "
+                f"(eşik {KUYRUK_UYARI_ESIGI}, yaklaşık {gun} gün). "
+                "Haftalık konu kuyruğu işi havuzu doldurur."]
     return []
 
 
 def _yayin_tabani(tip):
-    """Kapı alt sınırı. Düzenli yazı 1000, arama talebi kayıttaki taban."""
+    """Kapı alt sınırı. Bilgi yazısı 800, diğer düzenli yazılar 1000, arama talebi kayıttaki taban."""
     ozel = TIPLER.get(tip, {}).get("taban")
     if ozel:
         return int(ozel)
     return DUZENLI_TABAN
+
+
+def ret_artik_gecersiz(kayit):
+    """Eski kısa reddi, bu tipin güncel alt sınırını tutuyorsa artık ret değildir."""
+    if not isinstance(kayit, dict):
+        return False
+    m = _KISA_KELIME.search(str(kayit.get("neden") or ""))
+    if not m:
+        return False
+    tip = str(kayit.get("anahtar") or "").split(":", 1)[0]
+    if tip not in TIPLER:
+        return False
+    return int(m.group(1)) >= _yayin_tabani(tip)
+
+
+def ret_sayaclari(log):
+    """Anahtar -> hâlâ geçerli ret sayısı. Eşiği geçmiş eski kısa retler sayılmaz."""
+    fails = {}
+    for x in (log or {}).get("atlanan") or []:
+        if not isinstance(x, dict) or not x.get("anahtar") or ret_artik_gecersiz(x):
+            continue
+        fails[x["anahtar"]] = fails.get(x["anahtar"], 0) + 1
+    return fails
+
+
+def secilebilir_kuyruk(products, cats, log, bugun, rapor=None):
+    """Üretime hazır düzenli konular. Bitmiş ve hâlâ elenen konular düşer."""
+    if rapor is None:
+        rapor = {}
+    have = {fn[:-3] for fn in os.listdir(ARTICLES)} if os.path.isdir(ARTICLES) else set()
+    fails = ret_sayaclari(log)
+    done_keys = set(done_anahtarlari(log or {}))
+    done_sorgu = {k.rsplit(":", 1)[-1] for k in done_keys if str(k).count(":") >= 3}
+    if not isinstance(bugun, str):
+        bugun = bugun.isoformat()
+    gecmis = kategori_sayaclari(log, bugun)
+    queue = []
+    for t in topic_queue(products, cats, log=log, rapor=rapor):
+        if t["key"] in done_keys or ym.slugify(t["title"]) in have:
+            continue
+        if t.get("sorgu_slug") in done_sorgu:
+            continue
+        if not konu_denenebilir(t["key"], fails, t.get("cat"), gecmis):
+            continue
+        queue.append(t)
+    return queue
 
 
 def _urun_bloku(prods):
@@ -1447,7 +1527,10 @@ def build_prompt(t, prods, sugg, guide=""):
     bilgi = t["tip"] == "bilgi"
     plist = ("(bu yazıda ürün önerilmez; ürün, marka veya model adı kullanma)"
              if bilgi else _urun_bloku(prods))
-    hedef = t.get("hedef") or kelime_hedef(t["tip"])
+    taban = _yayin_tabani(t["tip"])
+    hedef = int(t.get("hedef") or kelime_hedef(t["tip"]))
+    if hedef < taban:
+        hedef = taban
     sq = "\n".join(f"- {s}" for s in sugg) or "- (sorgu bulunamadı; konuyla ilgili doğal sorular kullan)"
     zorunlu = ("HER ÜRÜN için en az bir kez" if cfg["hepsi"] else "en az 2 ürün için")
     urun_kurali = ("3. Ürün, marka veya model adı yazma; aff:// linki verme."
@@ -1461,7 +1544,8 @@ def build_prompt(t, prods, sugg, guide=""):
     alt_yol = f"/kategori/{t['cat']}/{t['sub']}/" if t.get("sub") and t["sub"] != "_main" else f"/kategori/{t['cat']}/"
     if t["tip"] == "talep":
         uzunluk = (
-            f"- En az {hedef} kelime yaz. Sorguyu ilk paragrafta doğal Türkçeyle cevapla; kelimeyi doldurmak için aynı öğüdü tekrarlama.\n"
+            f"- En az {taban} kelime yaz; bu alt sınırın altı yayınlanmaz. Yaklaşık {hedef} kelime hedefle. "
+            "Sorguyu ilk paragrafta doğal Türkçeyle cevapla; kelimeyi doldurmak için aynı öğüdü tekrarlama.\n"
             "- En az 6 adet \"## \" bölümü yaz. Her ## bölümünde en az iki paragraf olsun.\n"
             "- '## Sıkça Sorulan Sorular' altında en az 4 soru olsun; her soru ### başlık.\n"
             f"- Kategoriye bir iç link ver: [{t['sub_name']}]({alt_yol})\n"
@@ -1470,7 +1554,9 @@ def build_prompt(t, prods, sugg, guide=""):
         )
     else:
         uzunluk = (
-            f"- Yaklaşık {hedef} kelime yeterli. Konu tamamlandığında sırf kelime sayısını artırmak için uzatma; gereksiz genel bilgi, tekrar ve dolgu cümle yazma.\n"
+            f"- En az {taban} kelime yaz; bu alt sınırın altı yayınlanmaz. Yaklaşık {hedef} kelime hedefle.\n"
+            "- Hedefe ulaştıktan sonra sırf kelime sayısını artırmak için uzatma; gereksiz genel bilgi, tekrar ve dolgu cümle yazma.\n"
+            "- Alt sınıra dolguyla değil, eksik bölüm ve somut örnekle ulaş.\n"
             "- En az 4 adet \"## \" bölümü yaz; her ## bölümünde en az iki paragraf olsun.\n"
             "- Her bölümü somut bir durumdan aç. Gerekçeyi ürün verisine bağla. Aynı öğüdü yeni başlık altında tekrarlama."
         )
@@ -1983,15 +2069,16 @@ def devam_prompt(taslak, t, prods, guide, finish_reason, tam_bicim=False):
     """Kısa veya kesik taslağı dolguya kaçmadan eksik bölümlerle tamamlat."""
     cfg = TIPLER[t["tip"]]
     simdi = len((taslak or "").split())
+    taban = _yayin_tabani(t["tip"])
     if finish_reason == "MAX_TOKENS":
         durum = (
             "Taslak token sınırında kesildi; cümle yarım kalmış olabilir. "
-            "Kaldığın yerden tamamla, sonra eksik bölümleri yaz."
+            f"Kaldığın yerden tamamla. Yayın alt sınırı {taban} kelime; altındaysan eksik bölümleri yaz."
         )
     else:
         durum = (
-            f"Taslak {simdi} kelime ve güvenlik tabanı {GUVENLIK_TABANI}. Erken durmuş. "
-            "Eksik bölümleri ve ince kalan bölümleri işle."
+            f"Taslak {simdi} kelime ve yayın alt sınırı {taban}. Erken durmuş. "
+            f"Eksik bölümleri yazarak en az {taban} kelimeye çıkar."
         )
     if tam_bicim:
         cikti = """ÇIKTI BİÇİMİ (tam olarak böyle, kod bloğu yok):
@@ -2013,7 +2100,7 @@ BEKLENEN YAPI: {cfg['yapi']}
 DURUM: {durum}
 
 UZUNLUK:
-- Şu an yaklaşık {simdi} kelime. Yalnızca eksik kalan bölümleri ve yarım cümleleri tamamla; konu tamamsa sırf daha uzun olsun diye yeni paragraf yazma.
+- Şu an yaklaşık {simdi} kelime. Yayın alt sınırı {taban} kelime. Altındaysan eksik bölümleri somut durum ve ayrımlarla tamamla; dolgu yazma. Alt sınıra ulaştıktan sonra sırf daha uzun olsun diye yeni paragraf yazma.
 - Dolgu cümle, eş anlamlı tekrar, boş övgü ve aynı öğüdün yeni başlık altında yeniden sıralanması yasak. Her eklenen paragraf yeni bir durum, ayrım veya gerekçe taşısın.
 
 YAPILACAKLAR:
@@ -2995,7 +3082,7 @@ def _plan_isle(log, anahtar, slug, tarih, kat, sub, baslik, ek_sayim):
 
 
 def cesitlilik_plani(gun_sayisi=7, baslangic=None, log=None, products=None, cats=None, bugunden=False):
-    """Önümüzdeki günlerin 3 düzenli + 2 talep/brif planı. Gemini çağırmaz.
+    """Önümüzdeki günlerin 6 düzenli + 2 talep/brif planı. Gemini çağırmaz.
 
     Bugün zaten yazı varsa plan yarından başlar. bugunden=True ise bugünün
     kalan kotasından başlar. Seçilen konu log kopyasına işlenir.
@@ -3016,10 +3103,7 @@ def cesitlilik_plani(gun_sayisi=7, baslangic=None, log=None, products=None, cats
     gun = datetime.strptime(baslangic, "%Y-%m-%d").date()
     for _ in range(max(1, int(gun_sayisi))):
         tarih = gun.isoformat()
-        fails = {}
-        for x in log.get("atlanan") or []:
-            if isinstance(x, dict) and x.get("anahtar"):
-                fails[x["anahtar"]] = fails.get(x["anahtar"], 0) + 1
+        fails = ret_sayaclari(log)
         done_keys = set(done_anahtarlari(log))
         have = {fn[:-3] for fn in os.listdir(ARTICLES)} if os.path.isdir(ARTICLES) else set()
         for item in log.get("makaleler") or []:
@@ -3294,9 +3378,20 @@ def main():
     ap.add_argument("--yayinla", action="store_true", help="taslak yerine yayına hazır yaz")
     ap.add_argument("--taslak", action="store_true")
     ap.add_argument("--konu-listesi", action="store_true")
+    ap.add_argument("--kuyruk-denetle", action="store_true",
+                    help="Seçilebilir konu sayısını bas. Kuyruk boşsa çıkış kodu 1. Üretmez.")
     ap.add_argument("--cesitlilik-plan", type=int, default=0,
                     help="Önümüzdeki N günün konu planını bas. Üretmez.")
     a = ap.parse_args()
+    if a.kuyruk_denetle:
+        products, cats = ym.load("products.json"), ym.load("categories.json")
+        log = load_log()
+        rapor = {}
+        kuyruk = secilebilir_kuyruk(products, cats, log, istanbul_bugun().isoformat(), rapor)
+        print(f"Seçilebilir düzenli konu: {len(kuyruk)} (uyarı eşiği {KUYRUK_UYARI_ESIGI}).")
+        for satir in kuyruk_uyarilari(len(kuyruk)):
+            print(satir)
+        return 1 if len(kuyruk) <= 0 else 0
     if a.kisa_yenile:
         return kisa_yenile(a.kisa_yenile)
     if a.cesitlilik_plan:
@@ -3316,18 +3411,8 @@ def main():
         a.adet = 0
 
     products, cats = ym.load("products.json"), ym.load("categories.json")
-    have = {fn[:-3] for fn in os.listdir(ARTICLES)} if os.path.isdir(ARTICLES) else set()
-    fails = {}
-    for x in log["atlanan"]:
-        fails[x["anahtar"]] = fails.get(x["anahtar"], 0) + 1
-    done_keys = set(done_anahtarlari(log))
-    done_sorgu = {k.rsplit(":", 1)[-1] for k in done_keys if k.count(":") >= 3}
     rapor = {}
-    gecmis_bugun = kategori_sayaclari(log, bugun)
-    queue = [t for t in topic_queue(products, cats, log=log, rapor=rapor)
-             if t["key"] not in done_keys and ym.slugify(t["title"]) not in have
-             and t.get("sorgu_slug") not in done_sorgu
-             and konu_denenebilir(t["key"], fails, t.get("cat"), gecmis_bugun)]
+    queue = secilebilir_kuyruk(products, cats, log, bugun, rapor)
     if rapor.get("benzer"):
         print(f"! benzer başlık: {rapor['benzer']} konu kuyruğa alınmadı; sıra başka konuya geçti")
     if rapor.get("bozuk_baslik"):
@@ -3355,7 +3440,7 @@ def main():
                 secim.append((t.get("kaynak") or "talep", gun["tarih"], t))
             if len(secim) >= 10:
                 break
-        print("Sıradaki 10 konu (düzenli kota 3, arama talebi 2):")
+        print(f"Sıradaki 10 konu (düzenli kota {GUNLUK_HEDEF}, arama talebi {gsc_hedef()}):")
         for i, (tur, tarih, t) in enumerate(secim[:10], 1):
             print(f"  {i}. {tarih}  {tur}  {t.get('cat')}/{t.get('sub')}  {t.get('title')}")
         if len(secim) < 10:
@@ -3364,7 +3449,7 @@ def main():
 
     if a.adet <= 0 and talep_kalan <= 0:
         _gun_ozeti(bugun, log, rapor, 0, 0, False, kuyruk=len(queue))
-        return
+        return _yayin_sonuc_kodu(len(queue), log, bugun)
 
     draft_env = os.environ.get("TASLAK_MODU", "false").strip().lower() not in ("false", "0", "hayir", "hayır")
     draft = False if a.yayinla else (True if a.taslak else draft_env)
@@ -3395,6 +3480,7 @@ def main():
         print("Arama talebi bu çalışmada denenmedi: Gemini modelleri yanıt vermedi. Sonraki çalışma kalanı yazar.")
     save_log(log)
     _gun_ozeti(bugun, log, rapor, made, talep_made, kota, kuyruk=len(queue))
+    return _yayin_sonuc_kodu(len(queue), log, bugun)
 
 
 def _duzenli_uret(queue, adet, products, key, models, model_idx, ukey, log, draft, bugun, yedek_acik):
@@ -3448,5 +3534,14 @@ def _duzenli_uret(queue, adet, products, key, models, model_idx, ukey, log, draf
     return made, False
 
 
+def _yayin_sonuc_kodu(kuyruk_sayisi, log, bugun):
+    """Boş kuyruk veya gün sonunda 0 yayın: 1. Gün içi geçici durak: 0."""
+    yayin = bugun_uretilen_say(log, bugun) + bugun_talep_say(log, bugun)
+    kod = yayin_cikis_kodu(kuyruk_sayisi, yayin)
+    if kod and int(kuyruk_sayisi or 0) > 0:
+        print("::error::İstanbul günü bitti ve bugün yayınlanan makale yok. İş kırmızı biter.")
+    return kod
+
+
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main() or 0)
