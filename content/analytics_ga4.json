@@ -1,11 +1,7 @@
 {
- "generated_at": "2026-12-13",
+ "generated_at": "2026-12-14",
  "period_days": 30,
  "visitors_daily": [
-  {
-   "date": "2026-11-13",
-   "users": 1
-  },
   {
    "date": "2026-11-14",
    "users": 3
@@ -81,12 +77,16 @@
   {
    "date": "2026-12-13",
    "users": 1
+  },
+  {
+   "date": "2026-12-14",
+   "users": 1
   }
  ],
  "channels": [
   {
    "name": "Organic Search",
-   "sessions": 27
+   "sessions": 26
   },
   {
    "name": "Direct",
@@ -137,9 +137,9 @@
    "views": 1
   },
   {
-   "path": "/makale/deri-isciligi-baslangic-seti-ilk-alinacaklar-2026/",
-   "slug": "deri-isciligi-baslangic-seti-ilk-alinacaklar-2026",
-   "title": "Deri İşçiliği Başlangıç Seti: İlk Alınacaklar (2026)",
+   "path": "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w50/",
+   "slug": "bu-haftanin-en-cok-satan-kitaplari-2026-w50",
+   "title": "Bu Haftanın En Çok Satan 3 Kitabı (7 Aralık 2026)",
    "views": 1
   },
   {
