@@ -1,12 +1,12 @@
 {
  "tanim": "govde_gelen, başka bir makalenin gövdesinden gelen benzersiz iç linktir. Üst menü, altbilgi ve ekmek kırıntısı bu sayıda yoktur. yetim: yayındaki makale ya da içinde makalesi olan kategori sayfası, govde_gelen 0 veya 1 ise. Makalesi olmayan kategori sayfası menüden ulaşılır; alakasız gövde linki eklenmez ve makalesiz listesindedir. toplam_gelen, üretilmiş HTML içindeki diğer sayfalardan gelen benzersiz linktir. tik, ana sayfadan tıklama derinliğidir. gsc_oncelik, analytics_gsc.json içinde ortalama pozisyonu 8-20 olan sorguya denk sayfadır; dosya yoksa veya ok değilse boş kalır.",
  "ozet": {
-  "makale": 103,
+  "makale": 105,
   "kategori": 82,
-  "yetim_makale": 56,
-  "yetim_kategori": 19,
-  "yetim": 75,
-  "makalesiz_kategori": 33,
+  "yetim_makale": 58,
+  "yetim_kategori": 20,
+  "yetim": 78,
+  "makalesiz_kategori": 31,
   "sitemap_linksiz": [],
   "uc_tik_disi": [],
   "gsc_dosyasi": true,
@@ -14,6 +14,18 @@
   "gsc_hedef": []
  },
  "yetimler": [
+  {
+   "yol": "/kategori/bilim-astronomi/teleskop-astronomi/",
+   "tur": "kategori",
+   "baslik": "Teleskop & Astronomi",
+   "kategori": "bilim-astronomi",
+   "alt_kategori": "teleskop-astronomi",
+   "govde_gelen": 0,
+   "toplam_gelen": 5,
+   "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
   {
    "yol": "/kategori/spor-fitness/yuzme/",
    "tur": "kategori",
@@ -69,7 +81,7 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
    "govde_gelen": 0,
-   "toplam_gelen": 197,
+   "toplam_gelen": 199,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -81,7 +93,7 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
    "govde_gelen": 0,
-   "toplam_gelen": 197,
+   "toplam_gelen": 199,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -142,7 +154,7 @@
    "alt_kategori": "bahcecilik",
    "govde_gelen": 0,
    "toplam_gelen": 8,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -153,7 +165,7 @@
    "kategori": "bahce-bitki",
    "alt_kategori": "bahcecilik",
    "govde_gelen": 0,
-   "toplam_gelen": 197,
+   "toplam_gelen": 9,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -213,7 +225,7 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
-   "toplam_gelen": 197,
+   "toplam_gelen": 13,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -249,7 +261,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 0,
-   "toplam_gelen": 197,
+   "toplam_gelen": 199,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -285,8 +297,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
    "govde_gelen": 0,
-   "toplam_gelen": 13,
-   "tik": 1,
+   "toplam_gelen": 12,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -333,7 +345,19 @@
    "kategori": "muzik",
    "alt_kategori": "gitar",
    "govde_gelen": 0,
-   "toplam_gelen": 197,
+   "toplam_gelen": 199,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
+   "yol": "/makale/ev-bitkileri-nasil-bakilir/",
+   "tur": "makale",
+   "baslik": "Ev Bitkileri Nasıl Bakılır?",
+   "kategori": "bahce-bitki",
+   "alt_kategori": "ev-bitkileri",
+   "govde_gelen": 0,
+   "toplam_gelen": 199,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -345,7 +369,7 @@
    "kategori": "bilim-astronomi",
    "alt_kategori": "meteoroloji",
    "govde_gelen": 0,
-   "toplam_gelen": 6,
+   "toplam_gelen": 7,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -369,7 +393,7 @@
    "kategori": "bilim-astronomi",
    "alt_kategori": "kimya-deney",
    "govde_gelen": 0,
-   "toplam_gelen": 5,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -394,7 +418,7 @@
    "alt_kategori": "mikroskop",
    "govde_gelen": 0,
    "toplam_gelen": 6,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -431,6 +455,18 @@
    "govde_gelen": 0,
    "toplam_gelen": 7,
    "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
+   "yol": "/makale/teleskop-astronomi-fizik/",
+   "tur": "makale",
+   "baslik": "Teleskop Astronomi Fizik",
+   "kategori": "bilim-astronomi",
+   "alt_kategori": "teleskop-astronomi",
+   "govde_gelen": 0,
+   "toplam_gelen": 199,
+   "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -1107,13 +1143,6 @@
    "tik": 2
   },
   {
-   "yol": "/kategori/bahce-bitki/ev-bitkileri/",
-   "baslik": "Ev Bitkileri",
-   "govde_gelen": 1,
-   "toplam_gelen": 5,
-   "tik": 2
-  },
-  {
    "yol": "/kategori/bahce-bitki/teraryum/",
    "baslik": "Teraryum & Sukulent",
    "govde_gelen": 0,
@@ -1128,17 +1157,10 @@
    "tik": 2
   },
   {
-   "yol": "/kategori/bilim-astronomi/teleskop-astronomi/",
-   "baslik": "Teleskop & Astronomi",
-   "govde_gelen": 0,
-   "toplam_gelen": 4,
-   "tik": 2
-  },
-  {
    "yol": "/kategori/seyahat-gezi/",
    "baslik": "Seyahat & Gezi",
    "govde_gelen": 0,
-   "toplam_gelen": 197,
+   "toplam_gelen": 199,
    "tik": 1
   },
   {
@@ -1173,7 +1195,7 @@
    "yol": "/kategori/yazilim-kodlama/",
    "baslik": "Yazılım & Kodlama",
    "govde_gelen": 0,
-   "toplam_gelen": 197,
+   "toplam_gelen": 199,
    "tik": 1
   },
   {
@@ -1463,7 +1485,7 @@
    "alt_kategori": "okuma",
    "govde_gelen": 0,
    "icerik_gelen": 8,
-   "toplam_gelen": 197,
+   "toplam_gelen": 199,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1476,8 +1498,8 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
    "govde_gelen": 0,
-   "icerik_gelen": 17,
-   "toplam_gelen": 197,
+   "icerik_gelen": 14,
+   "toplam_gelen": 199,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1712,7 +1734,7 @@
    "govde_gelen": 0,
    "icerik_gelen": 8,
    "toplam_gelen": 8,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
    "makale_sayisi": null
@@ -1724,8 +1746,8 @@
    "kategori": "bahce-bitki",
    "alt_kategori": "bahcecilik",
    "govde_gelen": 0,
-   "icerik_gelen": 8,
-   "toplam_gelen": 197,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1795,7 +1817,7 @@
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
    "icerik_gelen": 13,
-   "toplam_gelen": 197,
+   "toplam_gelen": 13,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1837,7 +1859,7 @@
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 0,
    "icerik_gelen": 11,
-   "toplam_gelen": 197,
+   "toplam_gelen": 199,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1878,9 +1900,9 @@
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
    "govde_gelen": 0,
-   "icerik_gelen": 13,
-   "toplam_gelen": 13,
-   "tik": 1,
+   "icerik_gelen": 12,
+   "toplam_gelen": 12,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
    "makale_sayisi": null
@@ -1935,7 +1957,7 @@
    "alt_kategori": "gitar",
    "govde_gelen": 0,
    "icerik_gelen": 13,
-   "toplam_gelen": 197,
+   "toplam_gelen": 199,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2081,6 +2103,20 @@
    "govde_kaynaklar": [
     "/makale/raspberry-pi-5-baslangic-kiti/"
    ],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/ev-bitkileri-nasil-bakilir/",
+   "tur": "makale",
+   "baslik": "Ev Bitkileri Nasıl Bakılır?",
+   "kategori": "bahce-bitki",
+   "alt_kategori": "ev-bitkileri",
+   "govde_gelen": 0,
+   "icerik_gelen": 5,
+   "toplam_gelen": 199,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [],
    "makale_sayisi": null
   },
   {
@@ -2270,8 +2306,8 @@
    "kategori": "bilim-astronomi",
    "alt_kategori": "meteoroloji",
    "govde_gelen": 0,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2414,8 +2450,8 @@
    "kategori": "bilim-astronomi",
    "alt_kategori": "kimya-deney",
    "govde_gelen": 0,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2579,7 +2615,7 @@
    "govde_gelen": 0,
    "icerik_gelen": 6,
    "toplam_gelen": 6,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
    "makale_sayisi": null
@@ -2744,8 +2780,8 @@
    "kategori": "bahce-bitki",
    "alt_kategori": "bahcecilik",
    "govde_gelen": 3,
-   "icerik_gelen": 9,
-   "toplam_gelen": 9,
+   "icerik_gelen": 10,
+   "toplam_gelen": 10,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2798,6 +2834,20 @@
     "/makale/3d-yazici-alirken-nelere-bakmali-ender-3-v3-vs-bambu-lab-a1-mini/",
     "/makale/raspberry-pi-5-baslangic-kiti/"
    ],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/teleskop-astronomi-fizik/",
+   "tur": "makale",
+   "baslik": "Teleskop Astronomi Fizik",
+   "kategori": "bilim-astronomi",
+   "alt_kategori": "teleskop-astronomi",
+   "govde_gelen": 0,
+   "icerik_gelen": 7,
+   "toplam_gelen": 199,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [],
    "makale_sayisi": null
   },
   {
@@ -2927,7 +2977,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 5,
-   "toplam_gelen": 197,
+   "toplam_gelen": 199,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3019,7 +3069,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 16,
-   "toplam_gelen": 197,
+   "toplam_gelen": 199,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3157,7 +3207,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 18,
-   "toplam_gelen": 197,
+   "toplam_gelen": 199,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3250,7 +3300,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 15,
-   "toplam_gelen": 197,
+   "toplam_gelen": 199,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3348,7 +3398,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 19,
-   "toplam_gelen": 197,
+   "toplam_gelen": 199,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3458,7 +3508,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 7,
-   "toplam_gelen": 197,
+   "toplam_gelen": 199,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3579,7 +3629,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 5,
-   "toplam_gelen": 197,
+   "toplam_gelen": 199,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3673,7 +3723,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 9,
-   "toplam_gelen": 197,
+   "toplam_gelen": 199,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3754,8 +3804,8 @@
    "kategori": "bahce-bitki",
    "alt_kategori": "",
    "govde_gelen": 3,
-   "icerik_gelen": 11,
-   "toplam_gelen": 197,
+   "icerik_gelen": 12,
+   "toplam_gelen": 199,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3763,7 +3813,7 @@
     "/makale/bonsai-nasil-toprak-sever/",
     "/makale/emekliler-icin-hobiler/"
    ],
-   "makale_sayisi": 9
+   "makale_sayisi": 10
   },
   {
    "yol": "/kategori/bahce-bitki/bahcecilik/",
@@ -3787,15 +3837,16 @@
    "baslik": "Ev Bitkileri",
    "kategori": "bahce-bitki",
    "alt_kategori": "ev-bitkileri",
-   "govde_gelen": 1,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "govde_gelen": 2,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
+    "/makale/ev-bitkileri-nasil-bakilir/",
     "/makale/evde-yapilacak-hobiler/"
    ],
-   "makale_sayisi": 0
+   "makale_sayisi": 1
   },
   {
    "yol": "/kategori/bahce-bitki/bonsai/",
@@ -3836,7 +3887,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 10,
-   "toplam_gelen": 197,
+   "toplam_gelen": 199,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3917,15 +3968,15 @@
    "kategori": "bilim-astronomi",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 5,
-   "toplam_gelen": 197,
+   "icerik_gelen": 6,
+   "toplam_gelen": 199,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/hava-meteoroloji-baslangic-seti-ilk-alinacaklar-2026/",
     "/makale/kimya-deney-baslangic-seti-ilk-alinacaklar-2026/"
    ],
-   "makale_sayisi": 3
+   "makale_sayisi": 4
   },
   {
    "yol": "/kategori/bilim-astronomi/teleskop-astronomi/",
@@ -3934,12 +3985,12 @@
    "kategori": "bilim-astronomi",
    "alt_kategori": "teleskop-astronomi",
    "govde_gelen": 0,
-   "icerik_gelen": 4,
-   "toplam_gelen": 4,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
-   "makale_sayisi": 0
+   "makale_sayisi": 1
   },
   {
    "yol": "/kategori/bilim-astronomi/mikroskop/",
@@ -3997,7 +4048,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 1,
-   "toplam_gelen": 197,
+   "toplam_gelen": 199,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -4067,7 +4118,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 1,
-   "toplam_gelen": 197,
+   "toplam_gelen": 199,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -4137,7 +4188,7 @@
    "alt_kategori": "",
    "govde_gelen": 4,
    "icerik_gelen": 7,
-   "toplam_gelen": 197,
+   "toplam_gelen": 199,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [

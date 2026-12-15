@@ -62,7 +62,9 @@
   "bilgi:bahce-bitki:bahcecilik:sonbaharda-bahce-bakimi-kisa-hazirlik-adimlari",
   "bilgi:yazi-edebiyat:okuma:okuma-hizini-artirirken-anlamayi-kaybetmemek",
   "bilgi:muzik:gitar:gitarda-akor-gecislerini-hizlandiran-pratik-rutini",
-  "bilgi:spor-fitness:yoga-pilates:yoga-akisini-evde-kurmak-icin-alan-ve-ekipman-duzeni"
+  "bilgi:spor-fitness:yoga-pilates:yoga-akisini-evde-kurmak-icin-alan-ve-ekipman-duzeni",
+  "bilgi:bahce-bitki:ev-bitkileri:ev-bitkileri-nasil-bakilir",
+  "bilgi:bilim-astronomi:teleskop-astronomi:teleskop-astronomi-fizik"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -124,7 +126,9 @@
   "SJK01GnfZG4",
   "w_qTfiPbjbg",
   "Q7zscqQpS28",
-  "5Io0sH2XEdk"
+  "5Io0sH2XEdk",
+  "1KYprL0KevE",
+  "OmR8BHt-q4E"
  ],
  "atlanan": [
   {
@@ -2578,6 +2582,16 @@
    "anahtar": "bilgi:spor-fitness:yoga-pilates:yoga-akisini-evde-kurmak-icin-alan-ve-ekipman-duzeni",
    "tarih": "2026-11-27",
    "slug": "yoga-akisini-evde-kurmak-icin-alan-ve-ekipman-duzeni"
+  },
+  {
+   "anahtar": "bilgi:bahce-bitki:ev-bitkileri:ev-bitkileri-nasil-bakilir",
+   "tarih": "2026-12-15",
+   "slug": "ev-bitkileri-nasil-bakilir"
+  },
+  {
+   "anahtar": "bilgi:bilim-astronomi:teleskop-astronomi:teleskop-astronomi-fizik",
+   "tarih": "2026-12-15",
+   "slug": "teleskop-astronomi-fizik"
   }
  ],
  "talep": [
