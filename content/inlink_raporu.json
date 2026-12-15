@@ -1,11 +1,11 @@
 {
  "tanim": "govde_gelen, başka bir makalenin gövdesinden gelen benzersiz iç linktir. Üst menü, altbilgi ve ekmek kırıntısı bu sayıda yoktur. yetim: yayındaki makale ya da içinde makalesi olan kategori sayfası, govde_gelen 0 veya 1 ise. Makalesi olmayan kategori sayfası menüden ulaşılır; alakasız gövde linki eklenmez ve makalesiz listesindedir. toplam_gelen, üretilmiş HTML içindeki diğer sayfalardan gelen benzersiz linktir. tik, ana sayfadan tıklama derinliğidir. gsc_oncelik, analytics_gsc.json içinde ortalama pozisyonu 8-20 olan sorguya denk sayfadır; dosya yoksa veya ok değilse boş kalır.",
  "ozet": {
-  "makale": 100,
+  "makale": 103,
   "kategori": 82,
-  "yetim_makale": 53,
+  "yetim_makale": 56,
   "yetim_kategori": 19,
-  "yetim": 72,
+  "yetim": 75,
   "makalesiz_kategori": 33,
   "sitemap_linksiz": [],
   "uc_tik_disi": [],
@@ -45,7 +45,7 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
    "govde_gelen": 0,
-   "toplam_gelen": 7,
+   "toplam_gelen": 4,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -69,7 +69,19 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
    "govde_gelen": 0,
-   "toplam_gelen": 194,
+   "toplam_gelen": 197,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
+   "yol": "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w51/",
+   "tur": "makale",
+   "baslik": "Bu Haftanın En Çok Satan 3 Kitabı (15 Aralık 2026)",
+   "kategori": "yazi-edebiyat",
+   "alt_kategori": "okuma",
+   "govde_gelen": 0,
+   "toplam_gelen": 197,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -129,7 +141,7 @@
    "kategori": "bahce-bitki",
    "alt_kategori": "bahcecilik",
    "govde_gelen": 0,
-   "toplam_gelen": 194,
+   "toplam_gelen": 8,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -141,7 +153,7 @@
    "kategori": "bahce-bitki",
    "alt_kategori": "bahcecilik",
    "govde_gelen": 0,
-   "toplam_gelen": 194,
+   "toplam_gelen": 197,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -189,8 +201,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
-   "toplam_gelen": 194,
-   "tik": 1,
+   "toplam_gelen": 12,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -201,7 +213,7 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
-   "toplam_gelen": 194,
+   "toplam_gelen": 197,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -213,7 +225,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 0,
-   "toplam_gelen": 8,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -225,8 +237,20 @@
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 0,
-   "toplam_gelen": 8,
+   "toplam_gelen": 9,
    "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
+   "yol": "/makale/en-cok-satan-kutu-oyun-2026-w51/",
+   "tur": "makale",
+   "baslik": "Bu Haftanın En Çok Satan 3 Kutu Oyunu Ürünü (15 Aralık 2026)",
+   "kategori": "koleksiyon",
+   "alt_kategori": "masaustu-oyun",
+   "govde_gelen": 0,
+   "toplam_gelen": 197,
+   "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -237,7 +261,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
    "govde_gelen": 0,
-   "toplam_gelen": 12,
+   "toplam_gelen": 11,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -249,8 +273,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
    "govde_gelen": 0,
-   "toplam_gelen": 13,
-   "tik": 1,
+   "toplam_gelen": 12,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -261,7 +285,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
    "govde_gelen": 0,
-   "toplam_gelen": 194,
+   "toplam_gelen": 13,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -273,7 +297,7 @@
    "kategori": "muzik",
    "alt_kategori": "gitar",
    "govde_gelen": 0,
-   "toplam_gelen": 7,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -285,7 +309,7 @@
    "kategori": "muzik",
    "alt_kategori": "gitar",
    "govde_gelen": 0,
-   "toplam_gelen": 11,
+   "toplam_gelen": 12,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -298,6 +322,18 @@
    "alt_kategori": "gitar",
    "govde_gelen": 0,
    "toplam_gelen": 12,
+   "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
+   "yol": "/makale/en-cok-satan-muzik-2026-w51/",
+   "tur": "makale",
+   "baslik": "Bu Haftanın En Çok Satan 3 Müzik aleti Ürünü (15 Aralık 2026)",
+   "kategori": "muzik",
+   "alt_kategori": "gitar",
+   "govde_gelen": 0,
+   "toplam_gelen": 197,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -1102,7 +1138,7 @@
    "yol": "/kategori/seyahat-gezi/",
    "baslik": "Seyahat & Gezi",
    "govde_gelen": 0,
-   "toplam_gelen": 194,
+   "toplam_gelen": 197,
    "tik": 1
   },
   {
@@ -1137,7 +1173,7 @@
    "yol": "/kategori/yazilim-kodlama/",
    "baslik": "Yazılım & Kodlama",
    "govde_gelen": 0,
-   "toplam_gelen": 194,
+   "toplam_gelen": 197,
    "tik": 1
   },
   {
@@ -1197,7 +1233,7 @@
    "baslik": "2 Kişilik Kutu Oyunları: Türkiye'de Satılan Kutular",
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
-   "govde_gelen": 7,
+   "govde_gelen": 8,
    "icerik_gelen": 13,
    "toplam_gelen": 13,
    "tik": 1,
@@ -1205,6 +1241,7 @@
    "govde_kaynaklar": [
     "/makale/aile-kutu-oyunlari/",
     "/makale/en-cok-satan-kutu-oyun-2026-w46/",
+    "/makale/en-cok-satan-kutu-oyun-2026-w51/",
     "/makale/en-cok-satan-lego-2026-w48/",
     "/makale/en-cok-satan-lego-2026-w49/",
     "/makale/en-cok-satan-lego-2026-w50/",
@@ -1236,14 +1273,15 @@
    "baslik": "Aile Kutu Oyunları: Türkiye'de Çocuklu Masaya Uyanlar",
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
-   "govde_gelen": 5,
-   "icerik_gelen": 9,
-   "toplam_gelen": 9,
+   "govde_gelen": 6,
+   "icerik_gelen": 10,
+   "toplam_gelen": 10,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/2-kisilik-kutu-oyunlari/",
     "/makale/en-cok-satan-kutu-oyun-2026-w46/",
+    "/makale/en-cok-satan-kutu-oyun-2026-w51/",
     "/makale/en-iyi-kutu-oyunlari-2026/",
     "/makale/evde-yapilacak-hobiler/",
     "/makale/yilbasi-hediyesi-kutu-oyunlari/"
@@ -1396,8 +1434,8 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
    "govde_gelen": 0,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 4,
+   "toplam_gelen": 4,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1424,8 +1462,22 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
    "govde_gelen": 0,
-   "icerik_gelen": 16,
-   "toplam_gelen": 194,
+   "icerik_gelen": 8,
+   "toplam_gelen": 197,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w51/",
+   "tur": "makale",
+   "baslik": "Bu Haftanın En Çok Satan 3 Kitabı (15 Aralık 2026)",
+   "kategori": "yazi-edebiyat",
+   "alt_kategori": "okuma",
+   "govde_gelen": 0,
+   "icerik_gelen": 17,
+   "toplam_gelen": 197,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1608,9 +1660,9 @@
    "baslik": "Elektro Gitar Başlangıç Seti: Gitar, Amfi ve İlk Pedal",
    "kategori": "muzik",
    "alt_kategori": "gitar",
-   "govde_gelen": 5,
-   "icerik_gelen": 13,
-   "toplam_gelen": 13,
+   "govde_gelen": 6,
+   "icerik_gelen": 14,
+   "toplam_gelen": 14,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1618,6 +1670,7 @@
     "/makale/en-cok-satan-muzik-2026-w47/",
     "/makale/en-cok-satan-muzik-2026-w48/",
     "/makale/en-cok-satan-muzik-2026-w49/",
+    "/makale/en-cok-satan-muzik-2026-w51/",
     "/makale/sifirdan-gitar-ogrenmek/"
    ],
    "makale_sayisi": null
@@ -1658,7 +1711,7 @@
    "alt_kategori": "bahcecilik",
    "govde_gelen": 0,
    "icerik_gelen": 8,
-   "toplam_gelen": 194,
+   "toplam_gelen": 8,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1672,7 +1725,7 @@
    "alt_kategori": "bahcecilik",
    "govde_gelen": 0,
    "icerik_gelen": 8,
-   "toplam_gelen": 194,
+   "toplam_gelen": 197,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1727,9 +1780,9 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
-   "icerik_gelen": 13,
-   "toplam_gelen": 194,
-   "tik": 1,
+   "icerik_gelen": 12,
+   "toplam_gelen": 12,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
    "makale_sayisi": null
@@ -1742,7 +1795,7 @@
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
    "icerik_gelen": 13,
-   "toplam_gelen": 194,
+   "toplam_gelen": 197,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1755,8 +1808,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 0,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1769,9 +1822,23 @@
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 0,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/en-cok-satan-kutu-oyun-2026-w51/",
+   "tur": "makale",
+   "baslik": "Bu Haftanın En Çok Satan 3 Kutu Oyunu Ürünü (15 Aralık 2026)",
+   "kategori": "koleksiyon",
+   "alt_kategori": "masaustu-oyun",
+   "govde_gelen": 0,
+   "icerik_gelen": 11,
+   "toplam_gelen": 197,
+   "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
    "makale_sayisi": null
@@ -1783,8 +1850,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
    "govde_gelen": 0,
-   "icerik_gelen": 12,
-   "toplam_gelen": 12,
+   "icerik_gelen": 11,
+   "toplam_gelen": 11,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1797,9 +1864,9 @@
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
    "govde_gelen": 0,
-   "icerik_gelen": 13,
-   "toplam_gelen": 13,
-   "tik": 1,
+   "icerik_gelen": 12,
+   "toplam_gelen": 12,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
    "makale_sayisi": null
@@ -1812,7 +1879,7 @@
    "alt_kategori": "lego-model",
    "govde_gelen": 0,
    "icerik_gelen": 13,
-   "toplam_gelen": 194,
+   "toplam_gelen": 13,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1825,8 +1892,8 @@
    "kategori": "muzik",
    "alt_kategori": "gitar",
    "govde_gelen": 0,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 4,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1839,8 +1906,8 @@
    "kategori": "muzik",
    "alt_kategori": "gitar",
    "govde_gelen": 0,
-   "icerik_gelen": 11,
-   "toplam_gelen": 11,
+   "icerik_gelen": 12,
+   "toplam_gelen": 12,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1855,6 +1922,20 @@
    "govde_gelen": 0,
    "icerik_gelen": 12,
    "toplam_gelen": 12,
+   "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/en-cok-satan-muzik-2026-w51/",
+   "tur": "makale",
+   "baslik": "Bu Haftanın En Çok Satan 3 Müzik aleti Ürünü (15 Aralık 2026)",
+   "kategori": "muzik",
+   "alt_kategori": "gitar",
+   "govde_gelen": 0,
+   "icerik_gelen": 13,
+   "toplam_gelen": 197,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1932,15 +2013,16 @@
    "baslik": "En İyi Kutu Oyunları 2026: Türkiye'de Satılanlar",
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
-   "govde_gelen": 6,
-   "icerik_gelen": 12,
-   "toplam_gelen": 12,
+   "govde_gelen": 7,
+   "icerik_gelen": 13,
+   "toplam_gelen": 13,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/2-kisilik-kutu-oyunlari/",
     "/makale/aile-kutu-oyunlari/",
     "/makale/en-cok-satan-kutu-oyun-2026-w46/",
+    "/makale/en-cok-satan-kutu-oyun-2026-w51/",
     "/makale/evde-yapilacak-hobiler/",
     "/makale/puzzle-aksesuarlari-masa-yapistirici-cerceve/",
     "/makale/yilbasi-hediyesi-kutu-oyunlari/"
@@ -2149,9 +2231,9 @@
    "baslik": "Gitar Nasıl Çalınır? Tutuş, Temel Akor ve İlk Ritim",
    "kategori": "muzik",
    "alt_kategori": "gitar",
-   "govde_gelen": 5,
-   "icerik_gelen": 10,
-   "toplam_gelen": 10,
+   "govde_gelen": 6,
+   "icerik_gelen": 11,
+   "toplam_gelen": 11,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2159,6 +2241,7 @@
     "/makale/en-cok-satan-muzik-2026-w47/",
     "/makale/en-cok-satan-muzik-2026-w48/",
     "/makale/en-cok-satan-muzik-2026-w49/",
+    "/makale/en-cok-satan-muzik-2026-w51/",
     "/makale/sifirdan-gitar-ogrenmek/"
    ],
    "makale_sayisi": null
@@ -2170,8 +2253,8 @@
    "kategori": "muzik",
    "alt_kategori": "gitar",
    "govde_gelen": 2,
-   "icerik_gelen": 12,
-   "toplam_gelen": 12,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2508,8 +2591,8 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
    "govde_gelen": 2,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2639,9 +2722,9 @@
    "baslik": "Sıfırdan Gitar Öğrenmek: Doğru Ekipmanla Başla (2026)",
    "kategori": "muzik",
    "alt_kategori": "gitar",
-   "govde_gelen": 5,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "govde_gelen": 6,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2649,6 +2732,7 @@
     "/makale/en-cok-satan-muzik-2026-w47/",
     "/makale/en-cok-satan-muzik-2026-w48/",
     "/makale/en-cok-satan-muzik-2026-w49/",
+    "/makale/en-cok-satan-muzik-2026-w51/",
     "/makale/evde-yapilacak-hobiler/"
    ],
    "makale_sayisi": null
@@ -2756,15 +2840,16 @@
    "baslik": "Yetişkin Hobi Setleri: Hangisi Alınır? (Boyama, Maket, Diamond Painting)",
    "kategori": "el-sanatlari",
    "alt_kategori": "diamond-painting",
-   "govde_gelen": 4,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "govde_gelen": 5,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w46/",
     "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w47/",
     "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w50/",
+    "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w51/",
     "/makale/diamond-painting-nedir-nasil-yapilir/"
    ],
    "makale_sayisi": null
@@ -2842,7 +2927,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 5,
-   "toplam_gelen": 194,
+   "toplam_gelen": 197,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2934,7 +3019,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 16,
-   "toplam_gelen": 194,
+   "toplam_gelen": 197,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3071,15 +3156,15 @@
    "kategori": "muzik",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 17,
-   "toplam_gelen": 194,
+   "icerik_gelen": 18,
+   "toplam_gelen": 197,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/gitar-nasil-calinir/",
     "/makale/sifirdan-gitar-ogrenmek/"
    ],
-   "makale_sayisi": 15
+   "makale_sayisi": 16
   },
   {
    "yol": "/kategori/muzik/gitar/",
@@ -3088,15 +3173,15 @@
    "kategori": "muzik",
    "alt_kategori": "gitar",
    "govde_gelen": 2,
-   "icerik_gelen": 14,
-   "toplam_gelen": 14,
+   "icerik_gelen": 15,
+   "toplam_gelen": 15,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/elektro-gitar-baslangic-seti-gitar-amfi-ve-ilk-pedal/",
     "/makale/sifirdan-gitar-ogrenmek/"
    ],
-   "makale_sayisi": 9
+   "makale_sayisi": 10
   },
   {
    "yol": "/kategori/muzik/klavye-piyano/",
@@ -3165,7 +3250,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 15,
-   "toplam_gelen": 194,
+   "toplam_gelen": 197,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3262,15 +3347,15 @@
    "kategori": "koleksiyon",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 18,
-   "toplam_gelen": 194,
+   "icerik_gelen": 19,
+   "toplam_gelen": 197,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/aile-kutu-oyunlari/",
     "/makale/en-iyi-kutu-oyunlari-2026/"
    ],
-   "makale_sayisi": 16
+   "makale_sayisi": 17
   },
   {
    "yol": "/kategori/koleksiyon/pul-para/",
@@ -3355,15 +3440,15 @@
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 2,
-   "icerik_gelen": 12,
-   "toplam_gelen": 12,
+   "icerik_gelen": 13,
+   "toplam_gelen": 13,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/aile-kutu-oyunlari/",
     "/makale/en-iyi-kutu-oyunlari-2026/"
    ],
-   "makale_sayisi": 6
+   "makale_sayisi": 7
   },
   {
    "yol": "/kategori/spor-fitness/",
@@ -3373,7 +3458,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 7,
-   "toplam_gelen": 194,
+   "toplam_gelen": 197,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3494,7 +3579,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 5,
-   "toplam_gelen": 194,
+   "toplam_gelen": 197,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3588,7 +3673,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 9,
-   "toplam_gelen": 194,
+   "toplam_gelen": 197,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3670,7 +3755,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 11,
-   "toplam_gelen": 194,
+   "toplam_gelen": 197,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3751,7 +3836,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 10,
-   "toplam_gelen": 194,
+   "toplam_gelen": 197,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3833,7 +3918,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 5,
-   "toplam_gelen": 194,
+   "toplam_gelen": 197,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3912,7 +3997,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 1,
-   "toplam_gelen": 194,
+   "toplam_gelen": 197,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -3982,7 +4067,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 1,
-   "toplam_gelen": 194,
+   "toplam_gelen": 197,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -4050,17 +4135,18 @@
    "baslik": "Yazı & Edebiyat",
    "kategori": "yazi-edebiyat",
    "alt_kategori": "",
-   "govde_gelen": 3,
-   "icerik_gelen": 6,
-   "toplam_gelen": 194,
+   "govde_gelen": 4,
+   "icerik_gelen": 7,
+   "toplam_gelen": 197,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w46/",
     "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w47/",
-    "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w50/"
+    "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w50/",
+    "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w51/"
    ],
-   "makale_sayisi": 4
+   "makale_sayisi": 5
   },
   {
    "yol": "/kategori/yazi-edebiyat/yazarlik/",
@@ -4110,18 +4196,19 @@
    "baslik": "Okuma & Kitap Kulübü",
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
-   "govde_gelen": 4,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "govde_gelen": 5,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w46/",
     "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w47/",
     "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w50/",
+    "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w51/",
     "/makale/okuma-hizini-artirirken-anlamayi-kaybetmemek/"
    ],
-   "makale_sayisi": 4
+   "makale_sayisi": 5
   }
  ]
 }
