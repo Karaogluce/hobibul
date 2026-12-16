@@ -6,14 +6,13 @@ meta_title: "Evde El Sanatları: 8 Hobi Fikri | Hobi Bul"
 meta_description: "Evde başlayabileceğin 8 el sanatı hobisi ve gerekli malzemeler: örgü, takı, ahşap ve resim için ürün önerileri ve satın alma bağlantıları."
 excerpt: "Örgüden sulu boyaya, ahşap oymacılığından takı tasarımına evde başlayabileceğin 8 el sanatı hobisini ve her biri için ihtiyacın olan malzemeleri keşfet."
 date: "2026-10-27"
-updated: "2026-11-04"
+updated: "2026-12-16"
 image: "/img/makale/el-sanatlari.webp"
 image_alt: "El sanatları için fırça, ip ve yapıştırıcılar"
 image_credit: "Unsplash"
 image_credit_url: "https://unsplash.com/s/photos/craft-supplies"
 image_source: ""
 ---
-
 ## Zihnini susturmanın en iyi yolu: Ellerini çalıştırmak
 
 Akşam eve geldiğinde telefonun ışığından yoruluyor, bitmek bilmeyen bildirimler arasında kaybolduğunu hissediyorsan ellerinle somut bir şeyler üretmenin vakti gelmiş demektir. Bir şeyler örmek, boyamak ya da ahşaba şekil vermek sadece bir boş zaman aktivitesi değil; zihnini dinlendiren ve günün stresini kapıda bırakan bir kaçış noktasıdır. Üstelik bunun için profesyonel bir atölyeye veya pahalı kurslara ihtiyacın yok; evinin bir köşesinde, doğru malzemelerle hemen başlayabilirsin.
@@ -104,7 +103,7 @@ Takı tasarımının olmazsa olmazı iyi bir pensedir. Bu setin içindeki yuvarl
 
 ### Dremel 3000 Döner Alet
 
-Eğer ahşap işlerine veya gravüre meraklıysan, Dremel senin için adeta bir İsviçre çakısı gibidir. Zımparalama, delme ve parlatma gibi birçok işi tek bir cihazla yapabilirsin. Sadece hobide değil, evdeki küçük tamir işlerinde de işine yarar.
+Eğer ahşap işlerine veya gravüre meraklıysan, Dremel senin için adeta bir İsviçre çakısı gibidir. Zımparalama, delme ve parlatma gibi birçok işi tek bir cihazla yapabilirsin. Sadece hobide değil, evdeki küçük tamir işlerinde de işine yarar. Aynı Ahşap İşleri işinin devamı [Ahşap Boyama İşleri](/makale/ahsap-boyama-isleri/) rehberinde.
 
 **Artıları:**
 - Değiştirilebilir uçları sayesinde çok amaçlıdır.

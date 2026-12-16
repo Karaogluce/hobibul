@@ -64,7 +64,12 @@
   "bilgi:muzik:gitar:gitarda-akor-gecislerini-hizlandiran-pratik-rutini",
   "bilgi:spor-fitness:yoga-pilates:yoga-akisini-evde-kurmak-icin-alan-ve-ekipman-duzeni",
   "bilgi:bahce-bitki:ev-bitkileri:ev-bitkileri-nasil-bakilir",
-  "bilgi:bilim-astronomi:teleskop-astronomi:teleskop-astronomi-fizik"
+  "bilgi:bilim-astronomi:teleskop-astronomi:teleskop-astronomi-fizik",
+  "bilgi:el-sanatlari:ahsap-isleri:ahsap-boyama-isleri",
+  "bilgi:evcil-hayvan:kus-bakimi:kus-konmaz-cicegi-bakimi",
+  "bilgi:outdoor:balikcilik:balikcilik-av-yasagi",
+  "bilgi:seyahat-gezi:backpacking:sirt-cantasi-adidas",
+  "bilgi:spor-fitness:dovus-sporlari:dovus-sporlari-adlari"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -128,7 +133,12 @@
   "Q7zscqQpS28",
   "5Io0sH2XEdk",
   "1KYprL0KevE",
-  "OmR8BHt-q4E"
+  "OmR8BHt-q4E",
+  "H-O7gUaKMow",
+  "iMpiZ1o0hqQ",
+  "dhqZNu0xtAA",
+  "Xnq6MWHMr3I",
+  "39h2bftqOEI"
  ],
  "atlanan": [
   {
@@ -2597,6 +2607,31 @@
    "anahtar": "bilgi:bilim-astronomi:teleskop-astronomi:teleskop-astronomi-fizik",
    "tarih": "2026-12-15",
    "slug": "teleskop-astronomi-fizik"
+  },
+  {
+   "anahtar": "bilgi:el-sanatlari:ahsap-isleri:ahsap-boyama-isleri",
+   "tarih": "2026-12-16",
+   "slug": "ahsap-boyama-isleri"
+  },
+  {
+   "anahtar": "bilgi:evcil-hayvan:kus-bakimi:kus-konmaz-cicegi-bakimi",
+   "tarih": "2026-12-16",
+   "slug": "kus-konmaz-cicegi-bakimi"
+  },
+  {
+   "anahtar": "bilgi:outdoor:balikcilik:balikcilik-av-yasagi",
+   "tarih": "2026-12-16",
+   "slug": "balikcilik-av-yasagi"
+  },
+  {
+   "anahtar": "bilgi:seyahat-gezi:backpacking:sirt-cantasi-adidas",
+   "tarih": "2026-12-16",
+   "slug": "sirt-cantasi-adidas"
+  },
+  {
+   "anahtar": "bilgi:spor-fitness:dovus-sporlari:dovus-sporlari-adlari",
+   "tarih": "2026-12-16",
+   "slug": "dovus-sporlari-adlari"
   }
  ],
  "talep": [

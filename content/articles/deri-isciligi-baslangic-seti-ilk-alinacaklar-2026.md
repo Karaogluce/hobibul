@@ -3,7 +3,7 @@ title: "Deri İşçiliği Başlangıç Seti: İlk Alınacaklar (2026)"
 slug: "deri-isciligi-baslangic-seti-ilk-alinacaklar-2026"
 category: "el-sanatlari"
 date: "2026-10-31"
-updated: "2026-10-31"
+updated: "2026-12-16"
 meta_title: "Deri İşçiliği Başlangıç Seti: İlk Alınacaklar | Hobi Bul"
 meta_description: "Deri işçiliği başlangıç seti arayanlar için ilk alınacak aletler, temel malzemeler ve paket önerileri bu rehberde detaylarıyla inceleniyor."
 excerpt: "Deri işçiliği başlangıç seti arayanlar için ilk alınacak aletler, temel malzemeler ve paket önerileri bu rehberde detaylarıyla inceleniyor."
@@ -16,8 +16,7 @@ image_source: "Unsplash"
 subcategory: "deri-isleri"
 draft: "false"
 ---
-
-Deri işlerine sıfırdan başlarken onlarca parçayı tek tek arayıp vakit kaybetmek yerine, temel gereçleri bir araya toplayan derli toplu bir paketle işe koyulabilirsin. İlk denemelerinde seni masraftan kurtaracak ve temel teknikleri öğrenmeni sağlayacak pratik bir paket arıyorsan seçeneğini inceleyebilirsin.
+Deri işlerine sıfırdan başlarken onlarca parçayı tek tek arayıp vakit kaybetmek yerine, temel gereçleri bir araya toplayan derli toplu bir paketle işe koyulabilirsin. İlk denemelerinde seni masraftan kurtaracak ve temel teknikleri öğrenmeni sağlayacak pratik bir paket arıyorsan seçeneğini inceleyebilirsin. Aynı Ahşap İşleri işinin devamı [ahşap boyama işleri](/makale/ahsap-boyama-isleri/) rehberinde.
 
 Kendi cüzdanını, kartlığını ya da anahtarlığını dikmek isteyen herkesin ilk karşılaştığı sorun, masanın üstünü hangi ekipmanlarla doldurması gerektiğini bilememesidir. İnternette gördüğün o göz alıcı atölye fotoğraflarında yüzlerce farklı parça yer alır; ancak işin gerçeği, başlangıç aşamasında bunların yalnızca küçük bir kısmına ihtiyaç duyacak olmandır. Yanlış gereçlerle yola çıkmak hem hevesini kırar hem de gereksiz harcamalar yapmana yol açar. Bu yüzden doğru aletleri doğru sırayla edinmek, sabır gerektiren bu uğraşta seni doğrudan sonuca ulaştırır.
 
@@ -164,4 +163,3 @@ Veg-tan deri ağaç kabukları ve bitkisel tanenlerle işlenirken krom deri kimy
 
 ### Deri boyama işlemi yaparken lekelerin önüne nasıl geçilir?
 Alkol bazlı boyalar deriye çok hızlı nüfuz eder. Lekelenmeyi engellemek için boyayı doğrudan deriye boca etmek yerine sünger ya da yün ponpon yardımıyla dairesel hareketlerle, deriyi hafifçe nemlendirerek uygulamak rengin yüzeye eşit dağılmasını sağlar.
-
