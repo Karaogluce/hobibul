@@ -4,7 +4,7 @@ slug: "evde-pizza-firini-g3-ferrari-delizia-ile-baslangic"
 category: "yemek-mutfak"
 subcategory: "ekmek-pasta"
 date: "2026-10-28"
-updated: "2026-11-09"
+updated: "2026-12-17"
 meta_title: "Evde Pizza Fırını: G3 Ferrari Delizia Rehberi | Hobi Bul"
 meta_description: "Evde pizza fırını: G3 Ferrari Delizia 400°C ve 3 taş. Ekmek makinesi sayfası doğrulanmadı. Döküm tencere ayrı bir yol olarak duruyor."
 excerpt: "İnce hamur için taş taban ve kapalı gövdeye bak. Ekmek makinesi kutusu bu turda doğrulanmadı."
@@ -62,7 +62,7 @@ Daha hafif bir şeyler arıyorsan veya sadece tepside bir şeyler pişireceksen 
 
 Pizzayı ilk kez deneyeceksen hamuru mutlaka ince açmaya çalış. Delizia'nın taş tabanı ince hamurda en iyi performansı verir. Eğer malzemeyi çok sulu tutarsan veya hamuru çok kalın bırakırsan, taşın çıtırlaştırma etkisi azalabilir. Ayrıca cihazın kapağını sürekli açıp kapatma; her açışında içerideki o değerli 400°C ısı dışarı kaçar.
 
-Temizlik konusunda da dikkatli olmalısın. Taşın üzerine dökülen unlar zamanla yanıp leke bırakabilir. Sıcak taşa asla soğuk su sürme, bu taşın çatlamasına neden olabilir. Soğumasını bekle ve kuru bir fırçayla temizle. Kahve keyfini [Filtre kahve seti](/makale/evde-filtre-kahve-baslangic-seti-ogutucu-v60-ve-tarti/) ile tamamlayabilir, et işlerini ise [mangal seti](/makale/mangal-baslangic-seti-weber-kettle-ve-olmazsa-olmaz-aksesuarlar/) tarafına bırakabilirsin. Hamur işlerine dair daha fazla bilgi için [ekmek ve pasta](/kategori/yemek-mutfak/ekmek-pasta/) kategorimize de göz atabilirsin.
+Temizlik konusunda da dikkatli olmalısın. Taşın üzerine dökülen unlar zamanla yanıp leke bırakabilir. Sıcak taşa asla soğuk su sürme, bu taşın çatlamasına neden olabilir. Soğumasını bekle ve kuru bir fırçayla temizle. Kahve keyfini [Filtre kahve seti](/makale/evde-filtre-kahve-baslangic-seti-ogutucu-v60-ve-tarti/) ile tamamlayabilir, et işlerini ise [mangal seti](/makale/mangal-baslangic-seti-weber-kettle-ve-olmazsa-olmaz-aksesuarlar/) tarafına bırakabilirsin. Hamur işlerine dair daha fazla bilgi için [ekmek ve pasta](/kategori/yemek-mutfak/ekmek-pasta/) kategorimize de göz atabilirsin. Aynı ekmek işinin devamı [Ekmek Arası Pasta](/makale/ekmek-arasi-pasta/) rehberinde.
 
 <!-- urun-havuzu -->
 ## Sayfada duran ürünler
@@ -102,4 +102,3 @@ Bütçene ve ne yapmak istediğine göre seçimini yapabilirsin.
 | Pizza + Ekmek | Delizia + | Hem çıtır pizza hem de fırında gerçek ekmek yapmak isteyenler. |
 
 Son tavsiyem; önce bir pizza fırınıyla başla, hamur işine iyice ısındıktan sonra mikser veya döküm tencere gibi eklemeleri yaparsın. Cihazı kullandıktan sonra iyice soğumasını beklemeden dolaba kaldırma. Unu taşın üzerinde değil, tezgahta kullanmaya özen göster.
-

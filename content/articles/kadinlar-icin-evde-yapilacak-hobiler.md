@@ -3,7 +3,7 @@ title: "Kadınlar İçin Evde Yapılacak 20 Hobi (Başlangıç Malzemeleriyle)"
 slug: "kadinlar-icin-evde-yapilacak-hobiler"
 category: "el-sanatlari"
 date: "2026-11-06"
-updated: "2026-11-11"
+updated: "2026-12-17"
 meta_title: "Kadınlar İçin Evde Yapılacak Hobiler: 20 Fikir | Hobi Bul"
 meta_description: "Kadınlar için evde yapılacak hobiler: örgü, mum, resim, takı ve ev bitkisi. İlk malzeme ve kime uygun olduğu, kadın terimine kilitli bir liste."
 excerpt: "Kadınlar için evde yapılacak hobiler: örgü, mum, resim, takı ve ev bitkisi. İlk malzeme ve kime uygun olduğu, kadın terimine kilitli bir liste."
@@ -77,7 +77,7 @@ Yaşam alanını kendi zevkine göre dönüştürmek, hobi saatlerini çok daha 
 
 ### Mum ve sabun yapımı
 
-Doğal soğan balmumu veya parafin kullanarak evini mis kokulu mumlarla doldurabilirsin. Detaylar için [Mum ve Sabun Yapımı](/kategori/el-sanatlari/mum-sabun/) kategorimize göz atabilirsin. 
+Doğal soğan balmumu veya parafin kullanarak evini mis kokulu mumlarla doldurabilirsin. Detaylar için [Mum ve Sabun Yapımı](/kategori/el-sanatlari/mum-sabun/) kategorimize göz atabilirsin. Aynı mum işinin devamı [Sabun Yapımı](/makale/mum-sabun-yapimi/) rehberinde.
 
 Bu süreçte yumuşak dokulu malzemelerle çalışmak önemlidir. gibi çok amaçlı yumuşak iplikler, sadece örgüde değil dekoratif projelerde de sana eşlik eder.
 

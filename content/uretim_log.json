@@ -71,7 +71,12 @@
   "bilgi:seyahat-gezi:backpacking:sirt-cantasi-adidas",
   "bilgi:spor-fitness:dovus-sporlari:dovus-sporlari-adlari",
   "bilgi:teknoloji:robotik:robotik-kodlama-anaokulu",
-  "bilgi:yazilim-kodlama:oyun-gelistirme:oyun-gelistirme-asamalari"
+  "bilgi:yazilim-kodlama:oyun-gelistirme:oyun-gelistirme-asamalari",
+  "bilgi:sanat:seramik-comlek:seramik-comlek-atolyesi",
+  "bilgi:yemek-mutfak:ekmek-pasta:ekmek-arasi-pasta",
+  "bilgi:bahce-bitki:teraryum:teraryum-sukulent-bahcesi",
+  "bilgi:el-sanatlari:mum-sabun:mum-sabun-yapimi",
+  "bilgi:koleksiyon:kart-oyunlari:kart-oyunlari-adlari"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -142,7 +147,12 @@
   "Xnq6MWHMr3I",
   "39h2bftqOEI",
   "2fr56H6rgJk",
-  "kQIdjLbCghA"
+  "kQIdjLbCghA",
+  "ZSgWcW70cTs",
+  "ykL7PUB_41U",
+  "5Ib-pZwD04U",
+  "GE23cTcUXww",
+  "3plS_ZfcaSo"
  ],
  "atlanan": [
   {
@@ -2646,6 +2656,31 @@
    "anahtar": "bilgi:yazilim-kodlama:oyun-gelistirme:oyun-gelistirme-asamalari",
    "tarih": "2026-12-17",
    "slug": "oyun-gelistirme-asamalari"
+  },
+  {
+   "anahtar": "bilgi:sanat:seramik-comlek:seramik-comlek-atolyesi",
+   "tarih": "2026-12-17",
+   "slug": "seramik-comlek-atolyesi"
+  },
+  {
+   "anahtar": "bilgi:yemek-mutfak:ekmek-pasta:ekmek-arasi-pasta",
+   "tarih": "2026-12-17",
+   "slug": "ekmek-arasi-pasta"
+  },
+  {
+   "anahtar": "bilgi:bahce-bitki:teraryum:teraryum-sukulent-bahcesi",
+   "tarih": "2026-12-17",
+   "slug": "teraryum-sukulent-bahcesi"
+  },
+  {
+   "anahtar": "bilgi:el-sanatlari:mum-sabun:mum-sabun-yapimi",
+   "tarih": "2026-12-17",
+   "slug": "mum-sabun-yapimi"
+  },
+  {
+   "anahtar": "bilgi:koleksiyon:kart-oyunlari:kart-oyunlari-adlari",
+   "tarih": "2026-12-17",
+   "slug": "kart-oyunlari-adlari"
   }
  ],
  "talep": [
