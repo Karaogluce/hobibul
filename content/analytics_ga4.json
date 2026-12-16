@@ -1,11 +1,7 @@
 {
- "generated_at": "2026-12-14",
+ "generated_at": "2026-12-16",
  "period_days": 30,
  "visitors_daily": [
-  {
-   "date": "2026-11-14",
-   "users": 3
-  },
   {
    "date": "2026-11-16",
    "users": 1
@@ -86,11 +82,11 @@
  "channels": [
   {
    "name": "Organic Search",
-   "sessions": 26
+   "sessions": 23
   },
   {
    "name": "Direct",
-   "sessions": 8
+   "sessions": 7
   }
  ],
  "top_pages": [
@@ -125,12 +121,6 @@
    "views": 2
   },
   {
-   "path": "/makale/punch-nakisi-nasil-yapilir-baslangic-seti/",
-   "slug": "punch-nakisi-nasil-yapilir-baslangic-seti",
-   "title": "Punch Nakışı Nasıl Yapılır? Başlangıç Seti ve İlk Proje Rehberi",
-   "views": 2
-  },
-  {
    "path": "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w46/",
    "slug": "bu-haftanin-en-cok-satan-kitaplari-2026-w46",
    "title": "Bu Haftanın En Çok Satan 3 Kitabı (9 Kasım 2026)",
@@ -152,6 +142,12 @@
    "path": "/makale/en-cok-satan-lego-2026-w48/",
    "slug": "en-cok-satan-lego-2026-w48",
    "title": "Bu Haftanın En Çok Satan 3 LEGO ve model Ürünü (23 Kasım 2026)",
+   "views": 1
+  },
+  {
+   "path": "/makale/en-cok-satan-lego-2026-w50/",
+   "slug": "en-cok-satan-lego-2026-w50",
+   "title": "Bu Haftanın En Çok Satan 3 LEGO ve model Ürünü (7 Aralık 2026)",
    "views": 1
   }
  ]
