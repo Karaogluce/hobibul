@@ -69,7 +69,8 @@
   "bilgi:evcil-hayvan:kus-bakimi:kus-konmaz-cicegi-bakimi",
   "bilgi:outdoor:balikcilik:balikcilik-av-yasagi",
   "bilgi:seyahat-gezi:backpacking:sirt-cantasi-adidas",
-  "bilgi:spor-fitness:dovus-sporlari:dovus-sporlari-adlari"
+  "bilgi:spor-fitness:dovus-sporlari:dovus-sporlari-adlari",
+  "bilgi:teknoloji:robotik:robotik-kodlama-anaokulu"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -138,7 +139,8 @@
   "iMpiZ1o0hqQ",
   "dhqZNu0xtAA",
   "Xnq6MWHMr3I",
-  "39h2bftqOEI"
+  "39h2bftqOEI",
+  "2fr56H6rgJk"
  ],
  "atlanan": [
   {
@@ -2632,6 +2634,11 @@
    "anahtar": "bilgi:spor-fitness:dovus-sporlari:dovus-sporlari-adlari",
    "tarih": "2026-12-16",
    "slug": "dovus-sporlari-adlari"
+  },
+  {
+   "anahtar": "bilgi:teknoloji:robotik:robotik-kodlama-anaokulu",
+   "tarih": "2026-12-16",
+   "slug": "robotik-kodlama-anaokulu"
   }
  ],
  "talep": [
@@ -2704,6 +2711,13 @@
    "durum": "yazildi",
    "tarih": "2026-11-20",
    "slug": "amigurumi-baslangic-seti"
+  },
+  {
+   "sorgu": "robotik kodlama robotu",
+   "anahtar": "talep:robotik-kodlama-robotu",
+   "durum": "guclendir",
+   "tarih": "2026-12-16",
+   "slug": ""
   }
  ]
 }

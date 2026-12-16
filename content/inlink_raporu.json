@@ -1,12 +1,12 @@
 {
  "tanim": "govde_gelen, başka bir makalenin gövdesinden gelen benzersiz iç linktir. Üst menü, altbilgi ve ekmek kırıntısı bu sayıda yoktur. yetim: yayındaki makale ya da içinde makalesi olan kategori sayfası, govde_gelen 0 veya 1 ise. Makalesi olmayan kategori sayfası menüden ulaşılır; alakasız gövde linki eklenmez ve makalesiz listesindedir. toplam_gelen, üretilmiş HTML içindeki diğer sayfalardan gelen benzersiz linktir. tik, ana sayfadan tıklama derinliğidir. gsc_oncelik, analytics_gsc.json içinde ortalama pozisyonu 8-20 olan sorguya denk sayfadır; dosya yoksa veya ok değilse boş kalır.",
  "ozet": {
-  "makale": 110,
+  "makale": 111,
   "kategori": 82,
-  "yetim_makale": 62,
-  "yetim_kategori": 26,
-  "yetim": 88,
-  "makalesiz_kategori": 25,
+  "yetim_makale": 63,
+  "yetim_kategori": 27,
+  "yetim": 90,
+  "makalesiz_kategori": 24,
   "sitemap_linksiz": [],
   "uc_tik_disi": [],
   "gsc_dosyasi": true,
@@ -69,7 +69,7 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 204,
+   "toplam_gelen": 205,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -117,7 +117,7 @@
    "kategori": "outdoor",
    "alt_kategori": "balikcilik",
    "govde_gelen": 0,
-   "toplam_gelen": 204,
+   "toplam_gelen": 205,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -165,7 +165,7 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
    "govde_gelen": 0,
-   "toplam_gelen": 204,
+   "toplam_gelen": 8,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -201,7 +201,7 @@
    "kategori": "spor-fitness",
    "alt_kategori": "dovus-sporlari",
    "govde_gelen": 0,
-   "toplam_gelen": 204,
+   "toplam_gelen": 205,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -489,7 +489,7 @@
    "kategori": "evcil-hayvan",
    "alt_kategori": "kus-bakimi",
    "govde_gelen": 0,
-   "toplam_gelen": 204,
+   "toplam_gelen": 205,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -531,13 +531,25 @@
    "govde_kaynaklar": []
   },
   {
+   "yol": "/makale/robotik-kodlama-anaokulu/",
+   "tur": "makale",
+   "baslik": "Robotik Kodlama Anaokulu",
+   "kategori": "teknoloji",
+   "alt_kategori": "robotik",
+   "govde_gelen": 0,
+   "toplam_gelen": 205,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
    "yol": "/makale/sirt-cantasi-adidas/",
    "tur": "makale",
    "baslik": "Sırt Çantası Adidas",
    "kategori": "seyahat-gezi",
    "alt_kategori": "backpacking",
    "govde_gelen": 0,
-   "toplam_gelen": 204,
+   "toplam_gelen": 205,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -549,7 +561,7 @@
    "kategori": "teknoloji",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 7,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -561,7 +573,7 @@
    "kategori": "teknoloji",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 7,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -812,6 +824,20 @@
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/oyuncu-mouse-ve-klavye-seti-redragon-ve-logitech/"
+   ]
+  },
+  {
+   "yol": "/kategori/teknoloji/robotik/",
+   "tur": "kategori",
+   "baslik": "Robotik & Kodlama",
+   "kategori": "teknoloji",
+   "alt_kategori": "robotik",
+   "govde_gelen": 1,
+   "toplam_gelen": 6,
+   "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/robotik-kodlama-anaokulu/"
    ]
   },
   {
@@ -1129,8 +1155,8 @@
    "kategori": "teknoloji",
    "alt_kategori": "raspberry-pi-elektronik",
    "govde_gelen": 1,
-   "toplam_gelen": 16,
-   "tik": 1,
+   "toplam_gelen": 13,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/raspberry-pi-5-baslangic-kiti/"
@@ -1183,13 +1209,6 @@
   {
    "yol": "/kategori/muzik/keman-yayli/",
    "baslik": "Keman & Yaylı Çalgılar",
-   "govde_gelen": 0,
-   "toplam_gelen": 5,
-   "tik": 2
-  },
-  {
-   "yol": "/kategori/teknoloji/robotik/",
-   "baslik": "Robotik & Kodlama",
    "govde_gelen": 0,
    "toplam_gelen": 5,
    "tik": 2
@@ -1275,7 +1294,7 @@
    "yol": "/kategori/yazilim-kodlama/",
    "baslik": "Yazılım & Kodlama",
    "govde_gelen": 0,
-   "toplam_gelen": 204,
+   "toplam_gelen": 205,
    "tik": 1
   },
   {
@@ -1377,7 +1396,7 @@
    "alt_kategori": "ahsap-isleri",
    "govde_gelen": 3,
    "icerik_gelen": 13,
-   "toplam_gelen": 204,
+   "toplam_gelen": 205,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1499,7 +1518,7 @@
    "alt_kategori": "balikcilik",
    "govde_gelen": 0,
    "icerik_gelen": 8,
-   "toplam_gelen": 204,
+   "toplam_gelen": 205,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1611,7 +1630,7 @@
    "alt_kategori": "okuma",
    "govde_gelen": 0,
    "icerik_gelen": 8,
-   "toplam_gelen": 204,
+   "toplam_gelen": 8,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1747,7 +1766,7 @@
    "alt_kategori": "dovus-sporlari",
    "govde_gelen": 0,
    "icerik_gelen": 10,
-   "toplam_gelen": 204,
+   "toplam_gelen": 205,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2205,8 +2224,8 @@
    "kategori": "teknoloji",
    "alt_kategori": "raspberry-pi-elektronik",
    "govde_gelen": 2,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2641,7 +2660,7 @@
    "alt_kategori": "kus-bakimi",
    "govde_gelen": 0,
    "icerik_gelen": 7,
-   "toplam_gelen": 204,
+   "toplam_gelen": 205,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2867,9 +2886,9 @@
    "kategori": "teknoloji",
    "alt_kategori": "raspberry-pi-elektronik",
    "govde_gelen": 1,
-   "icerik_gelen": 16,
-   "toplam_gelen": 16,
-   "tik": 1,
+   "icerik_gelen": 13,
+   "toplam_gelen": 13,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/raspberry-pi-5-baslangic-kiti/"
@@ -2890,6 +2909,20 @@
    "govde_kaynaklar": [
     "/makale/en-iyi-raspberry-pi-elektronik-ekipmanlari-2026-alim-rehberi/"
    ],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/robotik-kodlama-anaokulu/",
+   "tur": "makale",
+   "baslik": "Robotik Kodlama Anaokulu",
+   "kategori": "teknoloji",
+   "alt_kategori": "robotik",
+   "govde_gelen": 0,
+   "icerik_gelen": 13,
+   "toplam_gelen": 205,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [],
    "makale_sayisi": null
   },
   {
@@ -2921,7 +2954,7 @@
    "alt_kategori": "backpacking",
    "govde_gelen": 0,
    "icerik_gelen": 6,
-   "toplam_gelen": 204,
+   "toplam_gelen": 205,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2952,8 +2985,8 @@
    "kategori": "teknoloji",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2966,8 +2999,8 @@
    "kategori": "teknoloji",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 4,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -3131,7 +3164,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 6,
-   "toplam_gelen": 204,
+   "toplam_gelen": 205,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3223,7 +3256,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 17,
-   "toplam_gelen": 204,
+   "toplam_gelen": 205,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3361,7 +3394,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 18,
-   "toplam_gelen": 204,
+   "toplam_gelen": 205,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3453,8 +3486,8 @@
    "kategori": "teknoloji",
    "alt_kategori": "",
    "govde_gelen": 3,
-   "icerik_gelen": 15,
-   "toplam_gelen": 204,
+   "icerik_gelen": 16,
+   "toplam_gelen": 205,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3462,7 +3495,7 @@
     "/makale/oyuncu-mouse-ve-klavye-seti-redragon-ve-logitech/",
     "/makale/raspberry-pi-5-baslangic-kiti/"
    ],
-   "makale_sayisi": 13
+   "makale_sayisi": 14
   },
   {
    "yol": "/kategori/teknoloji/raspberry-pi-elektronik/",
@@ -3536,13 +3569,15 @@
    "baslik": "Robotik & Kodlama",
    "kategori": "teknoloji",
    "alt_kategori": "robotik",
-   "govde_gelen": 0,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "govde_gelen": 1,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
-   "govde_kaynaklar": [],
-   "makale_sayisi": 0
+   "govde_kaynaklar": [
+    "/makale/robotik-kodlama-anaokulu/"
+   ],
+   "makale_sayisi": 1
   },
   {
    "yol": "/kategori/koleksiyon/",
@@ -3552,7 +3587,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 19,
-   "toplam_gelen": 204,
+   "toplam_gelen": 205,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3662,7 +3697,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 8,
-   "toplam_gelen": 204,
+   "toplam_gelen": 205,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3783,7 +3818,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 5,
-   "toplam_gelen": 204,
+   "toplam_gelen": 205,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3877,7 +3912,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 9,
-   "toplam_gelen": 204,
+   "toplam_gelen": 205,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3959,7 +3994,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 12,
-   "toplam_gelen": 204,
+   "toplam_gelen": 205,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4041,7 +4076,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 11,
-   "toplam_gelen": 204,
+   "toplam_gelen": 205,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4123,7 +4158,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 6,
-   "toplam_gelen": 204,
+   "toplam_gelen": 205,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4202,7 +4237,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 3,
-   "toplam_gelen": 204,
+   "toplam_gelen": 205,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -4274,7 +4309,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 1,
-   "toplam_gelen": 204,
+   "toplam_gelen": 205,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -4344,7 +4379,7 @@
    "alt_kategori": "",
    "govde_gelen": 4,
    "icerik_gelen": 7,
-   "toplam_gelen": 204,
+   "toplam_gelen": 205,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
