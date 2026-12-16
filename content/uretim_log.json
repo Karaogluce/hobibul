@@ -70,7 +70,8 @@
   "bilgi:outdoor:balikcilik:balikcilik-av-yasagi",
   "bilgi:seyahat-gezi:backpacking:sirt-cantasi-adidas",
   "bilgi:spor-fitness:dovus-sporlari:dovus-sporlari-adlari",
-  "bilgi:teknoloji:robotik:robotik-kodlama-anaokulu"
+  "bilgi:teknoloji:robotik:robotik-kodlama-anaokulu",
+  "bilgi:yazilim-kodlama:oyun-gelistirme:oyun-gelistirme-asamalari"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -140,7 +141,8 @@
   "dhqZNu0xtAA",
   "Xnq6MWHMr3I",
   "39h2bftqOEI",
-  "2fr56H6rgJk"
+  "2fr56H6rgJk",
+  "kQIdjLbCghA"
  ],
  "atlanan": [
   {
@@ -2639,6 +2641,11 @@
    "anahtar": "bilgi:teknoloji:robotik:robotik-kodlama-anaokulu",
    "tarih": "2026-12-16",
    "slug": "robotik-kodlama-anaokulu"
+  },
+  {
+   "anahtar": "bilgi:yazilim-kodlama:oyun-gelistirme:oyun-gelistirme-asamalari",
+   "tarih": "2026-12-17",
+   "slug": "oyun-gelistirme-asamalari"
   }
  ],
  "talep": [

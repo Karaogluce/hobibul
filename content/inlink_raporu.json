@@ -1,12 +1,12 @@
 {
  "tanim": "govde_gelen, başka bir makalenin gövdesinden gelen benzersiz iç linktir. Üst menü, altbilgi ve ekmek kırıntısı bu sayıda yoktur. yetim: yayındaki makale ya da içinde makalesi olan kategori sayfası, govde_gelen 0 veya 1 ise. Makalesi olmayan kategori sayfası menüden ulaşılır; alakasız gövde linki eklenmez ve makalesiz listesindedir. toplam_gelen, üretilmiş HTML içindeki diğer sayfalardan gelen benzersiz linktir. tik, ana sayfadan tıklama derinliğidir. gsc_oncelik, analytics_gsc.json içinde ortalama pozisyonu 8-20 olan sorguya denk sayfadır; dosya yoksa veya ok değilse boş kalır.",
  "ozet": {
-  "makale": 111,
+  "makale": 112,
   "kategori": 82,
-  "yetim_makale": 63,
-  "yetim_kategori": 27,
-  "yetim": 90,
-  "makalesiz_kategori": 24,
+  "yetim_makale": 64,
+  "yetim_kategori": 29,
+  "yetim": 93,
+  "makalesiz_kategori": 22,
   "sitemap_linksiz": [],
   "uc_tik_disi": [],
   "gsc_dosyasi": true,
@@ -69,7 +69,7 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 205,
+   "toplam_gelen": 206,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -99,6 +99,30 @@
    "govde_kaynaklar": []
   },
   {
+   "yol": "/kategori/yazilim-kodlama/",
+   "tur": "kategori",
+   "baslik": "Yazılım & Kodlama",
+   "kategori": "yazilim-kodlama",
+   "alt_kategori": "",
+   "govde_gelen": 0,
+   "toplam_gelen": 206,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
+   "yol": "/kategori/yazilim-kodlama/oyun-gelistirme/",
+   "tur": "kategori",
+   "baslik": "Oyun Geliştirme",
+   "kategori": "yazilim-kodlama",
+   "alt_kategori": "oyun-gelistirme",
+   "govde_gelen": 0,
+   "toplam_gelen": 5,
+   "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
    "yol": "/makale/akvaryum-balik-icin-yeni-baslayanlar-rehberi-ilk-alinacak-ekipmanlar/",
    "tur": "makale",
    "baslik": "Akvaryum & Balık İçin Yeni Başlayanlar Rehberi: İlk Alınacak Ekipmanlar",
@@ -117,7 +141,7 @@
    "kategori": "outdoor",
    "alt_kategori": "balikcilik",
    "govde_gelen": 0,
-   "toplam_gelen": 205,
+   "toplam_gelen": 206,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -201,7 +225,7 @@
    "kategori": "spor-fitness",
    "alt_kategori": "dovus-sporlari",
    "govde_gelen": 0,
-   "toplam_gelen": 205,
+   "toplam_gelen": 206,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -489,7 +513,7 @@
    "kategori": "evcil-hayvan",
    "alt_kategori": "kus-bakimi",
    "govde_gelen": 0,
-   "toplam_gelen": 205,
+   "toplam_gelen": 206,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -519,6 +543,18 @@
    "govde_kaynaklar": []
   },
   {
+   "yol": "/makale/oyun-gelistirme-asamalari/",
+   "tur": "makale",
+   "baslik": "Oyun Geliştirme Aşamaları",
+   "kategori": "yazilim-kodlama",
+   "alt_kategori": "oyun-gelistirme",
+   "govde_gelen": 0,
+   "toplam_gelen": 206,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
    "yol": "/makale/oyuncu-mouse-ve-klavye-seti-redragon-ve-logitech/",
    "tur": "makale",
    "baslik": "Oyuncu Mouse ve Klavye Seti: Redragon Kumara ve Logitech G213",
@@ -537,7 +573,7 @@
    "kategori": "teknoloji",
    "alt_kategori": "robotik",
    "govde_gelen": 0,
-   "toplam_gelen": 205,
+   "toplam_gelen": 206,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -549,7 +585,7 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "backpacking",
    "govde_gelen": 0,
-   "toplam_gelen": 205,
+   "toplam_gelen": 6,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -1291,22 +1327,8 @@
    "tik": 2
   },
   {
-   "yol": "/kategori/yazilim-kodlama/",
-   "baslik": "Yazılım & Kodlama",
-   "govde_gelen": 0,
-   "toplam_gelen": 205,
-   "tik": 1
-  },
-  {
    "yol": "/kategori/yazilim-kodlama/web-gelistirme/",
    "baslik": "Web Geliştirme",
-   "govde_gelen": 0,
-   "toplam_gelen": 4,
-   "tik": 2
-  },
-  {
-   "yol": "/kategori/yazilim-kodlama/oyun-gelistirme/",
-   "baslik": "Oyun Geliştirme",
    "govde_gelen": 0,
    "toplam_gelen": 4,
    "tik": 2
@@ -1395,8 +1417,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "ahsap-isleri",
    "govde_gelen": 3,
-   "icerik_gelen": 13,
-   "toplam_gelen": 205,
+   "icerik_gelen": 11,
+   "toplam_gelen": 206,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1517,8 +1539,8 @@
    "kategori": "outdoor",
    "alt_kategori": "balikcilik",
    "govde_gelen": 0,
-   "icerik_gelen": 8,
-   "toplam_gelen": 205,
+   "icerik_gelen": 9,
+   "toplam_gelen": 206,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1766,7 +1788,7 @@
    "alt_kategori": "dovus-sporlari",
    "govde_gelen": 0,
    "icerik_gelen": 10,
-   "toplam_gelen": 205,
+   "toplam_gelen": 206,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2660,7 +2682,7 @@
    "alt_kategori": "kus-bakimi",
    "govde_gelen": 0,
    "icerik_gelen": 7,
-   "toplam_gelen": 205,
+   "toplam_gelen": 206,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2814,6 +2836,20 @@
    "makale_sayisi": null
   },
   {
+   "yol": "/makale/oyun-gelistirme-asamalari/",
+   "tur": "makale",
+   "baslik": "Oyun Geliştirme Aşamaları",
+   "kategori": "yazilim-kodlama",
+   "alt_kategori": "oyun-gelistirme",
+   "govde_gelen": 0,
+   "icerik_gelen": 8,
+   "toplam_gelen": 206,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [],
+   "makale_sayisi": null
+  },
+  {
    "yol": "/makale/oyuncu-mouse-ve-klavye-seti-redragon-ve-logitech/",
    "tur": "makale",
    "baslik": "Oyuncu Mouse ve Klavye Seti: Redragon Kumara ve Logitech G213",
@@ -2919,7 +2955,7 @@
    "alt_kategori": "robotik",
    "govde_gelen": 0,
    "icerik_gelen": 13,
-   "toplam_gelen": 205,
+   "toplam_gelen": 206,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2954,7 +2990,7 @@
    "alt_kategori": "backpacking",
    "govde_gelen": 0,
    "icerik_gelen": 6,
-   "toplam_gelen": 205,
+   "toplam_gelen": 6,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -3164,7 +3200,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 6,
-   "toplam_gelen": 205,
+   "toplam_gelen": 206,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3256,7 +3292,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 17,
-   "toplam_gelen": 205,
+   "toplam_gelen": 206,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3394,7 +3430,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 18,
-   "toplam_gelen": 205,
+   "toplam_gelen": 206,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3487,7 +3523,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 16,
-   "toplam_gelen": 205,
+   "toplam_gelen": 206,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3587,7 +3623,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 19,
-   "toplam_gelen": 205,
+   "toplam_gelen": 206,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3697,7 +3733,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 8,
-   "toplam_gelen": 205,
+   "toplam_gelen": 206,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3818,7 +3854,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 5,
-   "toplam_gelen": 205,
+   "toplam_gelen": 206,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3912,7 +3948,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 9,
-   "toplam_gelen": 205,
+   "toplam_gelen": 206,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3994,7 +4030,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 12,
-   "toplam_gelen": 205,
+   "toplam_gelen": 206,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4076,7 +4112,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 11,
-   "toplam_gelen": 205,
+   "toplam_gelen": 206,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4158,7 +4194,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 6,
-   "toplam_gelen": 205,
+   "toplam_gelen": 206,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4237,7 +4273,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 3,
-   "toplam_gelen": 205,
+   "toplam_gelen": 206,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -4308,12 +4344,12 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "icerik_gelen": 1,
-   "toplam_gelen": 205,
+   "icerik_gelen": 3,
+   "toplam_gelen": 206,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
-   "makale_sayisi": 0
+   "makale_sayisi": 1
   },
   {
    "yol": "/kategori/yazilim-kodlama/web-gelistirme/",
@@ -4336,12 +4372,12 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "oyun-gelistirme",
    "govde_gelen": 0,
-   "icerik_gelen": 4,
-   "toplam_gelen": 4,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
-   "makale_sayisi": 0
+   "makale_sayisi": 1
   },
   {
    "yol": "/kategori/yazilim-kodlama/veri-bilimi/",
@@ -4379,7 +4415,7 @@
    "alt_kategori": "",
    "govde_gelen": 4,
    "icerik_gelen": 7,
-   "toplam_gelen": 205,
+   "toplam_gelen": 206,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
