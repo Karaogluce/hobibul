@@ -1,11 +1,7 @@
 {
- "generated_at": "2026-12-16",
+ "generated_at": "2026-12-17",
  "period_days": 30,
  "visitors_daily": [
-  {
-   "date": "2026-11-16",
-   "users": 1
-  },
   {
    "date": "2026-11-17",
    "users": 1
@@ -77,12 +73,16 @@
   {
    "date": "2026-12-14",
    "users": 1
+  },
+  {
+   "date": "2026-12-17",
+   "users": 1
   }
  ],
  "channels": [
   {
    "name": "Organic Search",
-   "sessions": 23
+   "sessions": 22
   },
   {
    "name": "Direct",
@@ -91,28 +91,10 @@
  ],
  "top_pages": [
   {
-   "path": "/makale/emekliler-icin-hobiler/",
-   "slug": "emekliler-icin-hobiler",
-   "title": "Emekliler ve Yaşlılar İçin 20 Hobi: Zihni ve Bedeni Aktif Tutan Fikirler",
-   "views": 3
-  },
-  {
    "path": "/makale/kadinlar-icin-evde-yapilacak-hobiler/",
    "slug": "kadinlar-icin-evde-yapilacak-hobiler",
    "title": "Kadınlar İçin Evde Yapılacak 20 Hobi (Başlangıç Malzemeleriyle)",
    "views": 3
-  },
-  {
-   "path": "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w47/",
-   "slug": "bu-haftanin-en-cok-satan-kitaplari-2026-w47",
-   "title": "Bu Haftanın En Çok Satan 3 Kitabı (16 Kasım 2026)",
-   "views": 2
-  },
-  {
-   "path": "/makale/lego-model-baslangic-seti-ilk-alinacaklar-2026/",
-   "slug": "lego-model-baslangic-seti-ilk-alinacaklar-2026",
-   "title": "LEGO & Model Başlangıç Seti: İlk Alınacaklar (2026)",
-   "views": 2
   },
   {
    "path": "/makale/mikroskopta-preparat-hazirlarken-hava-kabarcigindan-kacinma/",
@@ -121,9 +103,9 @@
    "views": 2
   },
   {
-   "path": "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w46/",
-   "slug": "bu-haftanin-en-cok-satan-kitaplari-2026-w46",
-   "title": "Bu Haftanın En Çok Satan 3 Kitabı (9 Kasım 2026)",
+   "path": "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w47/",
+   "slug": "bu-haftanin-en-cok-satan-kitaplari-2026-w47",
+   "title": "Bu Haftanın En Çok Satan 3 Kitabı (16 Kasım 2026)",
    "views": 1
   },
   {
@@ -133,9 +115,15 @@
    "views": 1
   },
   {
-   "path": "/makale/en-cok-satan-kutu-oyun-2026-w47/",
-   "slug": "en-cok-satan-kutu-oyun-2026-w47",
-   "title": "Bu Haftanın En Çok Satan 3 Kutu Oyunu Ürünü (16 Kasım 2026)",
+   "path": "/makale/ekmek-arasi-pasta/",
+   "slug": "ekmek-arasi-pasta",
+   "title": "Ekmek Arası Pasta",
+   "views": 1
+  },
+  {
+   "path": "/makale/emekliler-icin-hobiler/",
+   "slug": "emekliler-icin-hobiler",
+   "title": "Emekliler ve Yaşlılar İçin 20 Hobi: Zihni ve Bedeni Aktif Tutan Fikirler",
    "views": 1
   },
   {
@@ -148,6 +136,18 @@
    "path": "/makale/en-cok-satan-lego-2026-w50/",
    "slug": "en-cok-satan-lego-2026-w50",
    "title": "Bu Haftanın En Çok Satan 3 LEGO ve model Ürünü (7 Aralık 2026)",
+   "views": 1
+  },
+  {
+   "path": "/makale/en-cok-satan-muzik-2026-w48/",
+   "slug": "en-cok-satan-muzik-2026-w48",
+   "title": "Bu Haftanın En Çok Satan 3 Müzik aleti Ürünü (23 Kasım 2026)",
+   "views": 1
+  },
+  {
+   "path": "/makale/en-iyi-akvaryum-balik-ekipmanlari-2026-alim-rehberi/",
+   "slug": "en-iyi-akvaryum-balik-ekipmanlari-2026-alim-rehberi",
+   "title": "En İyi Akvaryum & Balık Ekipmanları (2026): Alım Rehberi",
    "views": 1
   }
  ]
