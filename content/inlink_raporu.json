@@ -1,12 +1,12 @@
 {
  "tanim": "govde_gelen, başka bir makalenin gövdesinden gelen benzersiz iç linktir. Üst menü, altbilgi ve ekmek kırıntısı bu sayıda yoktur. yetim: yayındaki makale ya da içinde makalesi olan kategori sayfası, govde_gelen 0 veya 1 ise. Makalesi olmayan kategori sayfası menüden ulaşılır; alakasız gövde linki eklenmez ve makalesiz listesindedir. toplam_gelen, üretilmiş HTML içindeki diğer sayfalardan gelen benzersiz linktir. tik, ana sayfadan tıklama derinliğidir. gsc_oncelik, analytics_gsc.json içinde ortalama pozisyonu 8-20 olan sorguya denk sayfadır; dosya yoksa veya ok değilse boş kalır.",
  "ozet": {
-  "makale": 117,
+  "makale": 120,
   "kategori": 82,
-  "yetim_makale": 67,
-  "yetim_kategori": 32,
-  "yetim": 99,
-  "makalesiz_kategori": 19,
+  "yetim_makale": 70,
+  "yetim_kategori": 35,
+  "yetim": 105,
+  "makalesiz_kategori": 16,
   "sitemap_linksiz": [],
   "uc_tik_disi": [],
   "gsc_dosyasi": true,
@@ -63,11 +63,35 @@
    "govde_kaynaklar": []
   },
   {
+   "yol": "/kategori/muzik/davul-perkusyon/",
+   "tur": "kategori",
+   "baslik": "Davul & Perküsyon",
+   "kategori": "muzik",
+   "alt_kategori": "davul-perkusyon",
+   "govde_gelen": 0,
+   "toplam_gelen": 6,
+   "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
    "yol": "/kategori/outdoor/balikcilik/",
    "tur": "kategori",
    "baslik": "Balıkçılık",
    "kategori": "outdoor",
    "alt_kategori": "balikcilik",
+   "govde_gelen": 0,
+   "toplam_gelen": 6,
+   "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
+   "yol": "/kategori/outdoor/bisiklet/",
+   "tur": "kategori",
+   "baslik": "Bisiklet",
+   "kategori": "outdoor",
+   "alt_kategori": "bisiklet",
    "govde_gelen": 0,
    "toplam_gelen": 6,
    "tik": 2,
@@ -93,8 +117,20 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 211,
+   "toplam_gelen": 214,
    "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
+   "yol": "/kategori/seyahat-gezi/karavan/",
+   "tur": "kategori",
+   "baslik": "Karavan & Vanlife",
+   "kategori": "seyahat-gezi",
+   "alt_kategori": "karavan",
+   "govde_gelen": 0,
+   "toplam_gelen": 5,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -129,7 +165,7 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 211,
+   "toplam_gelen": 214,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -165,7 +201,19 @@
    "kategori": "outdoor",
    "alt_kategori": "balikcilik",
    "govde_gelen": 0,
-   "toplam_gelen": 7,
+   "toplam_gelen": 8,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
+   "yol": "/makale/bisiklet-pedali-nasil-sokulur/",
+   "tur": "makale",
+   "baslik": "Bisiklet Pedalı Nasıl Sökülür?",
+   "kategori": "outdoor",
+   "alt_kategori": "bisiklet",
+   "govde_gelen": 0,
+   "toplam_gelen": 214,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -214,6 +262,18 @@
    "alt_kategori": "okuma",
    "govde_gelen": 0,
    "toplam_gelen": 8,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
+   "yol": "/makale/davul-ipi-nasil-baglanir/",
+   "tur": "makale",
+   "baslik": "Davul İpi Nasıl Bağlanır?",
+   "kategori": "muzik",
+   "alt_kategori": "davul-perkusyon",
+   "govde_gelen": 0,
+   "toplam_gelen": 214,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -453,7 +513,7 @@
    "kategori": "muzik",
    "alt_kategori": "gitar",
    "govde_gelen": 0,
-   "toplam_gelen": 12,
+   "toplam_gelen": 13,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -465,7 +525,7 @@
    "kategori": "muzik",
    "alt_kategori": "gitar",
    "govde_gelen": 0,
-   "toplam_gelen": 12,
+   "toplam_gelen": 13,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -478,7 +538,7 @@
    "alt_kategori": "gitar",
    "govde_gelen": 0,
    "toplam_gelen": 13,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -515,6 +575,18 @@
    "govde_gelen": 0,
    "toplam_gelen": 6,
    "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
+   "yol": "/makale/karavan-zemini-nasil-olmali/",
+   "tur": "makale",
+   "baslik": "Karavan Zemini Nasıl Olmalı?",
+   "kategori": "seyahat-gezi",
+   "alt_kategori": "karavan",
+   "govde_gelen": 0,
+   "toplam_gelen": 214,
+   "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -573,7 +645,7 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "oyun-gelistirme",
    "govde_gelen": 0,
-   "toplam_gelen": 211,
+   "toplam_gelen": 4,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -609,7 +681,7 @@
    "kategori": "sanat",
    "alt_kategori": "seramik-comlek",
    "govde_gelen": 0,
-   "toplam_gelen": 211,
+   "toplam_gelen": 7,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -622,7 +694,7 @@
    "alt_kategori": "backpacking",
    "govde_gelen": 0,
    "toplam_gelen": 6,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -669,7 +741,7 @@
    "kategori": "bahce-bitki",
    "alt_kategori": "teraryum",
    "govde_gelen": 0,
-   "toplam_gelen": 211,
+   "toplam_gelen": 6,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -1183,7 +1255,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "kart-oyunlari",
    "govde_gelen": 1,
-   "toplam_gelen": 211,
+   "toplam_gelen": 214,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1291,13 +1363,6 @@
  ],
  "makalesiz": [
   {
-   "yol": "/kategori/outdoor/bisiklet/",
-   "baslik": "Bisiklet",
-   "govde_gelen": 0,
-   "toplam_gelen": 5,
-   "tik": 2
-  },
-  {
    "yol": "/kategori/outdoor/kaya-tirmanis/",
    "baslik": "Kaya Tırmanışı",
    "govde_gelen": 0,
@@ -1307,13 +1372,6 @@
   {
    "yol": "/kategori/muzik/klavye-piyano/",
    "baslik": "Klavye & Piyano",
-   "govde_gelen": 0,
-   "toplam_gelen": 5,
-   "tik": 2
-  },
-  {
-   "yol": "/kategori/muzik/davul-perkusyon/",
-   "baslik": "Davul & Perküsyon",
    "govde_gelen": 0,
    "toplam_gelen": 5,
    "tik": 2
@@ -1363,13 +1421,6 @@
   {
    "yol": "/kategori/seyahat-gezi/seyahat-fotograf/",
    "baslik": "Seyahat Fotoğrafçılığı",
-   "govde_gelen": 0,
-   "toplam_gelen": 4,
-   "tik": 2
-  },
-  {
-   "yol": "/kategori/seyahat-gezi/karavan/",
-   "baslik": "Karavan & Vanlife",
    "govde_gelen": 0,
    "toplam_gelen": 4,
    "tik": 2
@@ -1594,8 +1645,22 @@
    "kategori": "outdoor",
    "alt_kategori": "balikcilik",
    "govde_gelen": 0,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/bisiklet-pedali-nasil-sokulur/",
+   "tur": "makale",
+   "baslik": "Bisiklet Pedalı Nasıl Sökülür?",
+   "kategori": "outdoor",
+   "alt_kategori": "bisiklet",
+   "govde_gelen": 0,
+   "icerik_gelen": 14,
+   "toplam_gelen": 214,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1714,6 +1779,20 @@
    "makale_sayisi": null
   },
   {
+   "yol": "/makale/davul-ipi-nasil-baglanir/",
+   "tur": "makale",
+   "baslik": "Davul İpi Nasıl Bağlanır?",
+   "kategori": "muzik",
+   "alt_kategori": "davul-perkusyon",
+   "govde_gelen": 0,
+   "icerik_gelen": 7,
+   "toplam_gelen": 214,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [],
+   "makale_sayisi": null
+  },
+  {
    "yol": "/makale/deri-isciligi-baslangic-seti-ilk-alinacaklar-2026/",
    "tur": "makale",
    "baslik": "Deri İşçiliği Başlangıç Seti: İlk Alınacaklar (2026)",
@@ -1763,9 +1842,9 @@
    "kategori": "muzik",
    "alt_kategori": "dj-produksiyon",
    "govde_gelen": 3,
-   "icerik_gelen": 10,
-   "toplam_gelen": 10,
-   "tik": 1,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/dj-seti-adi/",
@@ -1905,8 +1984,8 @@
    "kategori": "yemek-mutfak",
    "alt_kategori": "ekmek-pasta",
    "govde_gelen": 2,
-   "icerik_gelen": 9,
-   "toplam_gelen": 211,
+   "icerik_gelen": 7,
+   "toplam_gelen": 214,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2167,8 +2246,8 @@
    "kategori": "muzik",
    "alt_kategori": "gitar",
    "govde_gelen": 0,
-   "icerik_gelen": 12,
-   "toplam_gelen": 12,
+   "icerik_gelen": 13,
+   "toplam_gelen": 13,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2181,8 +2260,8 @@
    "kategori": "muzik",
    "alt_kategori": "gitar",
    "govde_gelen": 0,
-   "icerik_gelen": 12,
-   "toplam_gelen": 12,
+   "icerik_gelen": 13,
+   "toplam_gelen": 13,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2197,7 +2276,7 @@
    "govde_gelen": 0,
    "icerik_gelen": 13,
    "toplam_gelen": 13,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
    "makale_sayisi": null
@@ -2258,8 +2337,8 @@
    "kategori": "outdoor",
    "alt_kategori": "kampcilik",
    "govde_gelen": 2,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2654,8 +2733,8 @@
    "kategori": "outdoor",
    "alt_kategori": "kampcilik",
    "govde_gelen": 3,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2666,14 +2745,28 @@
    "makale_sayisi": null
   },
   {
+   "yol": "/makale/karavan-zemini-nasil-olmali/",
+   "tur": "makale",
+   "baslik": "Karavan Zemini Nasıl Olmalı?",
+   "kategori": "seyahat-gezi",
+   "alt_kategori": "karavan",
+   "govde_gelen": 0,
+   "icerik_gelen": 6,
+   "toplam_gelen": 214,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [],
+   "makale_sayisi": null
+  },
+  {
    "yol": "/makale/kart-oyunlari-adlari/",
    "tur": "makale",
    "baslik": "Kart Oyunları Adları",
    "kategori": "koleksiyon",
    "alt_kategori": "kart-oyunlari",
    "govde_gelen": 1,
-   "icerik_gelen": 8,
-   "toplam_gelen": 211,
+   "icerik_gelen": 6,
+   "toplam_gelen": 214,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2896,8 +2989,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "mum-sabun",
    "govde_gelen": 2,
-   "icerik_gelen": 13,
-   "toplam_gelen": 211,
+   "icerik_gelen": 11,
+   "toplam_gelen": 214,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2948,7 +3041,7 @@
    "alt_kategori": "oyun-gelistirme",
    "govde_gelen": 0,
    "icerik_gelen": 4,
-   "toplam_gelen": 211,
+   "toplam_gelen": 4,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -3074,7 +3167,7 @@
    "alt_kategori": "seramik-comlek",
    "govde_gelen": 0,
    "icerik_gelen": 7,
-   "toplam_gelen": 211,
+   "toplam_gelen": 7,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -3110,7 +3203,7 @@
    "govde_gelen": 0,
    "icerik_gelen": 6,
    "toplam_gelen": 6,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
    "makale_sayisi": null
@@ -3200,7 +3293,7 @@
    "alt_kategori": "teraryum",
    "govde_gelen": 0,
    "icerik_gelen": 6,
-   "toplam_gelen": 211,
+   "toplam_gelen": 6,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -3332,15 +3425,15 @@
    "kategori": "outdoor",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 6,
-   "toplam_gelen": 211,
+   "icerik_gelen": 7,
+   "toplam_gelen": 214,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/en-iyi-kamp-cadiri-secimi-2026-2-ve-4-kisilik-karsilastirma/",
     "/makale/kampcilik-baslangic-rehberi/"
    ],
-   "makale_sayisi": 4
+   "makale_sayisi": 5
   },
   {
    "yol": "/kategori/outdoor/kampcilik/",
@@ -3396,12 +3489,12 @@
    "kategori": "outdoor",
    "alt_kategori": "bisiklet",
    "govde_gelen": 0,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
-   "makale_sayisi": 0
+   "makale_sayisi": 1
   },
   {
    "yol": "/kategori/outdoor/kaya-tirmanis/",
@@ -3425,7 +3518,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 18,
-   "toplam_gelen": 211,
+   "toplam_gelen": 214,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3562,15 +3655,15 @@
    "kategori": "muzik",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 18,
-   "toplam_gelen": 211,
+   "icerik_gelen": 19,
+   "toplam_gelen": 214,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/gitar-nasil-calinir/",
     "/makale/sifirdan-gitar-ogrenmek/"
    ],
-   "makale_sayisi": 16
+   "makale_sayisi": 17
   },
   {
    "yol": "/kategori/muzik/gitar/",
@@ -3610,12 +3703,12 @@
    "kategori": "muzik",
    "alt_kategori": "davul-perkusyon",
    "govde_gelen": 0,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
-   "makale_sayisi": 0
+   "makale_sayisi": 1
   },
   {
    "yol": "/kategori/muzik/dj-produksiyon/",
@@ -3656,7 +3749,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 16,
-   "toplam_gelen": 211,
+   "toplam_gelen": 214,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3756,7 +3849,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 20,
-   "toplam_gelen": 211,
+   "toplam_gelen": 214,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3868,7 +3961,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 8,
-   "toplam_gelen": 211,
+   "toplam_gelen": 214,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3989,7 +4082,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 6,
-   "toplam_gelen": 211,
+   "toplam_gelen": 214,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4083,7 +4176,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 10,
-   "toplam_gelen": 211,
+   "toplam_gelen": 214,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4165,7 +4258,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 13,
-   "toplam_gelen": 211,
+   "toplam_gelen": 214,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4247,7 +4340,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 11,
-   "toplam_gelen": 211,
+   "toplam_gelen": 214,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4329,7 +4422,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 6,
-   "toplam_gelen": 211,
+   "toplam_gelen": 214,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4407,12 +4500,12 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "icerik_gelen": 3,
-   "toplam_gelen": 211,
+   "icerik_gelen": 4,
+   "toplam_gelen": 214,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
-   "makale_sayisi": 1
+   "makale_sayisi": 2
   },
   {
    "yol": "/kategori/seyahat-gezi/backpacking/",
@@ -4451,12 +4544,12 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "karavan",
    "govde_gelen": 0,
-   "icerik_gelen": 4,
-   "toplam_gelen": 4,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
-   "makale_sayisi": 0
+   "makale_sayisi": 1
   },
   {
    "yol": "/kategori/seyahat-gezi/vlog/",
@@ -4480,7 +4573,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 3,
-   "toplam_gelen": 211,
+   "toplam_gelen": 214,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -4550,7 +4643,7 @@
    "alt_kategori": "",
    "govde_gelen": 4,
    "icerik_gelen": 7,
-   "toplam_gelen": 211,
+   "toplam_gelen": 214,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [

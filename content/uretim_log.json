@@ -76,7 +76,10 @@
   "bilgi:yemek-mutfak:ekmek-pasta:ekmek-arasi-pasta",
   "bilgi:bahce-bitki:teraryum:teraryum-sukulent-bahcesi",
   "bilgi:el-sanatlari:mum-sabun:mum-sabun-yapimi",
-  "bilgi:koleksiyon:kart-oyunlari:kart-oyunlari-adlari"
+  "bilgi:koleksiyon:kart-oyunlari:kart-oyunlari-adlari",
+  "bilgi:muzik:davul-perkusyon:davul-ipi-nasil-baglanir",
+  "bilgi:outdoor:bisiklet:bisiklet-pedali-nasil-sokulur",
+  "bilgi:seyahat-gezi:karavan:karavan-zemini-nasil-olmali"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -152,7 +155,10 @@
   "ykL7PUB_41U",
   "5Ib-pZwD04U",
   "GE23cTcUXww",
-  "3plS_ZfcaSo"
+  "3plS_ZfcaSo",
+  "G48KOXYHQF8",
+  "2UGfEilXRx8",
+  "wH0FG219FE8"
  ],
  "atlanan": [
   {
@@ -2681,6 +2687,21 @@
    "anahtar": "bilgi:koleksiyon:kart-oyunlari:kart-oyunlari-adlari",
    "tarih": "2026-12-17",
    "slug": "kart-oyunlari-adlari"
+  },
+  {
+   "anahtar": "bilgi:muzik:davul-perkusyon:davul-ipi-nasil-baglanir",
+   "tarih": "2026-12-18",
+   "slug": "davul-ipi-nasil-baglanir"
+  },
+  {
+   "anahtar": "bilgi:outdoor:bisiklet:bisiklet-pedali-nasil-sokulur",
+   "tarih": "2026-12-18",
+   "slug": "bisiklet-pedali-nasil-sokulur"
+  },
+  {
+   "anahtar": "bilgi:seyahat-gezi:karavan:karavan-zemini-nasil-olmali",
+   "tarih": "2026-12-18",
+   "slug": "karavan-zemini-nasil-olmali"
   }
  ],
  "talep": [
