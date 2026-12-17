@@ -79,7 +79,10 @@
   "bilgi:koleksiyon:kart-oyunlari:kart-oyunlari-adlari",
   "bilgi:muzik:davul-perkusyon:davul-ipi-nasil-baglanir",
   "bilgi:outdoor:bisiklet:bisiklet-pedali-nasil-sokulur",
-  "bilgi:seyahat-gezi:karavan:karavan-zemini-nasil-olmali"
+  "bilgi:seyahat-gezi:karavan:karavan-zemini-nasil-olmali",
+  "bilgi:spor-fitness:raket-sporlari:raket-sporlari-omru-uzatir-mi",
+  "bilgi:yazi-edebiyat:blog-yazarligi:blog-yazarligi-egitimi",
+  "bilgi:yazilim-kodlama:siber-guvenlik:siber-guvenlik-baskanligi"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -158,7 +161,10 @@
   "3plS_ZfcaSo",
   "G48KOXYHQF8",
   "2UGfEilXRx8",
-  "wH0FG219FE8"
+  "wH0FG219FE8",
+  "2XPHSXVT_Ls",
+  "XuAZaT0Lh6c",
+  "FCHlYvR5gJI"
  ],
  "atlanan": [
   {
@@ -2702,6 +2708,21 @@
    "anahtar": "bilgi:seyahat-gezi:karavan:karavan-zemini-nasil-olmali",
    "tarih": "2026-12-18",
    "slug": "karavan-zemini-nasil-olmali"
+  },
+  {
+   "anahtar": "bilgi:spor-fitness:raket-sporlari:raket-sporlari-omru-uzatir-mi",
+   "tarih": "2026-12-18",
+   "slug": "raket-sporlari-omru-uzatir-mi-bilimsel-arastirma-sonuclari"
+  },
+  {
+   "anahtar": "bilgi:yazi-edebiyat:blog-yazarligi:blog-yazarligi-egitimi",
+   "tarih": "2026-12-18",
+   "slug": "blog-yazarligi-egitimi-nereden-ve-nasil-baslamalisin"
+  },
+  {
+   "anahtar": "bilgi:yazilim-kodlama:siber-guvenlik:siber-guvenlik-baskanligi",
+   "tarih": "2026-12-18",
+   "slug": "siber-guvenlik-baskanligi-nedir-ve-nasil-calisir"
   }
  ],
  "talep": [

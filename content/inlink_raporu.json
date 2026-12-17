@@ -1,12 +1,12 @@
 {
  "tanim": "govde_gelen, başka bir makalenin gövdesinden gelen benzersiz iç linktir. Üst menü, altbilgi ve ekmek kırıntısı bu sayıda yoktur. yetim: yayındaki makale ya da içinde makalesi olan kategori sayfası, govde_gelen 0 veya 1 ise. Makalesi olmayan kategori sayfası menüden ulaşılır; alakasız gövde linki eklenmez ve makalesiz listesindedir. toplam_gelen, üretilmiş HTML içindeki diğer sayfalardan gelen benzersiz linktir. tik, ana sayfadan tıklama derinliğidir. gsc_oncelik, analytics_gsc.json içinde ortalama pozisyonu 8-20 olan sorguya denk sayfadır; dosya yoksa veya ok değilse boş kalır.",
  "ozet": {
-  "makale": 120,
+  "makale": 123,
   "kategori": 82,
-  "yetim_makale": 70,
-  "yetim_kategori": 35,
-  "yetim": 105,
-  "makalesiz_kategori": 16,
+  "yetim_makale": 73,
+  "yetim_kategori": 38,
+  "yetim": 111,
+  "makalesiz_kategori": 13,
   "sitemap_linksiz": [],
   "uc_tik_disi": [],
   "gsc_dosyasi": true,
@@ -117,7 +117,7 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 214,
+   "toplam_gelen": 217,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -165,7 +165,7 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 214,
+   "toplam_gelen": 217,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -213,7 +213,19 @@
    "kategori": "outdoor",
    "alt_kategori": "bisiklet",
    "govde_gelen": 0,
-   "toplam_gelen": 214,
+   "toplam_gelen": 217,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
+   "yol": "/makale/blog-yazarligi-egitimi-nereden-ve-nasil-baslamalisin/",
+   "tur": "makale",
+   "baslik": "Blog Yazarlığı Eğitimi: Nereden ve Nasıl Başlamalısın?",
+   "kategori": "yazi-edebiyat",
+   "alt_kategori": "blog-yazarligi",
+   "govde_gelen": 0,
+   "toplam_gelen": 217,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -225,8 +237,8 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
    "govde_gelen": 0,
-   "toplam_gelen": 4,
-   "tik": 1,
+   "toplam_gelen": 3,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -249,7 +261,7 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
    "govde_gelen": 0,
-   "toplam_gelen": 7,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -262,7 +274,7 @@
    "alt_kategori": "okuma",
    "govde_gelen": 0,
    "toplam_gelen": 8,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -273,7 +285,7 @@
    "kategori": "muzik",
    "alt_kategori": "davul-perkusyon",
    "govde_gelen": 0,
-   "toplam_gelen": 214,
+   "toplam_gelen": 217,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -309,7 +321,7 @@
    "kategori": "spor-fitness",
    "alt_kategori": "dovus-sporlari",
    "govde_gelen": 0,
-   "toplam_gelen": 9,
+   "toplam_gelen": 10,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -585,7 +597,7 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "karavan",
    "govde_gelen": 0,
-   "toplam_gelen": 214,
+   "toplam_gelen": 217,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -645,7 +657,7 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "oyun-gelistirme",
    "govde_gelen": 0,
-   "toplam_gelen": 4,
+   "toplam_gelen": 5,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -682,6 +694,18 @@
    "alt_kategori": "seramik-comlek",
    "govde_gelen": 0,
    "toplam_gelen": 7,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
+   "yol": "/makale/siber-guvenlik-baskanligi-nedir-ve-nasil-calisir/",
+   "tur": "makale",
+   "baslik": "Siber Güvenlik Başkanlığı Nedir ve Nasıl Çalışır?",
+   "kategori": "yazilim-kodlama",
+   "alt_kategori": "siber-guvenlik",
+   "govde_gelen": 0,
+   "toplam_gelen": 217,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -753,7 +777,7 @@
    "kategori": "spor-fitness",
    "alt_kategori": "yuzme",
    "govde_gelen": 0,
-   "toplam_gelen": 8,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -955,6 +979,20 @@
    ]
   },
   {
+   "yol": "/kategori/spor-fitness/raket-sporlari/",
+   "tur": "kategori",
+   "baslik": "Raket Sporları",
+   "kategori": "spor-fitness",
+   "alt_kategori": "raket-sporlari",
+   "govde_gelen": 1,
+   "toplam_gelen": 8,
+   "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/raket-sporlari-omru-uzatir-mi-bilimsel-arastirma-sonuclari/"
+   ]
+  },
+  {
    "yol": "/kategori/spor-fitness/yoga-pilates/",
    "tur": "kategori",
    "baslik": "Yoga & Pilates",
@@ -1008,6 +1046,34 @@
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/robotik-kodlama-anaokulu/"
+   ]
+  },
+  {
+   "yol": "/kategori/yazi-edebiyat/blog-yazarligi/",
+   "tur": "kategori",
+   "baslik": "Blog Yazarlığı",
+   "kategori": "yazi-edebiyat",
+   "alt_kategori": "blog-yazarligi",
+   "govde_gelen": 1,
+   "toplam_gelen": 5,
+   "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/blog-yazarligi-egitimi-nereden-ve-nasil-baslamalisin/"
+   ]
+  },
+  {
+   "yol": "/kategori/yazilim-kodlama/siber-guvenlik/",
+   "tur": "kategori",
+   "baslik": "Siber Güvenlik",
+   "kategori": "yazilim-kodlama",
+   "alt_kategori": "siber-guvenlik",
+   "govde_gelen": 1,
+   "toplam_gelen": 5,
+   "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/siber-guvenlik-baskanligi-nedir-ve-nasil-calisir/"
    ]
   },
   {
@@ -1255,7 +1321,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "kart-oyunlari",
    "govde_gelen": 1,
-   "toplam_gelen": 214,
+   "toplam_gelen": 6,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1333,6 +1399,20 @@
    ]
   },
   {
+   "yol": "/makale/raket-sporlari-omru-uzatir-mi-bilimsel-arastirma-sonuclari/",
+   "tur": "makale",
+   "baslik": "Raket Sporları Ömrü Uzatır mı? Bilimsel Araştırma Sonuçları",
+   "kategori": "spor-fitness",
+   "alt_kategori": "raket-sporlari",
+   "govde_gelen": 1,
+   "toplam_gelen": 217,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/evde-fitness-icin-ayarlanabilir-dambil-rehberi/"
+   ]
+  },
+  {
    "yol": "/makale/raspberry-pi-elektronik-ekipmani-alirken-yapilan-7-hata-ve-nasil-kacinilir/",
    "tur": "makale",
    "baslik": "Raspberry Pi & Elektronik Ekipmanı Alırken Yapılan 7 Hata ve Nasıl Kaçınılır",
@@ -1405,13 +1485,6 @@
    "tik": 2
   },
   {
-   "yol": "/kategori/spor-fitness/raket-sporlari/",
-   "baslik": "Raket Sporları",
-   "govde_gelen": 0,
-   "toplam_gelen": 7,
-   "tik": 2
-  },
-  {
    "yol": "/kategori/sanat/heykel/",
    "baslik": "Heykel & Modelaj",
    "govde_gelen": 0,
@@ -1447,22 +1520,8 @@
    "tik": 2
   },
   {
-   "yol": "/kategori/yazilim-kodlama/siber-guvenlik/",
-   "baslik": "Siber Güvenlik",
-   "govde_gelen": 0,
-   "toplam_gelen": 4,
-   "tik": 2
-  },
-  {
    "yol": "/kategori/yazi-edebiyat/yazarlik/",
    "baslik": "Yazarlık",
-   "govde_gelen": 0,
-   "toplam_gelen": 4,
-   "tik": 2
-  },
-  {
-   "yol": "/kategori/yazi-edebiyat/blog-yazarligi/",
-   "baslik": "Blog Yazarlığı",
    "govde_gelen": 0,
    "toplam_gelen": 4,
    "tik": 2
@@ -1659,8 +1718,22 @@
    "kategori": "outdoor",
    "alt_kategori": "bisiklet",
    "govde_gelen": 0,
-   "icerik_gelen": 14,
-   "toplam_gelen": 214,
+   "icerik_gelen": 16,
+   "toplam_gelen": 217,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/blog-yazarligi-egitimi-nereden-ve-nasil-baslamalisin/",
+   "tur": "makale",
+   "baslik": "Blog Yazarlığı Eğitimi: Nereden ve Nasıl Başlamalısın?",
+   "kategori": "yazi-edebiyat",
+   "alt_kategori": "blog-yazarligi",
+   "govde_gelen": 0,
+   "icerik_gelen": 8,
+   "toplam_gelen": 217,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1729,9 +1802,9 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
    "govde_gelen": 0,
-   "icerik_gelen": 4,
-   "toplam_gelen": 4,
-   "tik": 1,
+   "icerik_gelen": 3,
+   "toplam_gelen": 3,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
    "makale_sayisi": null
@@ -1757,8 +1830,8 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
    "govde_gelen": 0,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1773,7 +1846,7 @@
    "govde_gelen": 0,
    "icerik_gelen": 8,
    "toplam_gelen": 8,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
    "makale_sayisi": null
@@ -1785,8 +1858,8 @@
    "kategori": "muzik",
    "alt_kategori": "davul-perkusyon",
    "govde_gelen": 0,
-   "icerik_gelen": 7,
-   "toplam_gelen": 214,
+   "icerik_gelen": 4,
+   "toplam_gelen": 217,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1921,8 +1994,8 @@
    "kategori": "spor-fitness",
    "alt_kategori": "dovus-sporlari",
    "govde_gelen": 0,
-   "icerik_gelen": 9,
-   "toplam_gelen": 9,
+   "icerik_gelen": 10,
+   "toplam_gelen": 10,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1985,7 +2058,7 @@
    "alt_kategori": "ekmek-pasta",
    "govde_gelen": 2,
    "icerik_gelen": 7,
-   "toplam_gelen": 214,
+   "toplam_gelen": 7,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2484,8 +2557,8 @@
    "kategori": "spor-fitness",
    "alt_kategori": "evde-fitness",
    "govde_gelen": 3,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2751,8 +2824,8 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "karavan",
    "govde_gelen": 0,
-   "icerik_gelen": 6,
-   "toplam_gelen": 214,
+   "icerik_gelen": 5,
+   "toplam_gelen": 217,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2766,7 +2839,7 @@
    "alt_kategori": "kart-oyunlari",
    "govde_gelen": 1,
    "icerik_gelen": 6,
-   "toplam_gelen": 214,
+   "toplam_gelen": 6,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2990,7 +3063,7 @@
    "alt_kategori": "mum-sabun",
    "govde_gelen": 2,
    "icerik_gelen": 11,
-   "toplam_gelen": 214,
+   "toplam_gelen": 11,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3006,8 +3079,8 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
    "govde_gelen": 2,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3040,8 +3113,8 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "oyun-gelistirme",
    "govde_gelen": 0,
-   "icerik_gelen": 4,
-   "toplam_gelen": 4,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -3091,6 +3164,22 @@
    "govde_kaynaklar": [
     "/makale/diamond-painting-nedir-nasil-yapilir/",
     "/makale/evde-yapilacak-hobiler/"
+   ],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/raket-sporlari-omru-uzatir-mi-bilimsel-arastirma-sonuclari/",
+   "tur": "makale",
+   "baslik": "Raket Sporları Ömrü Uzatır mı? Bilimsel Araştırma Sonuçları",
+   "kategori": "spor-fitness",
+   "alt_kategori": "raket-sporlari",
+   "govde_gelen": 1,
+   "icerik_gelen": 10,
+   "toplam_gelen": 217,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/evde-fitness-icin-ayarlanabilir-dambil-rehberi/"
    ],
    "makale_sayisi": null
   },
@@ -3168,6 +3257,20 @@
    "govde_gelen": 0,
    "icerik_gelen": 7,
    "toplam_gelen": 7,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/siber-guvenlik-baskanligi-nedir-ve-nasil-calisir/",
+   "tur": "makale",
+   "baslik": "Siber Güvenlik Başkanlığı Nedir ve Nasıl Çalışır?",
+   "kategori": "yazilim-kodlama",
+   "alt_kategori": "siber-guvenlik",
+   "govde_gelen": 0,
+   "icerik_gelen": 5,
+   "toplam_gelen": 217,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -3377,8 +3480,8 @@
    "kategori": "spor-fitness",
    "alt_kategori": "yoga-pilates",
    "govde_gelen": 2,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3411,8 +3514,8 @@
    "kategori": "spor-fitness",
    "alt_kategori": "yuzme",
    "govde_gelen": 0,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -3426,7 +3529,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 7,
-   "toplam_gelen": 214,
+   "toplam_gelen": 217,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3518,7 +3621,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 18,
-   "toplam_gelen": 214,
+   "toplam_gelen": 217,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3656,7 +3759,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 19,
-   "toplam_gelen": 214,
+   "toplam_gelen": 217,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3749,7 +3852,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 16,
-   "toplam_gelen": 214,
+   "toplam_gelen": 217,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3849,7 +3952,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 20,
-   "toplam_gelen": 214,
+   "toplam_gelen": 217,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3960,15 +4063,15 @@
    "kategori": "spor-fitness",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 8,
-   "toplam_gelen": 214,
+   "icerik_gelen": 9,
+   "toplam_gelen": 217,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/evde-fitness-icin-ayarlanabilir-dambil-rehberi/",
     "/makale/kosu-ayakkabisi-secimi-yeni-baslayanlar-icin/"
    ],
-   "makale_sayisi": 6
+   "makale_sayisi": 7
   },
   {
    "yol": "/kategori/spor-fitness/kosu/",
@@ -4066,13 +4169,15 @@
    "baslik": "Raket Sporları",
    "kategori": "spor-fitness",
    "alt_kategori": "raket-sporlari",
-   "govde_gelen": 0,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "govde_gelen": 1,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
-   "govde_kaynaklar": [],
-   "makale_sayisi": 0
+   "govde_kaynaklar": [
+    "/makale/raket-sporlari-omru-uzatir-mi-bilimsel-arastirma-sonuclari/"
+   ],
+   "makale_sayisi": 1
   },
   {
    "yol": "/kategori/sanat/",
@@ -4082,7 +4187,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 6,
-   "toplam_gelen": 214,
+   "toplam_gelen": 217,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4176,7 +4281,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 10,
-   "toplam_gelen": 214,
+   "toplam_gelen": 217,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4258,7 +4363,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 13,
-   "toplam_gelen": 214,
+   "toplam_gelen": 217,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4340,7 +4445,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 11,
-   "toplam_gelen": 214,
+   "toplam_gelen": 217,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4422,7 +4527,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 6,
-   "toplam_gelen": 214,
+   "toplam_gelen": 217,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4501,7 +4606,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 4,
-   "toplam_gelen": 214,
+   "toplam_gelen": 217,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -4572,12 +4677,12 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "icerik_gelen": 3,
-   "toplam_gelen": 214,
+   "icerik_gelen": 4,
+   "toplam_gelen": 217,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
-   "makale_sayisi": 1
+   "makale_sayisi": 2
   },
   {
    "yol": "/kategori/yazilim-kodlama/web-gelistirme/",
@@ -4627,13 +4732,15 @@
    "baslik": "Siber Güvenlik",
    "kategori": "yazilim-kodlama",
    "alt_kategori": "siber-guvenlik",
-   "govde_gelen": 0,
-   "icerik_gelen": 4,
-   "toplam_gelen": 4,
+   "govde_gelen": 1,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
-   "govde_kaynaklar": [],
-   "makale_sayisi": 0
+   "govde_kaynaklar": [
+    "/makale/siber-guvenlik-baskanligi-nedir-ve-nasil-calisir/"
+   ],
+   "makale_sayisi": 1
   },
   {
    "yol": "/kategori/yazi-edebiyat/",
@@ -4642,8 +4749,8 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "",
    "govde_gelen": 4,
-   "icerik_gelen": 7,
-   "toplam_gelen": 214,
+   "icerik_gelen": 8,
+   "toplam_gelen": 217,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4652,7 +4759,7 @@
     "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w50/",
     "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w51/"
    ],
-   "makale_sayisi": 5
+   "makale_sayisi": 6
   },
   {
    "yol": "/kategori/yazi-edebiyat/yazarlik/",
@@ -4674,13 +4781,15 @@
    "baslik": "Blog Yazarlığı",
    "kategori": "yazi-edebiyat",
    "alt_kategori": "blog-yazarligi",
-   "govde_gelen": 0,
-   "icerik_gelen": 4,
-   "toplam_gelen": 4,
+   "govde_gelen": 1,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
-   "govde_kaynaklar": [],
-   "makale_sayisi": 0
+   "govde_kaynaklar": [
+    "/makale/blog-yazarligi-egitimi-nereden-ve-nasil-baslamalisin/"
+   ],
+   "makale_sayisi": 1
   },
   {
    "yol": "/kategori/yazi-edebiyat/yaratici-yazarlik/",

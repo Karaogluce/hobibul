@@ -4,7 +4,7 @@ slug: "evde-fitness-icin-ayarlanabilir-dambil-rehberi"
 category: "spor-fitness"
 subcategory: "evde-fitness"
 date: "2026-10-28"
-updated: "2026-11-27"
+updated: "2026-12-18"
 meta_title: "Ayarlanabilir Dambıl Rehberi: Evde Fitness | Hobi Bul"
 meta_description: "Evde fitness için ayarlanabilir dambıl: Bowflex 552, PowerBlock ve Yes4All. Bant ve mat ile üç paket; yerin darsa ağır sabit dambıl alma."
 excerpt: "Evde dambıl alacaksan yer kaplayan sabit set yerine ayarlanabilir bir çift düşün. Bowflex 552, 2,5 ile 25 kg arasında kilitlenir."
@@ -102,7 +102,7 @@ Dambıllarla çalışırken zemini ve dizlerini korumak için kalın bir egzersi
 
 Dambılları odanın en sakin köşesine koy, kapı arkası gibi sürekli çarpma riski olan yerlerden kaçın. Ayarlanabilir sistemlerde ağırlık değiştirirken ellerini plakaların arasına sokmamaya dikkat et; mekanizma parmak sıkıştırabilir. İlk haftalarda "en ağırını kaldırayım" derdine düşme. Bowflex 552 gibi bir sette 2,5 kg ile başlamak ayıp değil. Önemli olan hareketi doğru formda yapmak; eğer belin veya dizin bükülüyorsa kiloyu hemen düşürmelisin.
 
-Antrenman bittiğinde dambılları orta yerde bırakma, gece karanlıkta ayağın takılabilir. Ayrıca Bowflex kullanıyorsan işin bitince kadranı en düşük kiloya veya park konumuna getir. Bu, mekanizmanın ömrünü uzatır ve bir sonraki antrenmanda yanlışlıkla ağır bir kiloyu kaldırmanı engeller. Eğer matın üzerinde çalışıyorsan, işin bitince rulo yapıp kaldır; aksi halde üzerinde toz birikir ve yüzeyi kayganlaşmaya başlar.
+Antrenman bittiğinde dambılları orta yerde bırakma, gece karanlıkta ayağın takılabilir. Ayrıca Bowflex kullanıyorsan işin bitince kadranı en düşük kiloya veya park konumuna getir. Bu, mekanizmanın ömrünü uzatır ve bir sonraki antrenmanda yanlışlıkla ağır bir kiloyu kaldırmanı engeller. Eğer matın üzerinde çalışıyorsan, işin bitince rulo yapıp kaldır; aksi halde üzerinde toz birikir ve yüzeyi kayganlaşmaya başlar. Aynı Raket Sporları işinin devamı [Bilimsel Araştırma Sonuçları](/makale/raket-sporlari-omru-uzatir-mi-bilimsel-arastirma-sonuclari/) rehberinde.
 
 ## Hangisini Seçmelisin?
 
