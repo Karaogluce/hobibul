@@ -169,6 +169,10 @@ def akil_kontrolu(q, kelimeler):
         return "argo"
     if AKIL_META.search(n):
         return "meta"
+    import otomatik
+    kod = otomatik.sorgu_bozuk(q)
+    if kod:
+        return kod
     parcalar = kelime_listesi(n)
     if not parcalar:
         return "ilk-kelime"

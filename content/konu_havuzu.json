@@ -116,7 +116,14 @@
   "sorgu": "dağcılık malzemeleri isimleri",
   "kategori": "outdoor",
   "alt": "dagcilik-trekking",
-  "tip_onerisi": "kontrol_listesi"
+  "tip_onerisi": "kontrol_listesi",
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "eksik otomatik tamamlama",
+   "urun": 0,
+   "ham_tip_onerisi": "kontrol_listesi"
+  }
  },
  {
   "sorgu": "dağcılık malzemeleri listesi",
@@ -320,7 +327,14 @@
   "sorgu": "balıkçılık ve su ürünleri genel müdürlüğü personel listesi",
   "kategori": "outdoor",
   "alt": "balikcilik",
-  "tip_onerisi": "kontrol_listesi"
+  "tip_onerisi": "kontrol_listesi",
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
+   "urun": 0,
+   "ham_tip_onerisi": "kontrol_listesi"
+  }
  },
  {
   "sorgu": "balıkçılık hecelerine nasıl ayrılır",
@@ -352,11 +366,11 @@
   "sorgu": "balıkçılık av yasağı",
   "kategori": "outdoor",
   "alt": "balikcilik",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -366,11 +380,11 @@
   "sorgu": "balıkçılık av yasağı ne zaman bitiyor",
   "kategori": "outdoor",
   "alt": "balikcilik",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "doğrulanmış ürün yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -1437,11 +1451,11 @@
   "sorgu": "resim boyama a4",
   "kategori": "el-sanatlari",
   "alt": "resim-boyama",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "marka veya model kodu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -1479,11 +1493,11 @@
   "sorgu": "resim boyama aç",
   "kategori": "el-sanatlari",
   "alt": "resim-boyama",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "eksik otomatik tamamlama",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -1521,11 +1535,11 @@
   "sorgu": "resim boyama barbie",
   "kategori": "el-sanatlari",
   "alt": "resim-boyama",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "marka veya model kodu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -1549,11 +1563,11 @@
   "sorgu": "resim boyama brawl stars",
   "kategori": "el-sanatlari",
   "alt": "resim-boyama",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -1738,7 +1752,7 @@
    "urun": 0,
    "ham_tip_onerisi": null
   },
-  "h1": "Mum Yapimi Resimli Anlatim"
+  "h1": "Mum Yapımı Resimli Anlatım"
  },
  {
   "sorgu": "mum yapımı başlangıç",
@@ -2197,7 +2211,7 @@
    "urun": 0,
    "ham_tip_onerisi": null
   },
-  "h1": "Klavye Piyano Pc"
+  "h1": "Klavye Piyano PC"
  },
  {
   "sorgu": "piyano klavye resmi",
@@ -2505,7 +2519,7 @@
    "urun": 2,
    "ham_tip_onerisi": null
   },
-  "h1": "Dj Prodüksiyon Eğitimi"
+  "h1": "DJ Prodüksiyon Eğitimi"
  },
  {
   "sorgu": "müzik prodüksiyonu bölümü",
@@ -2581,12 +2595,12 @@
   "sorgu": "dj seti al",
   "kategori": "muzik",
   "alt": "dj-produksiyon",
-  "tip_onerisi": "ticari",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "ticari",
-   "neden": null,
-   "urun": 3,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "eksik otomatik tamamlama",
+   "urun": 0,
    "ham_tip_onerisi": null
   }
  },
@@ -2607,12 +2621,12 @@
   "sorgu": "dj seti bebek",
   "kategori": "muzik",
   "alt": "dj-produksiyon",
-  "tip_onerisi": "ticari",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "ticari",
-   "neden": null,
-   "urun": 3,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   }
  },
@@ -2620,12 +2634,12 @@
   "sorgu": "dj seti cocuk",
   "kategori": "muzik",
   "alt": "dj-produksiyon",
-  "tip_onerisi": "ticari",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "ticari",
-   "neden": null,
-   "urun": 3,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   }
  },
@@ -2633,12 +2647,12 @@
   "sorgu": "dj seti dwg",
   "kategori": "muzik",
   "alt": "dj-produksiyon",
-  "tip_onerisi": "ticari",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "ticari",
-   "neden": null,
-   "urun": 3,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "marka veya model kodu",
+   "urun": 0,
    "ham_tip_onerisi": null
   }
  },
@@ -2646,12 +2660,12 @@
   "sorgu": "dj seti pro",
   "kategori": "muzik",
   "alt": "dj-produksiyon",
-  "tip_onerisi": "ticari",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "ticari",
-   "neden": null,
-   "urun": 3,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   }
  },
@@ -2880,12 +2894,12 @@
   "sorgu": "raspberry pi elektronik projekte",
   "kategori": "teknoloji",
   "alt": "raspberry-pi-elektronik",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 2,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Raspberry Pi Elektronik Projekte"
@@ -2947,7 +2961,7 @@
    "urun": 1,
    "ham_tip_onerisi": null
   },
-  "h1": "3d Yazıcı Anahtarlık"
+  "h1": "3D Yazıcı Anahtarlık"
  },
  {
   "sorgu": "3d yazıcı araba",
@@ -2961,18 +2975,18 @@
    "urun": 1,
    "ham_tip_onerisi": null
   },
-  "h1": "3d Yazıcı Araba"
+  "h1": "3D Yazıcı Araba"
  },
  {
   "sorgu": "3d yazıcı akakçe",
   "kategori": "teknoloji",
   "alt": "3d-yazici",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "marka veya model kodu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "3d Yazıcı Akakçe"
@@ -2989,7 +3003,7 @@
    "urun": 1,
    "ham_tip_onerisi": null
   },
-  "h1": "3d Yazıcı Aksesuarları"
+  "h1": "3D Yazıcı Aksesuarları"
  },
  {
   "sorgu": "3d yazıcı ayakkabı",
@@ -3003,7 +3017,7 @@
    "urun": 1,
    "ham_tip_onerisi": null
   },
-  "h1": "3d Yazıcı Ayakkabı"
+  "h1": "3D Yazıcı Ayakkabı"
  },
  {
   "sorgu": "3d yazıcı baskı",
@@ -3017,7 +3031,7 @@
    "urun": 1,
    "ham_tip_onerisi": null
   },
-  "h1": "3d Yazıcı Baskı"
+  "h1": "3D Yazıcı Baskı"
  },
  {
   "sorgu": "3d yazıcı bambu",
@@ -3039,12 +3053,11 @@
   "alt": "3d-yazici",
   "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "yinelenen",
+   "durum": "elendi",
    "tip": null,
-   "neden": "mevcut makale",
+   "neden": "marka veya model kodu",
    "urun": 0,
-   "ham_tip_onerisi": null,
-   "eslesen": "3d-yazici-alirken-nelere-bakmali-ender-3-v3-vs-bambu-lab-a1-mini.md"
+   "ham_tip_onerisi": null
   }
  },
  {
@@ -3059,18 +3072,18 @@
    "urun": 1,
    "ham_tip_onerisi": null
   },
-  "h1": "3d Yazıcı Büyük Boy"
+  "h1": "3D Yazıcı Büyük Boy"
  },
  {
   "sorgu": "3d yazıcı creality",
   "kategori": "teknoloji",
   "alt": "3d-yazici",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "marka veya model kodu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "3d Yazıcı Creality"
@@ -3079,12 +3092,12 @@
   "sorgu": "3d yazıcı cimri",
   "kategori": "teknoloji",
   "alt": "3d-yazici",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "marka veya model kodu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "3d Yazıcı Cimri"
@@ -3287,12 +3300,12 @@
   "sorgu": "oyun modlama ihlali",
   "kategori": "teknoloji",
   "alt": "oyun-pc-modlama",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Oyun Modlama İhlali"
@@ -3487,12 +3500,12 @@
   "sorgu": "robotik kodlama atölyesi açmak için gerekli belgeler",
   "kategori": "teknoloji",
   "alt": "robotik",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Robotik Kodlama Atölyesi Açmak İçin Gerekli Belgeler"
@@ -3519,7 +3532,7 @@
   "siniflandirma": {
    "durum": "elendi",
    "tip": null,
-   "neden": "tanım/sözlük sorgusu",
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   }
@@ -3528,11 +3541,11 @@
   "sorgu": "para pul sezen aksu",
   "kategori": "koleksiyon",
   "alt": "pul-para",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -3542,11 +3555,11 @@
   "sorgu": "para pula ihtişama aldanıp kanma dostum",
   "kategori": "koleksiyon",
   "alt": "pul-para",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -3556,11 +3569,11 @@
   "sorgu": "pul para birimi",
   "kategori": "koleksiyon",
   "alt": "pul-para",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -3570,11 +3583,11 @@
   "sorgu": "para pul budalası deyim mi",
   "kategori": "koleksiyon",
   "alt": "pul-para",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "doğrulanmış ürün yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -3584,11 +3597,11 @@
   "sorgu": "para pul boncuk",
   "kategori": "koleksiyon",
   "alt": "pul-para",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -3598,11 +3611,11 @@
   "sorgu": "para bizde pul bizde",
   "kategori": "koleksiyon",
   "alt": "pul-para",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -3612,11 +3625,11 @@
   "sorgu": "pulpo para colorear",
   "kategori": "koleksiyon",
   "alt": "pul-para",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -3626,11 +3639,11 @@
   "sorgu": "para pul cikolata",
   "kategori": "koleksiyon",
   "alt": "pul-para",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -3640,11 +3653,11 @@
   "sorgu": "pul tela para que sirve",
   "kategori": "koleksiyon",
   "alt": "pul-para",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -3654,11 +3667,11 @@
   "sorgu": "pulpo para dibujar",
   "kategori": "koleksiyon",
   "alt": "pul-para",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -3668,11 +3681,11 @@
   "sorgu": "para pul değil kariyere koşuyorum",
   "kategori": "koleksiyon",
   "alt": "pul-para",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -3682,11 +3695,11 @@
   "sorgu": "para pul elbise",
   "kategori": "koleksiyon",
   "alt": "pul-para",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -3696,11 +3709,11 @@
   "sorgu": "pul koleksiyonu para edermi",
   "kategori": "koleksiyon",
   "alt": "pul-para",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -3710,11 +3723,11 @@
   "sorgu": "pul kaç para",
   "kategori": "koleksiyon",
   "alt": "pul-para",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -3738,12 +3751,12 @@
   "sorgu": "lego model ai",
   "kategori": "koleksiyon",
   "alt": "lego-model",
-  "tip_onerisi": "ticari",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "ticari",
-   "neden": null,
-   "urun": 3,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "eksik otomatik tamamlama",
+   "urun": 0,
    "ham_tip_onerisi": null
   }
  },
@@ -3751,12 +3764,12 @@
   "sorgu": "lego model a",
   "kategori": "koleksiyon",
   "alt": "lego-model",
-  "tip_onerisi": "ticari",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "ticari",
-   "neden": null,
-   "urun": 3,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "eksik otomatik tamamlama",
+   "urun": 0,
    "ham_tip_onerisi": null
   }
  },
@@ -3777,12 +3790,12 @@
   "sorgu": "lego model airplane",
   "kategori": "koleksiyon",
   "alt": "lego-model",
-  "tip_onerisi": "ticari",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "ticari",
-   "neden": null,
-   "urun": 3,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   }
  },
@@ -3790,12 +3803,12 @@
   "sorgu": "lego model airport",
   "kategori": "koleksiyon",
   "alt": "lego-model",
-  "tip_onerisi": "ticari",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "ticari",
-   "neden": null,
-   "urun": 3,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   }
  },
@@ -3803,12 +3816,12 @@
   "sorgu": "lego model audi",
   "kategori": "koleksiyon",
   "alt": "lego-model",
-  "tip_onerisi": "ticari",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "ticari",
-   "neden": null,
-   "urun": 3,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   }
  },
@@ -3816,12 +3829,12 @@
   "sorgu": "lego model builder",
   "kategori": "koleksiyon",
   "alt": "lego-model",
-  "tip_onerisi": "ticari",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "ticari",
-   "neden": null,
-   "urun": 3,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   }
  },
@@ -3829,12 +3842,12 @@
   "sorgu": "lego model building",
   "kategori": "koleksiyon",
   "alt": "lego-model",
-  "tip_onerisi": "ticari",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "ticari",
-   "neden": null,
-   "urun": 3,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   }
  },
@@ -3842,12 +3855,12 @@
   "sorgu": "lego model blender",
   "kategori": "koleksiyon",
   "alt": "lego-model",
-  "tip_onerisi": "ticari",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "ticari",
-   "neden": null,
-   "urun": 3,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   }
  },
@@ -3855,12 +3868,12 @@
   "sorgu": "lego model bricks",
   "kategori": "koleksiyon",
   "alt": "lego-model",
-  "tip_onerisi": "ticari",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "ticari",
-   "neden": null,
-   "urun": 3,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   }
  },
@@ -3868,12 +3881,12 @@
   "sorgu": "lego model b",
   "kategori": "koleksiyon",
   "alt": "lego-model",
-  "tip_onerisi": "ticari",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "ticari",
-   "neden": null,
-   "urun": 3,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "eksik otomatik tamamlama",
+   "urun": 0,
    "ham_tip_onerisi": null
   }
  },
@@ -3881,12 +3894,12 @@
   "sorgu": "lego model brick",
   "kategori": "koleksiyon",
   "alt": "lego-model",
-  "tip_onerisi": "ticari",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "ticari",
-   "neden": null,
-   "urun": 3,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   }
  },
@@ -3894,12 +3907,12 @@
   "sorgu": "lego model bmw",
   "kategori": "koleksiyon",
   "alt": "lego-model",
-  "tip_onerisi": "ticari",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "ticari",
-   "neden": null,
-   "urun": 3,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   }
  },
@@ -3907,12 +3920,12 @@
   "sorgu": "lego model cars",
   "kategori": "koleksiyon",
   "alt": "lego-model",
-  "tip_onerisi": "ticari",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "ticari",
-   "neden": null,
-   "urun": 3,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   }
  },
@@ -3946,11 +3959,11 @@
   "sorgu": "kart oyunları adları",
   "kategori": "koleksiyon",
   "alt": "kart-oyunlari",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "eksik otomatik tamamlama",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -3988,11 +4001,11 @@
   "sorgu": "kart oyunları aç",
   "kategori": "koleksiyon",
   "alt": "kart-oyunlari",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "eksik otomatik tamamlama",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -4002,11 +4015,11 @@
   "sorgu": "kart oyunları al",
   "kategori": "koleksiyon",
   "alt": "kart-oyunlari",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "eksik otomatik tamamlama",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -4183,11 +4196,11 @@
   "sorgu": "antika vintage london",
   "kategori": "koleksiyon",
   "alt": "vintage-antika",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -4197,11 +4210,11 @@
   "sorgu": "antika vintage retro",
   "kategori": "koleksiyon",
   "alt": "vintage-antika",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -4211,11 +4224,11 @@
   "sorgu": "antika vintage style rug",
   "kategori": "koleksiyon",
   "alt": "vintage-antika",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -4305,11 +4318,11 @@
   "sorgu": "masa oyunu al",
   "kategori": "koleksiyon",
   "alt": "masaustu-oyun",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "eksik otomatik tamamlama",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -4319,11 +4332,11 @@
   "sorgu": "masa oyunu aç",
   "kategori": "koleksiyon",
   "alt": "masaustu-oyun",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "eksik otomatik tamamlama",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -4335,9 +4348,9 @@
   "alt": "masaustu-oyun",
   "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "incelenecek",
-   "tip": "bilgi",
-   "neden": "başlık kurulamadı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "eksik otomatik tamamlama",
    "urun": 0,
    "ham_tip_onerisi": null
   }
@@ -4346,11 +4359,11 @@
   "sorgu": "masa ayi oyunu",
   "kategori": "koleksiyon",
   "alt": "masaustu-oyun",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -4692,12 +4705,12 @@
   "sorgu": "yoga pilates app",
   "kategori": "spor-fitness",
   "alt": "yoga-pilates",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Yoga Pilates App"
@@ -4706,12 +4719,12 @@
   "sorgu": "pilates yoga accessories",
   "kategori": "spor-fitness",
   "alt": "yoga-pilates",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Pilates Yoga Accessories"
@@ -4720,12 +4733,12 @@
   "sorgu": "pilates yoga at home",
   "kategori": "spor-fitness",
   "alt": "yoga-pilates",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Pilates Yoga At Home"
@@ -4734,12 +4747,12 @@
   "sorgu": "yoga pilates and",
   "kategori": "spor-fitness",
   "alt": "yoga-pilates",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Yoga Pilates And"
@@ -4748,12 +4761,12 @@
   "sorgu": "yoga pilates aerial",
   "kategori": "spor-fitness",
   "alt": "yoga-pilates",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Yoga Pilates Aerial"
@@ -4762,12 +4775,12 @@
   "sorgu": "yoga pilates alo",
   "kategori": "spor-fitness",
   "alt": "yoga-pilates",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Yoga Pilates Alo"
@@ -4776,12 +4789,12 @@
   "sorgu": "yoga pilates barre",
   "kategori": "spor-fitness",
   "alt": "yoga-pilates",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Yoga Pilates Barre"
@@ -4790,12 +4803,12 @@
   "sorgu": "yoga pilates ball",
   "kategori": "spor-fitness",
   "alt": "yoga-pilates",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Yoga Pilates Ball"
@@ -4804,12 +4817,12 @@
   "sorgu": "yoga pilates block",
   "kategori": "spor-fitness",
   "alt": "yoga-pilates",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Yoga Pilates Block"
@@ -4818,12 +4831,12 @@
   "sorgu": "yoga pilates bar",
   "kategori": "spor-fitness",
   "alt": "yoga-pilates",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Yoga Pilates Bar"
@@ -4832,12 +4845,12 @@
   "sorgu": "yoga pilates benefits",
   "kategori": "spor-fitness",
   "alt": "yoga-pilates",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Yoga Pilates Benefits"
@@ -5426,11 +5439,11 @@
   "sorgu": "dövüş sporları adları",
   "kategori": "spor-fitness",
   "alt": "dovus-sporlari",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "eksik otomatik tamamlama",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -5591,11 +5604,11 @@
   "sorgu": "raket sporları isimleri",
   "kategori": "spor-fitness",
   "alt": "raket-sporlari",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "eksik otomatik tamamlama",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -5619,11 +5632,11 @@
   "sorgu": "sports center - raket sporları mağazası",
   "kategori": "spor-fitness",
   "alt": "raket-sporlari",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -5770,12 +5783,12 @@
   "sorgu": "fotoğrafçılık atama puanları",
   "kategori": "sanat",
   "alt": "fotografcilik",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Fotoğrafçılık Atama Puanları"
@@ -5784,12 +5797,12 @@
   "sorgu": "fotoğrafçılık açıköğretim dersleri",
   "kategori": "sanat",
   "alt": "fotografcilik",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Fotoğrafçılık Açıköğretim Dersleri"
@@ -5798,12 +5811,12 @@
   "sorgu": "fotoğrafçılık açıköğretim puanları",
   "kategori": "sanat",
   "alt": "fotografcilik",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Fotoğrafçılık Açıköğretim Puanları"
@@ -5812,12 +5825,12 @@
   "sorgu": "fotoğrafçılık aylık geliri",
   "kategori": "sanat",
   "alt": "fotografcilik",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Fotoğrafçılık Aylık Geliri"
@@ -5826,12 +5839,12 @@
   "sorgu": "fotoğrafçılık açmak için gerekli belgeler",
   "kategori": "sanat",
   "alt": "fotografcilik",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Fotoğrafçılık Açmak İçin Gerekli Belgeler"
@@ -5906,7 +5919,7 @@
    "urun": 0,
    "ham_tip_onerisi": null
   },
-  "h1": "Kaligrafi Nasil Öğrenilir?"
+  "h1": "Kaligrafi Nasıl Öğrenilir?"
  },
  {
   "sorgu": "kaligrafi nedir kısaca",
@@ -5994,9 +6007,9 @@
   "alt": "kaligrafi-cizim",
   "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "incelenecek",
+   "durum": "elendi",
    "tip": null,
-   "neden": "başka bağlam (inceleme)",
+   "neden": "eksik otomatik tamamlama",
    "urun": 0,
    "ham_tip_onerisi": null
   }
@@ -6303,11 +6316,11 @@
   "sorgu": "dikis nakis almanca",
   "kategori": "sanat",
   "alt": "dikis-nakis",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -6879,12 +6892,12 @@
   "sorgu": "barista kahve boykot mu",
   "kategori": "yemek-mutfak",
   "alt": "kahve",
-  "tip_onerisi": "sss",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "sss",
-   "neden": null,
-   "urun": 2,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   }
  },
@@ -6914,7 +6927,7 @@
    "urun": 2,
    "ham_tip_onerisi": null
   },
-  "h1": "Barista Kahve Cekirdegi"
+  "h1": "Barista Kahve Çekirdeği"
  },
  {
   "sorgu": "barista kahve cesitleri",
@@ -6928,7 +6941,7 @@
    "urun": 2,
    "ham_tip_onerisi": null
   },
-  "h1": "Barista Kahve Cesitleri"
+  "h1": "Barista Kahve Çeşitleri"
  },
  {
   "sorgu": "barista kahve cezvesi",
@@ -6990,11 +7003,11 @@
   "sorgu": "ekmek arası pasta",
   "kategori": "yemek-mutfak",
   "alt": "ekmek-pasta",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -7004,11 +7017,11 @@
   "sorgu": "ekmek pasta tatli ari firin",
   "kategori": "yemek-mutfak",
   "alt": "ekmek-pasta",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -7018,11 +7031,11 @@
   "sorgu": "ekmek yoksa pasta yesinler",
   "kategori": "yemek-mutfak",
   "alt": "ekmek-pasta",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -7032,11 +7045,11 @@
   "sorgu": "ekmek değil de pasta",
   "kategori": "yemek-mutfak",
   "alt": "ekmek-pasta",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -7046,11 +7059,11 @@
   "sorgu": "ekmek bulamıyorlarsa pasta yesinler sözü kime ait",
   "kategori": "yemek-mutfak",
   "alt": "ekmek-pasta",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -7060,11 +7073,11 @@
   "sorgu": "ekmek bulamıyorlarsa pasta yesinler diyen türk siyasetçi",
   "kategori": "yemek-mutfak",
   "alt": "ekmek-pasta",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -7074,11 +7087,11 @@
   "sorgu": "ekmek bulamazsan pasta ye",
   "kategori": "yemek-mutfak",
   "alt": "ekmek-pasta",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -7088,11 +7101,11 @@
   "sorgu": "ekmek pasta cafe",
   "kategori": "yemek-mutfak",
   "alt": "ekmek-pasta",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -7102,11 +7115,11 @@
   "sorgu": "ekmek dünyası pasta",
   "kategori": "yemek-mutfak",
   "alt": "ekmek-pasta",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -7116,11 +7129,11 @@
   "sorgu": "ekmek pasta makineleri dondurma çikolata ve teknolojileri fuarı",
   "kategori": "yemek-mutfak",
   "alt": "ekmek-pasta",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -7130,11 +7143,11 @@
   "sorgu": "ekmek yoksa pasta yiyin",
   "kategori": "yemek-mutfak",
   "alt": "ekmek-pasta",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -7144,11 +7157,11 @@
   "sorgu": "ekmek yoksa pasta yiyin emine erdoğan",
   "kategori": "yemek-mutfak",
   "alt": "ekmek-pasta",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -7158,11 +7171,11 @@
   "sorgu": "ekmek pasta fırını",
   "kategori": "yemek-mutfak",
   "alt": "ekmek-pasta",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -7172,11 +7185,11 @@
   "sorgu": "ekmek pasta fuarı",
   "kategori": "yemek-mutfak",
   "alt": "ekmek-pasta",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -7188,24 +7201,23 @@
   "alt": "ekmek-pasta",
   "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "yinelenen",
-   "tip": "bilgi",
-   "neden": "yakın niyet",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
    "urun": 0,
-   "ham_tip_onerisi": null,
-   "eslesen": "yakın niyet"
+   "ham_tip_onerisi": null
   }
  },
  {
   "sorgu": "mangal bbq grill",
   "kategori": "yemek-mutfak",
   "alt": "mangal-bbq",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Mangal Bbq Grill"
@@ -7214,12 +7226,12 @@
   "sorgu": "mangal meze bbq",
   "kategori": "yemek-mutfak",
   "alt": "mangal-bbq",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Mangal Meze Bbq"
@@ -7228,12 +7240,12 @@
   "sorgu": "mangal bbq asecs",
   "kategori": "yemek-mutfak",
   "alt": "mangal-bbq",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Mangal Bbq Asecs"
@@ -7242,12 +7254,12 @@
   "sorgu": "mangal bbq a6",
   "kategori": "yemek-mutfak",
   "alt": "mangal-bbq",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Mangal Bbq A6"
@@ -7256,12 +7268,12 @@
   "sorgu": "mangal bbq kebab and pizza",
   "kategori": "yemek-mutfak",
   "alt": "mangal-bbq",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Mangal Bbq Kebab And Pizza"
@@ -7270,12 +7282,12 @@
   "sorgu": "mangal bbq bedford",
   "kategori": "yemek-mutfak",
   "alt": "mangal-bbq",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Mangal Bbq Bedford"
@@ -7284,12 +7296,12 @@
   "sorgu": "mangal bbq birmingham",
   "kategori": "yemek-mutfak",
   "alt": "mangal-bbq",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Mangal Bbq Birmingham"
@@ -7300,10 +7312,10 @@
   "alt": "mangal-bbq",
   "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "incelenecek",
-   "tip": "bilgi",
-   "neden": "başlık kurulamadı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   }
  },
@@ -7311,12 +7323,12 @@
   "sorgu": "mangal bbq turkish",
   "kategori": "yemek-mutfak",
   "alt": "mangal-bbq",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Mangal Bbq Turkish"
@@ -7327,10 +7339,10 @@
   "alt": "mangal-bbq",
   "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "incelenecek",
-   "tip": "bilgi",
-   "neden": "başlık kurulamadı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   }
  },
@@ -7338,12 +7350,12 @@
   "sorgu": "mangal bbq centralstation",
   "kategori": "yemek-mutfak",
   "alt": "mangal-bbq",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Mangal Bbq Centralstation"
@@ -7352,12 +7364,12 @@
   "sorgu": "mangal bbq charcoal",
   "kategori": "yemek-mutfak",
   "alt": "mangal-bbq",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Mangal Bbq Charcoal"
@@ -7366,12 +7378,12 @@
   "sorgu": "mangal bbq centralen",
   "kategori": "yemek-mutfak",
   "alt": "mangal-bbq",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Mangal Bbq Centralen"
@@ -7380,12 +7392,12 @@
   "sorgu": "mangal bbq menu",
   "kategori": "yemek-mutfak",
   "alt": "mangal-bbq",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Mangal Bbq Menu"
@@ -7394,12 +7406,12 @@
   "sorgu": "mangal bbq stockholm",
   "kategori": "yemek-mutfak",
   "alt": "mangal-bbq",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 1,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Mangal Bbq Stockholm"
@@ -7519,11 +7531,11 @@
   "sorgu": "ev bitkileri ve isimleri",
   "kategori": "bahce-bitki",
   "alt": "ev-bitkileri",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "eksik otomatik tamamlama",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -7631,11 +7643,11 @@
   "sorgu": "ev bitkileri dwg",
   "kategori": "bahce-bitki",
   "alt": "ev-bitkileri",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "marka veya model kodu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -7685,7 +7697,14 @@
   "sorgu": "bonsai nedir nasıl yapılır",
   "kategori": "bahce-bitki",
   "alt": "bonsai",
-  "tip_onerisi": "nasil_yapilir"
+  "tip_onerisi": "nasil_yapilir",
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": "nasil_yapilir"
+  }
  },
  {
   "sorgu": "bonsai bitkisi nasıl çoğalır",
@@ -8286,12 +8305,11 @@
   "alt": "kedi-bakimi",
   "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "yinelenen",
-   "tip": "bilgi",
-   "neden": "yakın niyet",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "kategori uyumsuz",
    "urun": 0,
-   "ham_tip_onerisi": null,
-   "eslesen": "yakın niyet"
+   "ham_tip_onerisi": null
   }
  },
  {
@@ -8386,10 +8404,10 @@
   "alt": "akvaryum",
   "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "incelenecek",
-   "tip": "bilgi",
-   "neden": "başlık kurulamadı",
-   "urun": 4,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "eksik otomatik tamamlama",
+   "urun": 0,
    "ham_tip_onerisi": null
   }
  },
@@ -8397,12 +8415,12 @@
   "sorgu": "akvaryum balık al",
   "kategori": "evcil-hayvan",
   "alt": "akvaryum",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
-   "urun": 4,
+   "durum": "elendi",
+   "tip": null,
+   "neden": "eksik otomatik tamamlama",
+   "urun": 0,
    "ham_tip_onerisi": null
   },
   "h1": "Akvaryum Balık Al"
@@ -8534,11 +8552,11 @@
   "sorgu": "kuş konmaz cicegi bakimi",
   "kategori": "evcil-hayvan",
   "alt": "kus-bakimi",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "doğrulanmış ürün yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "kategori uyumsuz",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -8660,11 +8678,11 @@
   "sorgu": "teleskop astronomi fizik",
   "kategori": "bilim-astronomi",
   "alt": "teleskop-astronomi",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -8674,11 +8692,11 @@
   "sorgu": "teleskop astronomi f36050",
   "kategori": "bilim-astronomi",
   "alt": "teleskop-astronomi",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -8688,11 +8706,11 @@
   "sorgu": "teleskop astronomi harga",
   "kategori": "bilim-astronomi",
   "alt": "teleskop-astronomi",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -8702,11 +8720,11 @@
   "sorgu": "teleskop astronomi itb",
   "kategori": "bilim-astronomi",
   "alt": "teleskop-astronomi",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -8716,11 +8734,11 @@
   "sorgu": "teleskop astronomi murah",
   "kategori": "bilim-astronomi",
   "alt": "teleskop-astronomi",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -8730,11 +8748,11 @@
   "sorgu": "teleskop astronomi pemula",
   "kategori": "bilim-astronomi",
   "alt": "teleskop-astronomi",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -8744,11 +8762,11 @@
   "sorgu": "teleskop astronomi pertama",
   "kategori": "bilim-astronomi",
   "alt": "teleskop-astronomi",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -8758,11 +8776,11 @@
   "sorgu": "teleskop astronomi terbaik",
   "kategori": "bilim-astronomi",
   "alt": "teleskop-astronomi",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -8772,11 +8790,11 @@
   "sorgu": "teleskop astronomi termahal",
   "kategori": "bilim-astronomi",
   "alt": "teleskop-astronomi",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -8786,11 +8804,11 @@
   "sorgu": "teleskop astronomi termurah",
   "kategori": "bilim-astronomi",
   "alt": "teleskop-astronomi",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "anlamsız sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -9120,11 +9138,11 @@
   "sorgu": "kimya deney tüpleri isimleri",
   "kategori": "bilim-astronomi",
   "alt": "kimya-deney",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "eksik otomatik tamamlama",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -9432,11 +9450,11 @@
   "sorgu": "sırt çantası adidas",
   "kategori": "seyahat-gezi",
   "alt": "backpacking",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "marka veya model kodu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -9516,11 +9534,11 @@
   "sorgu": "sırt çantası akakçe",
   "kategori": "seyahat-gezi",
   "alt": "backpacking",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "marka veya model kodu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -9530,11 +9548,11 @@
   "sorgu": "sırt çantası almanca",
   "kategori": "seyahat-gezi",
   "alt": "backpacking",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "yabancı veya anlamsız sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -10008,11 +10026,11 @@
   "sorgu": "vlog kamerası akakçe",
   "kategori": "seyahat-gezi",
   "alt": "vlog",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "marka veya model kodu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -10036,11 +10054,11 @@
   "sorgu": "vlog kamerası al",
   "kategori": "seyahat-gezi",
   "alt": "vlog",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "eksik otomatik tamamlama",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -10078,11 +10096,11 @@
   "sorgu": "vlog kamerası cimri",
   "kategori": "seyahat-gezi",
   "alt": "vlog",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "marka veya model kodu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -10292,11 +10310,11 @@
   "sorgu": "web geliştirme iş ilanları",
   "kategori": "yazilim-kodlama",
   "alt": "web-gelistirme",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -10368,9 +10386,9 @@
   "alt": "oyun-gelistirme",
   "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "incelenecek",
-   "tip": "bilgi",
-   "neden": "başlık kurulamadı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "eksik otomatik tamamlama",
    "urun": 0,
    "ham_tip_onerisi": null
   }
@@ -10463,11 +10481,11 @@
   "sorgu": "oyun geliştirme ve programlama atama puanları",
   "kategori": "yazilim-kodlama",
   "alt": "oyun-gelistirme",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -10547,11 +10565,11 @@
   "sorgu": "yapay zeka ve veri bilimi dgs taban puanları",
   "kategori": "yazilim-kodlama",
   "alt": "veri-bilimi",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -10722,11 +10740,11 @@
   "sorgu": "siber güvenlik analistliği",
   "kategori": "yazilim-kodlama",
   "alt": "siber-guvenlik",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -10736,11 +10754,11 @@
   "sorgu": "siber güvenlik puanları",
   "kategori": "yazilim-kodlama",
   "alt": "siber-guvenlik",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -10750,11 +10768,11 @@
   "sorgu": "siber güvenlik alımı",
   "kategori": "yazilim-kodlama",
   "alt": "siber-guvenlik",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -10764,11 +10782,11 @@
   "sorgu": "siber güvenlik analistliği ve operatörlüğü kpss atama puanları",
   "kategori": "yazilim-kodlama",
   "alt": "siber-guvenlik",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -11013,11 +11031,11 @@
   "sorgu": "yazarlık taban puanları",
   "kategori": "yazi-edebiyat",
   "alt": "yazarlik",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },
@@ -11081,11 +11099,11 @@
   "sorgu": "blog yazarlığı iş ilanları",
   "kategori": "yazi-edebiyat",
   "alt": "blog-yazarligi",
-  "tip_onerisi": "bilgi",
+  "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "uygun",
-   "tip": "bilgi",
-   "neden": "tip sinyali yok; bilgi yazısı",
+   "durum": "elendi",
+   "tip": null,
+   "neden": "konu dışı sorgu",
    "urun": 0,
    "ham_tip_onerisi": null
   },

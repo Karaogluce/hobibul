@@ -207,6 +207,72 @@ _JACCARD_STOP = {
 # Otomatik tamamlamadan kalan bozuk başlıklar: sonda/ortada "adı", tek başına "ai".
 _BOZUK_ARTEFAKT = re.compile(r"(?:^|\s)(?:ai|ad[ıi]|ismi)(?:\s|$)", re.I)
 
+# Kısaltmalar başlıkta büyük harfle durur. "Bbq" / "Dj" / "3d" yayınlanmaz.
+_KISALTMA = {
+    "bbq": "BBQ", "dj": "DJ", "3d": "3D", "usb": "USB", "led": "LED",
+    "gps": "GPS", "hd": "HD", "hdr": "HDR", "diy": "DIY", "pc": "PC",
+    "pdf": "PDF", "lcd": "LCD", "rgb": "RGB", "vr": "VR", "dslr": "DSLR",
+    "hdmi": "HDMI", "fps": "FPS", "uv": "UV", "cpu": "CPU", "gpu": "GPU",
+    "ram": "RAM", "ssd": "SSD", "fpv": "FPV", "rc": "RC",
+}
+# Aksansız yazılmış ama anlamı kesin olan kelimeler. Başlıkta düzeltilir.
+_TR_DUZELT = {
+    "cicek": "çiçek", "cicegi": "çiçeği", "cicegin": "çiçeğin", "cicekler": "çiçekler",
+    "bakimi": "bakımı", "bakim": "bakım", "tatli": "tatlı", "tatlisi": "tatlısı",
+    "firin": "fırın", "firinda": "fırında", "tirnak": "tırnak", "tirnagi": "tırnağı",
+    "sicak": "sıcak", "soguk": "soğuk", "yapimi": "yapımı", "cekirdegi": "çekirdeği",
+    "cesitleri": "çeşitleri", "cezvesi": "cezvesi", "anlatim": "anlatım",
+    "dikis": "dikiş", "nakis": "nakış", "cocuk": "çocuk",
+    "nasil": "nasıl", "icin": "için",
+}
+_YABANCI_TOKEN = {
+    "grill", "kebab", "charcoal", "menu", "buy", "turkish", "and", "the", "for",
+    "with", "how", "what", "best", "cheap", "price", "app", "accessories", "home",
+    "aerial", "alo", "barre", "ball", "block", "bar", "benefits", "airplane",
+    "airport", "audi", "builder", "building", "blender", "bricks", "brick", "cars",
+    "bmw", "style", "rug", "london", "retro", "projekte", "harga", "murah",
+    "pemula", "pertama", "terbaik", "termahal", "termurah", "itb", "colorear",
+    "dibujar", "pulpo", "sirve", "que", "tela", "centralstation", "centralen",
+    "stockholm", "birmingham", "bedford", "almanca", "stars",
+}
+_MARKA_TOKEN = {
+    "adidas", "nike", "puma", "creality", "akakce", "akakçe", "cimri", "barbie",
+    "dwg", "asecs",
+}
+_EKSIK_TOKEN = {
+    "al", "aç", "ac", "adları", "adlari", "isimleri", "isimler", "adı", "adi", "ismi", "ai",
+}
+_ANLAMSIZ_TOKEN = {"ayi", "ari"}
+# Model kodu: a6, a4, f36050. "3d" ve "pc" gibi kısaltmalar bu kalıba girmez.
+_MODEL_KOD = re.compile(r"^(?:[a-z]\d{1,4}|[a-z]+\d{2,}[a-z0-9]*|\d{3,}[a-z0-9]*)$", re.I)
+_KONU_DISI = re.compile(
+    r"\bboykot\b|\bihlal|\batama\b|\bkpss\b|\baçıköğretim\b|\bacikogretim\b"
+    r"|\baylık\s+gelir|\baylik\s+gelir|\bsezen\s+aksu\b|\bdeyim\b|\bsiyaset"
+    r"|\berdoğan\b|\berdogan\b|\byesinler\b|\bkime\s+ait\b|\bsözü\b|\bsozu\b"
+    r"|\bmüdürlüğü\b|\bmudurlugu\b|\bpersonel\b|\bbelgeler\b|\bfuar[ıi]\b|\bcafe\b"
+    r"|\bedermi\b|\beder\s*mi\b|\bpuanlar[ıi]\b|\banalist|\bal[ıi]m[ıi]\b"
+    r"|\bi[sş]\s*ilan|\bma[gğ]azas[ıi]\b|\bsports\s+center\b|\byasa[gğ][ıi]\b"
+    r"|\bekmek\s+aras|\bekmek\s+yoksa"
+    r"|\bekmek\s+değil|\bekmek\s+degil|\bpasta\s+yesin|\bpasta\s+ye\b"
+    r"|\bbulamazsan\s+pasta|\bbulamiyorlarsa|\bbulamıyorlarsa",
+    re.I,
+)
+_TIK_TUZAGI = re.compile(
+    r"inanılmaz|inanilmaz|\bşok\b|\bsok\b|kaçırma|kacirma|%100|kimse bilmiyor",
+    re.I,
+)
+# Gemini H1 hedefi 45–65. Biraz taşan doğal başlık kabul, uçlar reddedilir.
+BASLIK_UZUNLUK = (36, 72)
+META_BASLIK_UST = 48
+SORGU_NEDEN = {
+    "konu-disi": "konu dışı sorgu",
+    "marka": "marka veya model kodu",
+    "yabanci": "yabancı veya anlamsız sorgu",
+    "eksik": "eksik otomatik tamamlama",
+    "anlamsiz": "anlamsız sorgu",
+    "kategori": "kategori uyumsuz",
+}
+
 # Havuzdan ve otomatik tamamlama önerilerinden elenen sorgular.
 _JUNK_RE = re.compile(
     r"(nasıl\s+yazılır|nasil\s+yazilir|\bnedir\b|\bne demek\b|\bne anlama gelir\b|\bnasıl okunur\b|\bnasil okunur\b)",
@@ -238,7 +304,9 @@ _EN_STOP = {
 
 
 def cop_mu(sorgu):
-    """nedir / nasıl yazılır, il adı ve yabancı dil sorgularını ele."""
+    """nedir / nasıl yazılır, il adı, yabancı dil ve bozuk sorguları ele."""
+    if sorgu_bozuk(sorgu):
+        return True
     s = re.sub(r"\s+", " ", str(sorgu or "")).strip()
     if not s or _JUNK_RE.search(s):
         return True
@@ -261,6 +329,8 @@ def cop_mu(sorgu):
     if tr_hits == 0 and en_hits >= 1:
         return True
     return False
+
+
 HYPE = ["mükemmel", "piyasa lideri", "kesinlikle", "garanti", "%100", "en iyisi budur", "rakipsiz", "kusursuz"]
 
 
@@ -409,14 +479,129 @@ def _sorgu_kat(sorgu):
     return re.sub(r"\s+", " ", str(sorgu or "")).strip().strip("?.!").translate(TR_KUCUK).lower()
 
 
+def _sorgu_tokenler(sorgu):
+    return re.findall(r"[a-z0-9çğıöşü]+", _sorgu_kat(sorgu))
+
+
+def _token_cop(token):
+    """Tek kelime çöpse kısa neden. Kısaltma ve güvenli aksan düzeltmesi çöp değildir."""
+    if token in _KISALTMA or token in _TR_DUZELT:
+        return None
+    if token in _EKSIK_TOKEN:
+        return "eksik"
+    if token in _MARKA_TOKEN:
+        return "marka"
+    if token in _YABANCI_TOKEN or token in _ANLAMSIZ_TOKEN:
+        return "yabanci" if token in _YABANCI_TOKEN else "anlamsiz"
+    if re.fullmatch(r"(?:19|20)\d{2}", token):
+        return None
+    if _MODEL_KOD.match(token):
+        return "marka"
+    return None
+
+
+def _para_pul_disi(low):
+    """Pul-para kategorisine düşmüş şarkı, deyim ve nasihat sorguları."""
+    if not (re.search(r"\bpara\b", low) and re.search(r"\bpula?\b", low)):
+        return False
+    if re.search(
+            r"koleksiyon|madeni|posta|antika|eski|kağıt|kagit|banknot|"
+            r"başlangıç|baslangic|rehber|ekipman|\bseti\b|hata|soru|alınacak|alinacak", low):
+        return False
+    return True
+
+
+def sorgu_bozuk(sorgu):
+    """Üretime alınmayacak sorgu. Uygunsa None, değilse kısa neden.
+
+    Ünlü adı, sınav/atama, ihlal, boykot, marka ve model kodu, yabancı
+    kelime, eksik otomatik tamamlama ('al', 'adları', 'isimleri') ve
+    anlamsız kelime dizisi burada elenir. Aksansız ama güvenli kelimeler
+    `sorgu_duzelt` ile başlığa çevrilir; tek başına elenmez.
+    """
+    raw = re.sub(r"\s+", " ", str(sorgu or "")).strip()
+    if not raw:
+        return "anlamsiz"
+    low = _sorgu_kat(raw)
+    if _KONU_DISI.search(low) or _para_pul_disi(low):
+        return "konu-disi"
+    if re.search(r"\bekmek\b", low) and re.search(r"\bpasta\b", low):
+        if not re.search(
+                r"nasıl|nasil|hamur|tarif|maya|kıvam|kivam|yapım|yapim|"
+                r"başlangıç|baslangic|rehber|ekipman|\bseti\b|hata|soru|alınacak|alinacak", low):
+            return "anlamsiz"
+    if re.search(r"\bdj\s+seti\s+(?:bebek|cocuk|çocuk|pro)\b", low):
+        return "anlamsiz"
+    # "mangal bbq grill/asecs" restoran veya model artığıdır. Pişirme niyeti yoksa elenir.
+    if re.search(r"\bbbq\b", low) and not re.search(
+            r"nasıl|nasil|neden|ızgara|izgara|köz|koz|kömür|komur|piş|pisir|marin|"
+            r"sos|sıcak|sicak|\bet\b|tavuk|balık|balik|"
+            r"başlangıç|baslangic|rehber|ekipman|\bseti\b|hata|soru|alınacak|alinacak", low):
+        return "anlamsiz"
+    tokenler = _sorgu_tokenler(raw)
+    if tokenler and (len(tokenler[-1]) == 1 or tokenler[-1] in {"avm"}):
+        return "eksik"
+    if re.search(r"\bteleskop\b", low) and re.search(r"\bastronomi\b", low):
+        ekstra = [t for t in tokenler if t not in {"teleskop", "astronomi"}]
+        if ekstra and all(_token_cop(t) or t == "fizik" for t in ekstra):
+            return "anlamsiz"
+    for token in tokenler:
+        neden = _token_cop(token)
+        if neden:
+            return neden
+    return None
+
+
+def kategori_uyumsuz(sorgu, cat, sub=""):
+    """Sorgu bu kategoriye ait değilse neden döner.
+
+    'Kuş konmaz' bir bitkidir; kuş bakımına yazılmaz. Çiçek bakım sorgusu
+    evcil hayvan alt kategorisine düşmez.
+    """
+    low = _sorgu_kat(sorgu)
+    if not low:
+        return None
+    yer = {str(cat or "").strip(), str(sub or "").strip()}
+    if re.search(r"ku[sş]\s*konmaz|kuskonmaz", low) and yer & {"evcil-hayvan", "kus-bakimi"}:
+        return "kategori"
+    bitki = re.search(r"çiçe|cice[gk]|cicegi|sukulent|orkide|kakt[uü]s", low)
+    if bitki and yer & {"evcil-hayvan", "kus-bakimi", "kedi-bakimi", "kopek-bakimi", "akvaryum"}:
+        return "kategori"
+    return None
+
+
+def konu_elenir(sorgu, cat="", sub=""):
+    """Kuyruk ve sınıflandırma aynı eleği kullanır. Uygunsa None."""
+    return sorgu_bozuk(sorgu) or kategori_uyumsuz(sorgu, cat, sub)
+
+
+def sorgu_duzelt(sorgu):
+    """Güvenli aksan düzeltmesi. Anlamı belirsiz kelimeye dokunmaz."""
+    def bir(m):
+        kelime = m.group(0)
+        anahtar = kelime.translate(TR_KUCUK).lower()
+        return _TR_DUZELT.get(anahtar, kelime)
+    return re.sub(r"[A-Za-zÇĞİÖŞÜçğıöşü0-9]+", bir, str(sorgu or ""))
+
+
+def baslik_kisalt(title):
+    """Başlık içindeki kısaltmaları BBQ, DJ, 3D biçimine çeker."""
+    def bir(m):
+        kelime = m.group(0)
+        return _KISALTMA.get(kelime.casefold(), kelime)
+    return re.sub(r"[0-9A-Za-zÇĞİÖŞÜçğıöşü]+", bir, str(title or ""))
+
+
 def baslik_kur(sorgu):
     """Ham anahtarı doğal Türkçe başlığa çevir. Olmazsa boş döner; o konu yazılmaz.
 
     'barista kahve nasıl' bir cümle olur. 'model auto lego' LEGO araba setidir.
     'drone nasıl yapılır' drone üretmek demektir; sitede satılan drone için yazılmaz.
+    Bozuk sorgu boş döner. Güvenli aksan düzeltmesi ve kısaltma büyük harfi uygulanır.
     """
+    sorgu = sorgu_duzelt(sorgu)
     low = _sorgu_kat(sorgu)
-    if not low:
+    if not low or sorgu_bozuk(sorgu):
         return ""
     tokens = low.split()
     if len(tokens[-1]) == 1 or tokens[-1] in {"avm"}:
@@ -442,7 +627,7 @@ def baslik_kur(sorgu):
             sozcuk.append("LEGO")
         else:
             sozcuk.append(_tr_kelime(t))
-    baslik = " ".join(sozcuk)
+    baslik = baslik_kisalt(" ".join(sozcuk))
     if re.search(r"\b(nasıl|nedir|hangi|nereden)\b", baslik, re.I) and not baslik.endswith("?"):
         baslik += "?"
     return baslik
@@ -450,6 +635,41 @@ def baslik_kur(sorgu):
 
 def dogal_baslik(sorgu):
     return baslik_kur(sorgu)
+
+
+def _yazi_kat(text):
+    """Başlık karşılaştırması: aksan, soru işareti ve kısaltma harfi düşer."""
+    return re.sub(
+        r"[^a-z0-9]+", "",
+        baslik_kisalt(text).translate(TR_KUCUK).lower().translate(_ASCII),
+    )
+
+
+def baslik_otomatik_mi(title, sorgu):
+    """Başlık, sorgunun büyük harfe çevrilmiş hâli mi? Elle yazılmış başlık değildir."""
+    kur = baslik_kur(sorgu) if str(sorgu or "").strip() else ""
+    if not kur:
+        return False
+    return _yazi_kat(title) == _yazi_kat(kur)
+
+
+def elle_baslik_mi(kayit):
+    """19 Kasım elle eklenen başlık. `oncelik` alanı değildir; ürün kuralını gevşetmez."""
+    if not isinstance(kayit, dict):
+        return False
+    if kayit.get("elle_baslik"):
+        return True
+    s = kayit.get("siniflandirma")
+    return isinstance(s, dict) and "elle eklendi" in str(s.get("neden") or "")
+
+
+def baslik_korunur(kayit):
+    """Gemini bu başlığı yeniden yazmaz: elle başlık, brif veya şablon."""
+    if not isinstance(kayit, dict):
+        return True
+    if elle_baslik_mi(kayit) or kayit.get("brief"):
+        return True
+    return not baslik_otomatik_mi(kayit.get("title") or kayit.get("h1"), kayit.get("sorgu"))
 
 
 # Ürün listesini tam kapsaması gereken tipler. Bu tiplerde alt kategori için
@@ -508,6 +728,9 @@ def baslik_bozuk(title):
     kelimeler = re.findall(r"[A-Za-z0-9çğıöşüÇĞİÖŞÜâîûÂÎÛ]+", s)
     if len(kelimeler) < 3 or len(s) < 12:
         return "kisa"
+    kod = sorgu_bozuk(s)
+    if kod:
+        return kod
     return None
 
 
@@ -819,9 +1042,13 @@ def havuz_konulari(products, c, pool, used, basliklar=None, rapor=None):
             continue
         sorgu = re.sub(r"\s+", " ", str(e.get("sorgu", ""))).strip()
         gevsek = isinstance(e.get("oncelik"), int) or bool(e.get("brief"))
-        if not sorgu or (not gevsek and cop_mu(sorgu)):
+        elle = elle_baslik_mi(e)
+        if not sorgu or (not (gevsek or elle) and (cop_mu(sorgu) or kategori_uyumsuz(sorgu, c["id"], sub))):
+            if sorgu and rapor is not None and not (gevsek or elle) and (
+                    sorgu_bozuk(sorgu) or kategori_uyumsuz(sorgu, c["id"], sub)):
+                rapor["bozuk_baslik"] = rapor.get("bozuk_baslik", 0) + 1
             continue
-        title = str(e.get("h1") or "").strip() or dogal_baslik(sorgu)
+        title = baslik_kisalt(str(e.get("h1") or "").strip() or dogal_baslik(sorgu))
         if not title:
             if rapor is not None:
                 rapor["anlamsiz"] = rapor.get("anlamsiz", 0) + 1
@@ -846,6 +1073,8 @@ def havuz_konulari(products, c, pool, used, basliklar=None, rapor=None):
             sub=sub, sub_name=subs[sub], ids=[p["id"] for p in plist],
             title=title, sorgu=sorgu, sorgu_slug=sorgu_slug or sslug, kaynak="havuz")
         _konu_ekleri(kayit, e)
+        if elle:
+            kayit["elle_baslik"] = True
         items.append(kayit)
         basliklar.setdefault(sub, []).append(_baslik_kelimeleri(title))
     return items
@@ -896,7 +1125,7 @@ def _plist_for_entry(products, cat_id, sub, e, tip):
     return urun_denetim.alt_kategori_urunleri(products, cat_id, sub)
 
 
-def ticari_konulari(products, c, pool, used):
+def ticari_konulari(products, c, pool, used, rapor=None):
     """Havuzdaki ticari niyetli konular, sonra her alt kategori için başlangıç seti."""
     items = []
     subs = {s["id"]: s["name"] for s in c["subcategories"]}
@@ -904,8 +1133,13 @@ def ticari_konulari(products, c, pool, used):
     def ekle(tip_key, sub, sub_name, plist, title, sorgu, kaynak, e=None):
         e = e or {}
         gevsek = isinstance(e.get("oncelik"), int) or bool(e.get("brief"))
-        if not gevsek and cop_mu(sorgu or title):
+        if not (gevsek or elle_baslik_mi(e)) and (
+                cop_mu(sorgu or title) or kategori_uyumsuz(sorgu or title, c["id"], sub)):
+            if rapor is not None and (
+                    sorgu_bozuk(sorgu or title) or kategori_uyumsuz(sorgu or title, c["id"], sub)):
+                rapor["bozuk_baslik"] = rapor.get("bozuk_baslik", 0) + 1
             return
+        title = baslik_kisalt(title)
         sslug = str(e.get("slug") or "").strip() or ym.slugify(sorgu or title)
         if not sslug or sslug in used:
             return
@@ -920,6 +1154,8 @@ def ticari_konulari(products, c, pool, used):
             sub=sub, sub_name=sub_name, ids=[p["id"] for p in plist],
             title=title, sorgu=sorgu, sorgu_slug=sorgu_slug or sslug, kaynak=kaynak)
         _konu_ekleri(kayit, e)
+        if elle_baslik_mi(e):
+            kayit["elle_baslik"] = True
         items.append(kayit)
 
     for ham in pool:
@@ -934,8 +1170,10 @@ def ticari_konulari(products, c, pool, used):
         sorgu = re.sub(r"\s+", " ", str(e.get("sorgu", ""))).strip()
         if not sorgu:
             continue
-        title = str(e.get("h1") or "").strip() or dogal_baslik(sorgu)
+        title = baslik_kisalt(str(e.get("h1") or "").strip() or dogal_baslik(sorgu))
         if not title:
+            if rapor is not None and (sorgu_bozuk(sorgu) or kategori_uyumsuz(sorgu, c["id"], sub)):
+                rapor["bozuk_baslik"] = rapor.get("bozuk_baslik", 0) + 1
             continue
         plist = _plist_for_entry(products, c["id"], sub, e, TICARI_TIP)
         ekle(f"ticari:{c['id']}:{sub}:{str(e.get('slug') or '').strip() or ym.slugify(sorgu)}",
@@ -1149,7 +1387,9 @@ def _cesit_skor(konu, gecmis, makale_sayisi, zayif, sira):
         doluluk = 1
     else:
         doluluk = 2
-    return (int((gecmis or {}).get(cat, 0) or 0), doluluk, adet, sira)
+    # Elle yazılmış başlık, aynı tazelikte otomatik sorgu başlığının önüne geçer.
+    elle = 0 if konu.get("elle_baslik") else 1
+    return (int((gecmis or {}).get(cat, 0) or 0), doluluk, adet, elle, sira)
 
 
 def konu_denenebilir(key, fails, cat, gecmis):
@@ -1358,7 +1598,7 @@ def topic_queue(products, cats, log=None, articles_dir=None, rapor=None, ek_sayi
     son_uretim = _son_uretim_gunu(load_log() if log is None else log)
     gruplar = []
     for c in cats:
-        items = ticari_konulari(products, c, pool, used)
+        items = ticari_konulari(products, c, pool, used, rapor=rapor)
         subs = [("_main", c["name"])] + [(s["id"], s["name"]) for s in c["subcategories"]]
         for tip in ESKI_TIPLER:
             for sid, sname in subs:
@@ -1382,7 +1622,9 @@ def topic_queue(products, cats, log=None, articles_dir=None, rapor=None, ek_sayi
             uygun.append(t)
         items = uygun + havuz_konulari(products, c, pool, used, basliklar=basliklar, rapor=rapor)
         yerliler = {}
-        for t in sorted(items, key=lambda x: 0 if x.get("kaynak") == "havuz" else 1):
+        for t in sorted(items, key=lambda x: (
+                0 if x.get("elle_baslik") else 1,
+                0 if x.get("kaynak") == "havuz" else 1)):
             yerliler.setdefault(t["sub"], []).append(t)
         for sub, konular in yerliler.items():
             gruplar.append(dict(cat=c["id"], sub=sub, konular=konular))
@@ -1584,7 +1826,7 @@ BİLGİ YAZISI KURALLARI:
 """
     return f"""Sen Türkiye'deki hobi meraklıları için yazan deneyimli bir blog editörüsün. Aşağıdaki konuda özgün, işe yarar, Türkçe bir makale yaz.
 
-BAŞLIK: {t['title']}
+BAŞLIK (bu metin H1 olarak yayınlanır; gövdede H1 yazma, başlığı değiştirme): {t['title']}
 KATEGORİ: {t['cat_name']} › {t['sub_name']}
 MAKALE TİPİ: {t['tip']}
 BEKLENEN YAPI: {cfg['yapi']}
@@ -2094,7 +2336,7 @@ ACIKLAMA: <120-160 karakter>
         )
     return f"""Sen aynı makaleyi tamamlayan Türkçe blog editörüsün. Yalnızca eksik kalan yerleri tamamla. Dolgu yazma.
 
-BAŞLIK: {t['title']}
+BAŞLIK (bu metin H1 olarak yayınlanır; gövdede H1 yazma, başlığı değiştirme): {t['title']}
 MAKALE TİPİ: {t['tip']}
 BEKLENEN YAPI: {cfg['yapi']}
 DURUM: {durum}
@@ -2146,6 +2388,154 @@ def uzat_taslak(body, t, prods, guide, key, models, model_idx, finish_reason, ha
     return body
 
 
+def baslik_prompt(t):
+    """Ham sorgudan doğal H1 ve meta başlık isteyen kısa Gemini istemi."""
+    return f"""Ham arama sorgusundan Hobi Bul makalesi için tek bir doğal Türkçe başlık üret.
+
+Sorgu: {t.get('sorgu') or ''}
+Kategori: {t.get('cat_name') or ''} › {t.get('sub_name') or ''}
+Taslak (yalnızca ipucu; aynen kopyalama, kelimelerin ilk harfini büyütüp bırakma): {t.get('title') or ''}
+
+Kurallar:
+- H1 45-65 karakter olsun. Odak kavram başta dursun. Merak, fayda veya soru kurgusu kur. Tık tuzağı yazma (şok, inanılmaz, kaçırma, %100 yok).
+- Doğal, okunur Türkçe yaz. ç, ğ, ı, ö, ş, ü harflerini doğru kullan. Kısaltmalar büyük olsun: BBQ, DJ, 3D, USB, LED, GPS, PC.
+- Marka, model kodu, ünlü adı, şehir adı ve "al", "adları", "isimleri" artığı koyma.
+- META, H1 ile aynı konunun arama başlığı olsun. En fazla 48 karakter. " | Hobi Bul" yazma.
+
+ÇIKTI (başka satır yok):
+H1: ...
+META: ...
+"""
+
+
+def baslik_ayikla(raw):
+    """Gemini çıktısından H1 ve META satırlarını ayıkla. Bulunamazsa boş."""
+    h1, meta = "", ""
+    for line in str(raw or "").splitlines():
+        m = re.match(r"\s*H1\s*:\s*(.+)", line, re.I)
+        if m:
+            h1 = m.group(1).strip().strip("\"'`")
+        m = re.match(r"\s*META\s*:\s*(.+)", line, re.I)
+        if m:
+            meta = m.group(1).strip().strip("\"'`")
+    return h1, meta
+
+
+def meta_govde(text, limit=META_BASLIK_UST):
+    """Meta başlıktan site adını düşer, 48 karakteri kelime sınırında keser."""
+    text = re.sub(r"\s*\|\s*Hobi Bul\s*$", "", re.sub(r"\s+", " ", str(text or ""))).strip(" \"'")
+    if len(text) <= limit:
+        return text
+    kes = text[:limit + 1]
+    i = kes.rfind(" ")
+    if i >= 24:
+        kes = kes[:i]
+    else:
+        kes = text[:limit]
+    return kes.strip(" -:|,")
+
+
+def _baslik_kok_ortak(h1, sorgu):
+    """Yeni başlık sorgunun konusunu taşıyor mu?"""
+    def kokler(text):
+        out = []
+        for w in _baslik_kelimeleri(text):
+            if w in _JACCARD_STOP or len(w) < 3:
+                continue
+            out.append(w)
+        return out
+    a, b = kokler(h1), kokler(sorgu)
+    if not b:
+        return True
+    for x in a:
+        for y in b:
+            if x == y or (len(x) >= 4 and len(y) >= 4 and (x.startswith(y[:4]) or y.startswith(x[:4]))):
+                return True
+    return False
+
+
+def baslik_aday_kabul(h1, meta, sorgu, mevcut=None, sub_adi=""):
+    """Gemini başlığı yayınlanır mı? Uygunsa None, değilse neden.
+
+    Elle yazılmış başlık bu elekten geçmez; yalnız otomatik taslak değiştirilir.
+    """
+    h1 = re.sub(r"\s+", " ", str(h1 or "")).strip()
+    if not h1:
+        return "bos"
+    if baslik_bozuk(h1) or _TIK_TUZAGI.search(h1) or _TIK_TUZAGI.search(meta or ""):
+        return "bozuk"
+    alt, ust = BASLIK_UZUNLUK
+    if not alt <= len(h1) <= ust:
+        return "uzunluk"
+    if any(ch in str(sorgu or "") for ch in "çğıöşüÇĞİÖŞÜ") and not any(ch in h1 for ch in "çğıöşüÇĞİÖŞÜ"):
+        return "turkce"
+    if not _baslik_kok_ortak(h1, sorgu):
+        return "konu"
+    if _baslik_cakisiyor(_baslik_kelimeleri(h1), mevcut or [], sub_adi):
+        return "benzer"
+    govde = meta_govde(meta or h1)
+    if not govde or len(govde) < 16:
+        return "meta"
+    return None
+
+
+def _slug_dosyasi_var(slug):
+    if not slug:
+        return False
+    return os.path.exists(os.path.join(ARTICLES, slug + ".md"))
+
+
+def _slug_uygula(t, h1):
+    """Yeni başlığın dosya adı. Dolu slug ve yayındaki dosya olduğu gibi kalır.
+
+    Açık slug varsa değişmez. Yoksa yeni başlığın slug'ı boştaysa o kullanılır;
+    doluysa sorgu slug'ına düşülür. İkisi de doluysa False: başlık değişmez.
+    """
+    if str(t.get("slug") or "").strip():
+        return not _slug_dosyasi_var(t["slug"])
+    aday = ym.slugify(h1)
+    if aday and not _slug_dosyasi_var(aday):
+        t["slug"] = aday
+        return True
+    yedek = str(t.get("sorgu_slug") or "").strip() or ym.slugify(t.get("sorgu") or "")
+    if yedek and not _slug_dosyasi_var(yedek):
+        t["slug"] = yedek
+        return True
+    return False
+
+
+def basligi_hazirla(t, key, models, model_idx, mevcut=None):
+    """Otomatik başlığı Gemini ile doğal Türkçeye çeker.
+
+    Elle yazılmış başlık, brif ve şablon durur. Anahtar yoksa veya yanıt
+    elekten geçmezse mevcut başlık kalır. Slug doluysa veya yayındaysa
+    dosya adı değişmez; yayındaki makalenin URL'si bozulmaz.
+    """
+    if not isinstance(t, dict) or t.get("baslik_hazir"):
+        return t
+    t["baslik_hazir"] = True
+    if t.get("title"):
+        t["title"] = baslik_kisalt(t["title"])
+    if baslik_korunur(t) or not key:
+        return t
+    raw = _gemini(baslik_prompt(t), key, models, model_idx)
+    h1, meta = baslik_ayikla(str(raw or ""))
+    h1 = baslik_kisalt(h1)
+    neden = baslik_aday_kabul(h1, meta, t.get("sorgu"), mevcut, t.get("sub_name") or "")
+    if neden:
+        print(f"  başlık önerisi alınmadı ({neden}); taslak başlık kalır")
+        return t
+    if not _slug_uygula(t, h1):
+        print("  başlık önerisi slug'ı yayında; taslak başlık kalır")
+        return t
+    eski = t.get("title")
+    t["title"] = h1
+    t["meta_title"] = meta_govde(meta or h1)
+    if eski and eski != h1:
+        print(f"  başlık: {eski} → {h1}")
+    return t
+
+
 def uret(t, products, key, models, model_idx, ukey, log, draft, tarih):
     pool = _urun_haritasi(products)
     eksik = [i for i in t["ids"] if i not in pool]
@@ -2163,6 +2553,11 @@ def uret(t, products, key, models, model_idx, ukey, log, draft, tarih):
             return None, f"doğrulanmamış ürün: {', '.join(dogrulanmayan)}"
     if len(prods) < _gerekli_urun(t["tip"]):
         return None, f"yeterli doğrulanmış ürün yok ({len(prods)}/{_gerekli_urun(t['tip'])})"
+    mevcut = _makale_baslik_kumeleri().get((t.get("cat"), t.get("sub") or "_main"), [])
+    basligi_hazirla(t, key, models, model_idx, mevcut)
+    slug = str(t.get("slug") or "").strip() or ym.slugify(t.get("title") or "")
+    if slug and _slug_dosyasi_var(slug):
+        return None, "slug yayında; mevcut makale korunur"
     sugg = suggestions(t["sub_name"])
     if t.get("sorgu"):
         sugg = [t["sorgu"]] + [s for s in sugg if s.lower() != t["sorgu"].lower()]
@@ -2424,6 +2819,9 @@ def makale_sorguyu_karsilar(sorgu, baslik, slug=""):
 def _tr_kelime(word):
     if not word:
         return word
+    kis = _KISALTMA.get(word.casefold())
+    if kis:
+        return kis
     ilk = {"i": "İ", "ı": "I"}.get(word[0], word[0].upper())
     return ilk + word[1:]
 
