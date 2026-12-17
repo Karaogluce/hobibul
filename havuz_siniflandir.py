@@ -26,6 +26,7 @@ import re
 import sys
 from collections import Counter, defaultdict
 
+import otomatik
 import urun_denetim
 
 if hasattr(sys.stdout, "reconfigure"):
@@ -109,6 +110,9 @@ def _ortak(a, b):
 
 def elenme_nedeni(sorgu):
     """Sorgu üretime hiç alınmamalı mı; alınacaksa None."""
+    kod = otomatik.sorgu_bozuk(sorgu)
+    if kod:
+        return otomatik.SORGU_NEDEN.get(kod, kod)
     if len(str(sorgu).split()) < 3:
         return "çok kısa/bozuk"
     if KAMP_BELGE.search(sorgu):
@@ -218,6 +222,14 @@ def _kuyruk_eslesmesi(sorgu, slug, kuyruk, kuyruk_sluglar):
     return ""
 
 
+def _bozuk_kayit(e):
+    """Yeni elekten geçmeyen sorgu. Elle başlık bu yüzden düşürülmez."""
+    if otomatik.elle_baslik_mi(e):
+        return False
+    sorgu = re.sub(r"\s+", " ", str(e.get("sorgu") or "")).strip()
+    return bool(otomatik.cop_mu(sorgu) or otomatik.kategori_uyumsuz(sorgu, e.get("kategori"), e.get("alt")))
+
+
 def siniflandir(pool, categories, products, articles_dir=ARTICLES, log=None):
     """Havuzu yerinde sınıflandırır; özet rapor döndürür. Dosya yazmaz."""
     cat_by_id = {c["id"]: c for c in categories}
@@ -241,14 +253,22 @@ def siniflandir(pool, categories, products, articles_dir=ARTICLES, log=None):
     }
     kabul_edilen = defaultdict(list)  # (kategori, alt) -> kabul edilen sorgular
 
-    # Uygun kayıtlar (elle eklenen bilgi konuları dahil) yeniden elenmez.
-    # Diğerleri ham tipe dönüp baştan sınıflanır.
+    # Elle yazılmış başlık ve hâlâ temiz olan uygun kayıt yeniden elenmez.
+    # Bozuk sorgu ve kategori uyumsuzluğu baştan sınıflanır.
     korunan = set()
     for e in pool:
         s = e.get("siniflandirma")
         if isinstance(s, dict) and s.get("durum") == "uygun" and s.get("tip"):
-            # Başlıksız bilgi yeniden kurulur; elle yazılmış H1'li kayıt korunur.
-            if not (s.get("tip") == "bilgi" and not str(e.get("h1") or "").strip()):
+            # Başlıksız bilgi yeniden kurulur. Bozuk sorgu yeniden elenir.
+            # Elle yazılmış 19 Kasım başlığı ve slug'ı olduğu gibi kalır.
+            basliksiz = s.get("tip") == "bilgi" and not str(e.get("h1") or "").strip()
+            if not basliksiz and (otomatik.elle_baslik_mi(e) or not _bozuk_kayit(e)):
+                if not otomatik.elle_baslik_mi(e):
+                    yeni = otomatik.dogal_baslik(e.get("sorgu"))
+                    eski = str(e.get("h1") or "")
+                    if (yeni and not otomatik.baslik_bozuk(yeni)
+                            and otomatik.baslik_otomatik_mi(eski, e.get("sorgu"))):
+                        e["h1"] = yeni
                 e["tip_onerisi"] = s["tip"]
                 korunan.add(id(e))
                 rapor["dokunulmayan"] += 1
@@ -267,7 +287,7 @@ def siniflandir(pool, categories, products, articles_dir=ARTICLES, log=None):
     for e in pool:
         if id(e) in korunan:
             continue
-        if e.get("tip_onerisi") and not e.get("siniflandirma"):
+        if e.get("tip_onerisi") and not e.get("siniflandirma") and not _bozuk_kayit(e):
             rapor["dokunulmayan"] += 1
             continue
         rapor["islenen"] += 1
@@ -285,6 +305,8 @@ def siniflandir(pool, categories, products, articles_dir=ARTICLES, log=None):
             neden = elenme_nedeni(sorgu)
             if neden:
                 durum = "elendi"
+            elif otomatik.kategori_uyumsuz(sorgu, cat, sub):
+                durum, neden = "elendi", otomatik.SORGU_NEDEN["kategori"]
             elif BASKA_BAGLAM.search(sorgu):
                 durum, neden = "incelenecek", "başka bağlam (inceleme)"
             elif GENEL_YORUM.search(sorgu):
