@@ -1,11 +1,11 @@
 {% extends "base.html" %}
-{% block title %}Hobi Önerileri: Hangi Hobi Sana Uygun? | {{ site.site_name }}{% endblock %}
-{% block description %}Yeni hobi önerileri için beş kısa soru. Cevap tarayıcıda kalır; sana uyan iki üç hobi ve ilgili rehber çıkar. Hobi önerileri testi hesap açmaz.{% endblock %}
+{% block title %}Hobi Testi: Hangi Hobi Bana Uygun? | {{ site.site_name }}{% endblock %}
+{% block description %}Hobi testi: 5 kısa soruda hangi hobi sana uygun? Cevaplar tarayıcıda kalır, sana uygun 2-3 hobi ve doğrudan rehber linkleri çıkar. Hesap açmaz.{% endblock %}
 {% block jsonld %}{% if jsonld %}<script type="application/ld+json">{{ jsonld|safe }}</script>{% endif %}{% endblock %}
 {% block content %}
-<nav class="breadcrumb" aria-label="breadcrumb"><a href="/">Ana Sayfa</a> <span>›</span> <span class="current">Hobi önerileri</span></nav>
-<h1 class="page-title">Hangi hobi sana uygun?</h1>
-<p class="lead">Beş kısa soru; sana uyan iki üç hobi ve ilgili rehber çıkar. Cevapların tarayıcıda kalır.</p>
+<nav class="breadcrumb" aria-label="breadcrumb"><a href="/">Ana Sayfa</a> <span>›</span> <span class="current">Hobi testi</span></nav>
+<h1 class="page-title">Hangi hobi bana uygun? — 5 soruluk hobi testi</h1>
+<p class="lead">Beş kısa soru; sana uyan iki üç hobi ve ilgili rehber linkleri çıkar. Cevapların tarayıcıda kalır, hesap açmaz.</p>
 <div id="hb-quiz" class="quiz-box"></div>
 {% if faqs %}
 <section class="quiz-faq">

@@ -52,6 +52,24 @@
     "seyahat-gezi": "Seyahat & Gezi", "yazilim-kodlama": "Yazılım & Kodlama", "yazi-edebiyat": "Yazı & Edebiyat"
   };
 
+  // Kategori -> doğrudan makale slug eşleştirmesi (varsa)
+  var CAT_TO_ARTICLE = {
+    "el-sanatlari": "evde-el-sanatlari-hobileri",
+    "koleksiyon": "en-iyi-kutu-oyunlari-2026",
+    "bahce-bitki": "bonsai-baslangic-seti-makas-tel-ve-toprak",
+    "teknoloji": "raspberry-pi-5-baslangic-kiti",
+    "yazi-edebiyat": "okuma-hizini-artirirken-anlamayi-kaybetmemek",
+    "yemek-mutfak": "evde-filtre-kahve-baslangic-seti-ogutucu-v60-ve-tarti",
+    "spor-fitness": "yoga-mati-secimi-yeni-baslayanlar-icin",
+    "outdoor": "kampcilik-baslangic-rehberi",
+    "evcil-hayvan": "kopek-bakimi-baslangic-seti-ilk-alinacaklar-2026",
+    "bilim-astronomi": "teleskop-astronomi-fizik",
+    "muzik": "sifirdan-gitar-ogrenmek",
+    "sanat": "evde-el-sanatlari-hobileri",
+    "seyahat-gezi": "trekking-bot-secimi-gore-tex-baslangic-botlari",
+    "yazilim-kodlama": "teknoloji-icin-yeni-baslayanlar-rehberi-ilk-alinacak-ekipmanlar"
+  };
+
   var root = document.getElementById("hb-quiz");
   if (!root) return;
   var state = { step: 0, scores: {} };
@@ -76,10 +94,13 @@
     } else {
       var ranked = Object.keys(state.scores).sort(function (a, b) { return state.scores[b] - state.scores[a]; }).slice(0, 3);
       root.innerHTML =
-        '<h2 class="quiz-q">Sana uygun olabilecek hobiler</h2>' +
+        '<h2 class="quiz-q">Sana uygun olabilecek hobiler ve rehberler</h2>' +
         '<div class="quiz-results">' +
         ranked.map(function (id) {
-          return '<a class="quiz-result" href="/kategori/' + id + '/">' + (CATS[id] || id) + '</a>';
+          var articleSlug = CAT_TO_ARTICLE[id];
+          var href = articleSlug ? "/makale/" + articleSlug + "/" : "/kategori/" + id + "/";
+          var label = (CATS[id] || id) + (articleSlug ? " → Rehber" : "");
+          return '<a class="quiz-result" href="' + href + '">' + label + '</a>';
         }).join("") +
         '</div>' +
         '<button type="button" class="quiz-restart">Tekrar başla</button>';

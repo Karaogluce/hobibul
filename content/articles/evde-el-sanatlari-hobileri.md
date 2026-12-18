@@ -1,9 +1,9 @@
 ---
-title: "Evde Başlayabileceğin 8 Yaratıcı El Sanatı Hobisi ve Gerekli Malzemeler"
+title: "Evde El Sanatları Hobileri: 8 Yaratıcı El İşi ve Başlangıç Malzemeleri"
 slug: "evde-el-sanatlari-hobileri"
 category: "el-sanatlari"
-meta_title: "Evde El Sanatları: 8 Hobi Fikri | Hobi Bul"
-meta_description: "Evde başlayabileceğin 8 el sanatı hobisi ve gerekli malzemeler: örgü, takı, ahşap ve resim için ürün önerileri ve satın alma bağlantıları."
+meta_title: "Evde El Sanatları Hobileri: 8 El İşi Fikri | Hobi Bul"
+meta_description: "Evde başlayabileceğin 8 el sanatı hobisi — örgü, takı, ahşap, akrilik, sulu boya, makrome, polimer kil, quilling. Malzeme önerileri ve kime uyar."
 excerpt: "Örgüden sulu boyaya, ahşap oymacılığından takı tasarımına evde başlayabileceğin 8 el sanatı hobisini ve her biri için ihtiyacın olan malzemeleri keşfet."
 date: "2026-10-27"
 updated: "2026-12-19"
@@ -13,13 +13,13 @@ image_credit: "Unsplash"
 image_credit_url: "https://unsplash.com/s/photos/craft-supplies"
 image_source: ""
 ---
-## Zihnini susturmanın en iyi yolu: Ellerini çalıştırmak
+## Evde el sanatları hobileri: 8 el işi fikri ve malzemeleri
 
 Akşam eve geldiğinde telefonun ışığından yoruluyor, bitmek bilmeyen bildirimler arasında kaybolduğunu hissediyorsan ellerinle somut bir şeyler üretmenin vakti gelmiş demektir. Bir şeyler örmek, boyamak ya da ahşaba şekil vermek sadece bir boş zaman aktivitesi değil; zihnini dinlendiren ve günün stresini kapıda bırakan bir kaçış noktasıdır. Üstelik bunun için profesyonel bir atölyeye veya pahalı kurslara ihtiyacın yok; evinin bir köşesinde, doğru malzemelerle hemen başlayabilirsin.
 
-Evde yapılacak el işi hobiler arayanlar için aşağıdaki sekiz başlık, malzeme ve kime uyduğuyla duruyor. Daha geniş ev listesi [evde yapılacak hobiler](/makale/evde-yapilacak-hobiler/) sayfasında; bu sayfa el işinin kendisinde kalır.
+Bu sayfa **sadece el sanatları / el işi** hobilerine odaklanır: örgü, takı, ahşap, resim, makrome, polimer kil, kağıt sanatı. Daha geniş bir yelpazede (mutfak, hareket, oyun, bakım da dahil) evde yapılabilecek hobiler için [evde yapılacak hobiler](/makale/evde-yapilacak-hobiler/) sayfasına bakın. Hangisinin sana uyduğunu görmek istersen [hobi testi](/hangi-hobi/) beş soruda yardımcı olur.
 
-Aşağıda evde rahatça yapabileceğin 8 farklı hobiye değindim. İlgini çeken alana göre [örgü ve tığ](/kategori/el-sanatlari/orgu-tig/), [resim ve boyama](/kategori/el-sanatlari/resim-boyama/) veya [takı yapımı](/kategori/el-sanatlari/taki-yapimi/) gibi alt sayfalara göz atabilir, hepsini kapsayan [el sanatları](/kategori/el-sanatlari/) kategorisinde daha fazla detay bulabilirsin. Aynı Takı Yapımı işinin devamı [Takı Yapımı Seti Nasıl Seçilir](/makale/taki-yapimi-seti-nasil-secilir-yeni-baslayanlar-icin-rehber/) rehberinde.
+Aşağıda evde rahatça yapabileceğin 8 farklı el sanatı hobisine değindim. İlgini çeken alana göre [örgü ve tığ](/kategori/el-sanatlari/orgu-tig/), [resim ve boyama](/kategori/el-sanatlari/resim-boyama/) veya [takı yapımı](/kategori/el-sanatlari/taki-yapimi/) gibi alt sayfalara göz atabilir, hepsini kapsayan [el sanatları](/kategori/el-sanatlari/) kategorisinde daha fazla detay bulabilirsin. Aynı Takı Yapımı işinin devamı [Takı Yapımı Seti Nasıl Seçilir](/makale/taki-yapimi-seti-nasil-secilir-yeni-baslayanlar-icin-rehber/) rehberinde.
 
 ## Başlayabileceğin 8 farklı el sanatı
 
@@ -38,6 +38,32 @@ Aşağıda evde rahatça yapabileceğin 8 farklı hobiye değindim. İlgini çek
 **7. Polimer kil ve minyatür:** Kilin yumuşak yapısıyla oynamak, bir nevi stres topuyla vakit geçirmek gibidir. Fırınlandığında sertleşen bu malzemeyle küçük figürler veya takılar yapabilirsin. Detaylarla uğraşmayı ve sabırla ince iş çıkarmayı seviyorsan bu hobi seni çok saracak.
 
 **8. Kağıt sanatı ve quilling:** İnce kağıt şeritlerini kıvırarak tablo gibi görseller oluşturmak, kağıdın ne kadar zarif bir malzemeye dönüşebileceğini gösterir. Malzemeleri oldukça ekonomiktir ve kısa sürede gözle görülür sonuçlar almanı sağlar.
+
+## El sanatı hobi karşılaştırması
+
+| Hobi | Başlangıç maliyeti | Zorluk | Kime uygun | Dikkat edilecek nokta |
+| --- | --- | --- | --- | --- |
+| Örgü/tığ | Düşük | Orta | Ritimli iş seven, sabırlı | Tığ ölçüsü iplikle uyumlu olmalı |
+| Takı tasarımı | Orta | Orta | Estetik zevkli, detaycı | Pense kalitesi işi belirler |
+| Ahşap oyma | Orta | Yüksek | Dokunsal iş seven, sabırlı | Toz ve güvenlik ekipmanı şart |
+| Akrilik resim | Orta | Düşük-Orta | Hata yapmaktan korkan, renk seven | Kuruma hızı hızlı, palet yönetimi lazım |
+| Sulu boya | Orta | Orta | Akışkan iş seven, deneyimli | Kağıt kalitesi sonucu etkiler |
+| Makrome | Düşük | Düşük | İplikle çalışmak seven, yer az | Sadece ip ve el gerekir |
+| Polimer kil | Düşük | Orta | Minyatür sever, detaycı | Fırın ve termometre gerekir |
+| Kağıt/quilling | Çok düşük | Düşük | Hızlı sonuç isteyen, ekonomik | Kağıt kalitesi ve yapıştırıcı seçimi |
+
+## Kime uyar, kime uymaz?
+
+| Hobi | Uyar | Uymaz |
+| --- | --- | --- |
+| Örgü/tığ | Ritmik işten zevk alan, uzun soluklu | Hızlı bitirme isteyen, ilmek sayımı yorucu bulan |
+| Takı tasarımı | Küçük detaylarla uğraşmayı seven | Kalın metal ve güçlü pense isteyen |
+| Ahşap oyma | Ahşap kokusu ve dokusunu seven | Tozdan rahatsız olan, aceleye getiren |
+| Akrilik resim | Hata kapatma kolaylığı arayan | Sulu boya akışını seven, yavaş kuruma isteyen |
+| Sulu boya | Kontrolü bırakıp akışı seven | Net kenar ve hata kolay düzeltme arayan |
+| Makrome | Az aletle büyük efekt isteyen | Karmaşık düğümlerden sıkılan |
+| Polimer kil | Minyatür ve ince detay seven | Fırın kullanmak istemeyen, büyük eser arayan |
+| Kağıt/quilling | Az maliyetle hızlı görsel sonuç arayan | Dayanıklı/çelik malzeme arayan |
 
 ## Hobini keyfe dönüştüren malzeme önerileri
 

@@ -4,16 +4,20 @@ slug: "diamond-painting-nedir-nasil-yapilir"
 category: "el-sanatlari"
 subcategory: "diamond-painting"
 date: "2026-11-04"
-updated: "2026-11-09"
+updated: "2026-12-19"
 meta_title: "Diamond Painting Nedir, Nasıl Yapılır? | Hobi Bul"
 meta_description: "Diamond painting, kodlu tuvale taş dizmektir. Başlangıç setinde tuval, taş ve tepsi var. Kalem ve ışık pedi ne zaman gerekir, burada."
 excerpt: "Diamond painting, kodlu tuvale taş dizmektir. Başlangıç setinde tuval, taş ve tepsi var. Kalem ve ışık pedi ne zaman gerekir, burada."
 focus_keyword: "diamond painting nedir"
+image: "/img/makale/el-sanatlari.webp"
+image_alt: "El sanatları için fırça, ip ve yapıştırıcılar"
+image_credit: "Unsplash"
+image_credit_url: "https://unsplash.com/s/photos/craft-supplies"
 draft: "false"
 ---
 Diamond painting, basılı bir tuvalin üstündeki renk koduna küçük taş dizmektir. Boya sürmezsiniz. Taşı kalemle alıp koda bırakırsınız. İlk akşam bütün tablo bitmek zorunda değil. Küçük bir köşe, elinizin oturup oturmadığını gösterir.
 
-> Başlangıç setinde tuval, renk kodlu taş ve tepsi bir arada gelir. Kalem tek tek yerleştirince daha kontrollüdür. Çoklu uç ilk günde taşı saçabilir. Işık pedi koyu tuvalde kodu okumayı kolaylaştırır. Küçük ped büyük tuvali taşımaz.
+Başlangıç setinde tuval, renk kodlu taş ve tepsi bir arada gelir. Kalem tek tek yerleştirince daha kontrollüdür. Çoklu uç ilk günde taşı saçabilir. Işık pedi koyu tuvalde kodu okumayı kolaylaştırır. Küçük ped büyük tuvali taşımaz.
 
 Setler [diamond painting](/kategori/el-sanatlari/diamond-painting/) kategorisinde. El işinin geniş listesi [evde el sanatları](/makale/evde-el-sanatlari-hobileri/) sayfasında. Fırçayla boyamak ayrı bir kapı: [resim ve boyama](/kategori/el-sanatlari/resim-boyama/). Yapboz ise taş dizmek değildir. Onun masası [puzzle aksesuarlarında](/makale/puzzle-aksesuarlari-masa-yapistirici-cerceve/). Aynı Diamond Painting işinin devamı [Hangisi Alınır](/makale/yetiskin-hobi-setleri/) rehberinde.
 
@@ -26,6 +30,26 @@ Mum, yedek uç ve ışık her kutuda aynı değildir. İçindekiler listesini sa
 Kalem, tek taş ya da çoklu uç takılabilen bir yerleştirme aletidir. Uç ölçüsü kutuda yazar. Tek tek gitmek yavaştır ama kontrol sizdedir. Yedek uç çoğu sette ayrı durur. Çoklu uç ilk günde taşı saçabilir. Mum bitince taş tutmaz. İlk akşam tek uçla kalın. Hız, kodu doğru okuduktan sonra gelir. 
 
 Işık pedi tuvalin altına konan ışıklı panodur. Kutu boyutunu yazmıyorsa o pedin her tuvali taşıdığını varsaymayın. Koyu zeminde kodu seçmeyi kolaylaştırır ve masa lambasından daha düz bir ışık verir. Küçük ped büyük tuvali taşımaz. Kablo masa kenarında takılabilir. İlk tuval küçükse pedi erteleyebilirsiniz. Koyu zeminde kod kayboluyorsa ikinci alet olarak daha çok işe yarar. 
+
+## Set karşılaştırması
+
+| Özellik | Kare taş | Yuvarlak taş |
+| --- | --- | --- |
+| Yerleşim | Daha bitişik, boşluk az | Hafif boşluklar kalabilir |
+| Kaleme takılma | Biraz zor | Daha kolay |
+| Görünüm | Düzenli, mozaik etkisi | Hafif parlak, yuvarlak kenar |
+| Hangi kutu | Genellikle büyük/tam kaplama | Genellikle küçük/kısmi kaplama |
+
+## Kime uyar, kime uymaz?
+
+| Uyar | Uymaz |
+| --- | --- |
+| Tekrarlı el hareketinden sıkılmayan | Bir akşamda tablo bitsin diyen |
+| Kısa oturuşları olan | Çoklu uçla hız arayan ama kodu karıştıran |
+| Koyu zeminde kod okuyabilecek (ped ile) | Koyu zemini seçip ped almadan büyük tuvale giren |
+| Fırça akışından ziyade kontrollü iş seven | Puzzle sanıp yapıştırıcı kullanacak |
+
+Fırçanın akışını seven kişi burada boya bulamaz. O zaman resim kategorisine dönün. Puzzle seven kişi taşı yapboz sanabilir. Yapbozun parçası kenarından tanınır. Burada parça kodla eşleşir. İkisini aynı masada açmayın. Taş, puzzle yapıştırıcısına değerse iki iş birden bozulur.
 
 ## Nasıl ilerlenir
 

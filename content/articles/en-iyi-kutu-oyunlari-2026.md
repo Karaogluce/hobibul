@@ -4,14 +4,46 @@ slug: "en-iyi-kutu-oyunlari-2026"
 category: "koleksiyon"
 subcategory: "masaustu-oyun"
 date: "2026-11-04"
-updated: "2026-11-16"
+updated: "2026-12-19"
 meta_title: "En İyi Kutu Oyunları 2026: Türkiye'de Satılanlar | Hobi Bul"
 meta_description: "Amazon.com.tr başlığı tutan kutu oyunları: ASMODEE DiXit Yeni! Hayalini Anlat, Çok Renkli, Ticket to Ride Europe, Z-Man Games Pandemic."
 excerpt: "Amazon.com.tr başlığı tutan kutu oyunları: ASMODEE DiXit Yeni! Hayalini Anlat, Çok Renkli, Ticket to Ride Europe, Z-Man Games Pandemic."
 focus_keyword: "en iyi kutu oyunları"
+image: "/img/makale/yilbasi-hediyesi-kutu-oyunlari.webp"
+image_alt: "Yılbaşı hediyesi kutu oyunları"
+image_credit: "Unsplash"
+image_credit_url: "https://unsplash.com/s/photos/board-games"
 draft: "false"
 ---
-Bu listedeki her kutu Amazon.com.tr'de açılıyor ve sayfa başlığı oyunun adını taşıyor. Dar listeler ayrı: [2 kişilik](/makale/2-kisilik-kutu-oyunlari/) ve [aile](/makale/aile-kutu-oyunlari/). Hepsi [masaüstü oyunlar](/kategori/koleksiyon/masaustu-oyun/) kategorisinde. Aynı masaüstü işinin devamı [Yılbaşı Hediyesi Kutu Oyunları](/makale/yilbasi-hediyesi-kutu-oyunlari/) rehberinde.
+En iyi kutu oyunları 2026 listesinde yer alan her oyun Amazon.com.tr'de açılıyor ve sayfa başlığı oyunun adını taşıyor. Dar listeler ayrı: [2 kişilik](/makale/2-kisilik-kutu-oyunlari/) ve [aile](/makale/aile-kutu-oyunlari/). Hepsi [masaüstü oyunlar](/kategori/koleksiyon/masaustu-oyun/) kategorisinde. Aynı masaüstü işinin devamı [Yılbaşı Hediyesi Kutu Oyunları](/makale/yilbasi-hediyesi-kutu-oyunlari/) rehberinde.
+
+Kutu oyunu seçerken kişi sayısı, süre, karmaşıklık ve tema uyumu belirleyicidir. Aşağıdaki tablo listede yer alan oyunların temel özelliklerini özetler.
+
+## Kutu oyunu karşılaştırması
+
+| Oyun | Tür | Kişi / yaş | Kime uygun |
+| --- | --- | --- | --- |
+| DiXit | Hayal gücü ve anlatım, parti oyunu | Ürün sayfasında kontrol et | Yaratıcı oyun seven aile ve arkadaş grupları |
+| Ticket to Ride Europe | Tren rotası kurma, strateji | Ürün sayfasında kontrol et | Rota planlamayı seven aileler |
+| Pandemic | Birlikte kazanılan kooperatif oyun | Ürün sayfasında kontrol et | Takım olarak oynamayı sevenler |
+| Pandemic Legacy S0 | Devam eden kampanya | Ürün sayfasında kontrol et | Aynı grupla haftalarca oynayacaklar |
+| Air, Land & Sea | İki kişilik kart stratejisi | Ürün sayfasında kontrol et | Karşılıklı rekabet seven ikililer |
+| Risk | Dünya fetih, strateji | 2-5 oyuncu, 10+ | Uzun strateji oyunlarını sevenler |
+| Monopoly TR | Mülkiyet ve ticaret | 2-6 oyuncu, 8+ | Aile ve nostalji arayanlar |
+| Cluedo | Dedektiflik ve gizem çözme | 2-6 oyuncu | İpucu toplayıp gizem çözmeyi sevenler |
+
+## Kime uyar, kime uymaz?
+
+| Oyun | Uyar | Uymaz |
+| --- | --- | --- |
+| DiXit | Yaratıcı, kısa parti oyunu arayan | Strateji derinliği isteyen, 2 kişi |
+| Ticket to Ride | Rota planlamayı seven, aile | Çok kısa/basit oyun arayan |
+| Pandemic | Takım kazanma/kaybetme seven | Rekabetçi, solo oynayan |
+| Pandemic Legacy | Aynı grup haftalarca oynayacak | Değişen grup, tek seferlik |
+| Air, Land & Sea | 2 kişilik hızlı kart stratejisi | 3+ kişi, uzun oyun isteyen |
+| Risk | Uzun süreli dünya stratejisi | Kısa oyun, az kural isteyen |
+| Monopoly | Nostalji, ticaret/müzakere seven | Hızlı biten, adil kural arayan |
+| Cluedo | İpucu toplama, gizem seven | Strateji derinliği, karmaşıklık isteyen |
 
 ## Kutular
 

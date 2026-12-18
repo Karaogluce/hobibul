@@ -13,7 +13,8 @@ import shutil
 import html as html_mod
 import hashlib
 import sys
-from datetime import datetime
+from datetime import datetime, timezone
+from email.utils import format_datetime
 from urllib.parse import urlencode, quote as urlquote
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
@@ -835,6 +836,16 @@ def write_favicon(path):
 
 
 # ---------------------------------------------------------------- build
+def rss_enclosure(a):
+    if not a.get("has_image") or not a.get("og_image"):
+        return ""
+    url = a["og_image"]
+    ext = os.path.splitext(url.split("?")[0])[1].lower()
+    mime = {".webp": "image/webp", ".jpg": "image/jpeg", ".jpeg": "image/jpeg",
+            ".png": "image/png", ".gif": "image/gif"}.get(ext, "image/jpeg")
+    return f'<enclosure url="{url}" type="{mime}" />'
+
+
 def main():
     gid = site.get("ga4_id", "")
     if not gid.startswith("G-") or "XXX" in gid:
@@ -1054,6 +1065,47 @@ def main():
         sitemap.append(f"  <url><loc>{BASE_URL}{u}</loc>{suffix}</url>")
     sitemap.append("</urlset>")
     write(os.path.join(SITE, "sitemap.xml"), "\n".join(sitemap))
+
+    # ---- RSS 2.0 feed ----
+    def rfc822_date(value):
+        v = (value or "").strip()
+        m = re.match(r"^(\d{4})-(\d{2})-(\d{2})$", v)
+        if not m:
+            return format_datetime(datetime.now(timezone.utc))
+        try:
+            dt = datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+            return format_datetime(dt.replace(tzinfo=timezone.utc))
+        except ValueError:
+            return format_datetime(datetime.now(timezone.utc))
+
+    rss_items = []
+    for a in sorted(articles, key=lambda x: x.get("updated") or x.get("date") or "", reverse=True):
+        link = f"{BASE_URL}/makale/{a['slug']}/"
+        desc = a.get("meta_description") or a.get("excerpt") or a.get("title") or ""
+        pub_date = rfc822_date(a.get("updated") or a.get("date"))
+        guid = link
+        rss_items.append(f"""    <item>
+      <title><![CDATA[{a['title']}]]></title>
+      <link>{link}</link>
+      <description><![CDATA[{desc}]]></description>
+      <pubDate>{pub_date}</pubDate>
+      <guid isPermaLink="true">{guid}</guid>
+      {rss_enclosure(a)}
+    </item>""")
+
+    rss = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
+           '  <channel>',
+           f'    <title><![CDATA[{site["site_name"]}]]></title>',
+           f'    <link>{BASE_URL}/</link>',
+           f'    <description><![CDATA[{site["default_meta"]["description"]}]]></description>',
+           f'    <language>tr</language>',
+           f'    <lastBuildDate>{format_datetime(datetime.now(timezone.utc))}</lastBuildDate>',
+           f'    <atom:link href="{BASE_URL}/rss.xml" rel="self" type="application/rss+xml" />',
+           ] + rss_items + [
+           '  </channel>',
+           '</rss>']
+    write(os.path.join(SITE, "rss.xml"), "\n".join(rss))
 
     write(os.path.join(SITE, "robots.txt"),
           "User-agent: *\nAllow: /\nDisallow: /dashboard/\n\n"

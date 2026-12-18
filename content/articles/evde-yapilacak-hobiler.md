@@ -1,22 +1,22 @@
 ---
-title: "Evde Yapılacak Hobiler: 30 Fikir ve İlk Malzeme"
+title: "Evde Yapılacak Hobiler: 30 Fikir ve İlk Malzeme (El İşi, Mutfak, Hareket, Oyun, Bakım)"
 slug: "evde-yapilacak-hobiler"
 category: "el-sanatlari"
 subcategory: "orgu-tig"
 date: "2026-11-04"
-updated: "2026-11-20"
+updated: "2026-12-19"
 hide_plan: "true"
 meta_title: "Evde Yapılacak Hobiler: 30 Fikir ve İlk Malzeme | Hobi Bul"
-meta_description: "Evde yapılacak otuz hobi: el işi, mutfak, hareket, oyun ve küçük alet. İlk malzeme ve kime uymadığı. Bir haftada bir kapı yeter."
-excerpt: "Evde yapılacak otuz hobi: el işi, mutfak, hareket, oyun ve küçük alet. İlk malzeme ve kime uymadığı. Bir haftada bir kapı yeter."
+meta_description: "Evde yapılacak 30 hobi: el işi, mutfak, hareket, oyun, bitki bakımı ve küçük alet. Her grupta ilk malzeme ve kime uymadığı yazının içinde."
+excerpt: "Evde yapılacak 30 hobi: el işi, mutfak, hareket, oyun, bitki bakımı ve küçük alet. Her grupta ilk malzeme ve kime uymadığı yazının içinde."
 focus_keyword: "evde yapılacak hobiler"
 draft: "false"
 ---
-Evde yapılacak hobi sorusu tek bir setle kapanmaz. Kimi akşam el işi ister, kimi mutfak, kimi kısa bir oyun, kimi de dışarı çıkmadan biten bir bakım. Aşağıda otuz kapı var. Her grupta ilk malzeme ve kime uymadığı duruyor. Hangisinin size uyduğunu daraltmak isterseniz [hangi hobi](/hangi-hobi/) beş soruda kalır.
+Evde yapılacak hobi sorusu tek bir kategoriyle kapanmaz. Kimi akşam el işi ister, kimi mutfak, kimi kısa bir oyun, kimi de dışarı çıkmadan biten bir bakım veya hareket. Aşağıda altı ana kategoride otuz kapı var: el işi, mutfak, hareket, oyun/yapboz, bakım/dışarı ve alet/ses. Her grupta ilk malzeme ve kime uymadığı duruyor. Hangisinin size uyduğunu daraltmak isterseniz [hangi hobi](/hangi-hobi/) beş soruda kalır. Sadece el işi listesi arıyorsanız [evde el sanatları hobileri](/makale/evde-el-sanatlari-hobileri/) sayfasına gidin.
 
 > Önce yer, gürültü ve ikinci kişi var mı ona bakın. Yer darsa akvaryum ve 3D yazıcı ertelenir. İkinci kişi gelmeyecekse çoğu kutu oyunu listenin başına yazılmaz. El işinin kendisi ayrı sayfadadır. Bir haftada bir kapı deneyin.
 
-El işi sekiz başlık olarak [evde yapılacak el işi hobiler](/makale/evde-el-sanatlari-hobileri/) sayfasında duruyor. Bu yazı o listeyi tekrar etmez. Oraya kapı açar, sonra mutfağa, oyuna ve harekete geçer.
+El işi sekiz başlık olarak [evde yapılacak el işi hobiler](/makale/evde-el-sanatlari-hobileri/) sayfasında duruyor. Bu yazı o listeyi tekrar etmez; o sayfa sadece el sanatları, bu sayfa ise mutfak, hareket, oyun ve bakım kapılarını da açar.
 
 ## Elde biten işler
 

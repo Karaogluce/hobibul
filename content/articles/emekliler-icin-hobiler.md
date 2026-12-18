@@ -48,7 +48,7 @@ Kuş gözlemi, dikkat becerisini artıran, doğadaki küçük detayları fark et
 
 Ev içinde el becerilerini geliştirmek, dışarıdaki hava koşullarından bağımsız olarak her gün rutine eklenebilecek verimli bir uğraştır. Küçük ahşap parçalarını yontmak, eski bir mobilyayı zımparalayıp yenilemek ya da minyatür ağaçlara şekil vermek, el-göz koordinasyonunu canlı tutar. Bu tür atölye işleri, kişinin kendi başına bir şeyler üretebilme özgüvenini tazeler ve ortaya çıkan fiziksel eser, yıllarca saklanacak bir hatıra haline gelir.
 
-Minyatür ağaç yetiştiriciliği olan bonsai, ev ortamında sabırla yapılabilecek en incelikli uğraşlardan biridir. Doğru aletlerle yapılan budama ve yönlendirme işlemleri, zihni tamamen o ana odaklar. Bu konuda daha detaylı bilgi edinmek isterseniz [Bonsai başlangıç seti, makas, tel ve toprak](/makale/bonsai-baslangic-seti-makas-tel-ve-toprak/) rehberimize göz atabilirsiniz.
+El işi çeşitliliği için [evde el sanatları hobileri](/makale/evde-el-sanatlari-hobileri/) sayfasına bakabilirsiniz; örgü, takı, ahşap ve resim gibi seçenekler ayrı rehberlerde detaylandırılmıştır. Hangi el işi setini alacağınıza karar vermekte zorlanıyorsanız [yetişkin hobi setleri](/makale/yetiskin-hobi-setleri/) karşılaştırması da işinize yarayabilir. Minyatür ağaç yetiştiriciliği olan bonsai, ev ortamında sabırla yapılabilecek en incelikli uğraşlardan biridir. Doğru aletlerle yapılan budama ve yönlendirme işlemleri, zihni tamamen o ana odaklar. Bu konuda daha detaylı bilgi edinmek isterseniz [Bonsai başlangıç seti, makas, tel ve toprak](/makale/bonsai-baslangic-seti-makas-tel-ve-toprak/) rehberimize göz atabilirsiniz. Benzer şekilde odaklanmayı sağlayan ama daha az bakım isteyen bir el işi arıyorsanız [diamond painting nedir, nasıl yapılır](/makale/diamond-painting-nedir-nasil-yapilir/) rehberi de faydalı olabilir.
 
 ### Bonsai: BestAlice 6 Parça Karbon Çelik Bonsai Alet Seti
 BestAlice 6 Parça Karbon Çelik Bonsai Alet Seti, minyatür ağaç bakımında dal budama ve kök düzenleme işlerini pratik hale getiren altı parçalı bir settir. Karbon çelik gövdesiyle uzun süreli kullanım sunarken, farklı uç yapıları sayesinde ağacın detaylı şekillendirilmesine imkân tanır.
@@ -73,7 +73,7 @@ Wazakura Ashinaga Bonsai Makası ve İçbükey Dal Kesici Seti, Japonya üretimi
 
 ## Zihin hobileri
 
-Zihni aktif tutmak, yaş almış bireyler için hafızayı güçlü tutmanın ve günlük yaşamda zindeliği korumanın temel anahtarıdır. Satranç, mantık yürütmeyi ve hamle planlamayı gerektirdiği için stratejik düşünme becerisini canlı tutar. Kutu oyunları ise sadece bireysel düşünceyi değil, aile üyeleri veya arkadaşlarla bir araya gelerek sosyal bağları güçlendirmeyi de sağlar.
+Zihni aktif tutmak, yaş almış bireyler için hafızayı güçlü tutmanın ve günlük yaşamda zindeliği korumanın temel anahtarıdır. Satranç, mantık yürütmeyi ve hamle planlamayı gerektirdiği için stratejik düşünme becerisini canlı tutar. Kutu oyunları ise sadece bireysel düşünceyi değil, aile üyeleri veya arkadaşlarla bir araya gelerek sosyal bağları güçlendirmeyi de sağlar. Türkiye'de satılan popüler kutular için [en iyi kutu oyunları 2026](/makale/en-iyi-kutu-oyunlari-2026/) listesine göz atabilirsiniz.
 
 Kitap okumak ve okunanlar üzerine yazılar yazmak, kelime dağarcığını zenginleştirirken hayal gücünü de besler. Bulmacalar ve sayı oyunları, kısa süreli odaklanma gerektirdiği için kahve molalarının vazgeçilmez birer zihin egzersizidir. Yeni bir dil öğrenmek ise beynin farklı bölgelerini uyararak öğrenme becerisinin her yaşta devam ettiğini kanıtlar.
 
