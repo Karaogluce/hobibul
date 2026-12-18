@@ -3,7 +3,7 @@ title: "Seramik Çömlek Atölyesi"
 slug: "seramik-comlek-atolyesi"
 category: "sanat"
 date: "2026-12-17"
-updated: "2026-12-17"
+updated: "2026-12-19"
 meta_title: "Seramik Çömlek Atölyesi | Hobi Bul"
 meta_description: "Seramik çömlek atölyesi deneyimi arayanlar için çamur türleri, fırınlama aşamaları ve atölye süreçlerine dair bilmen gereken tüm pratik detaylar."
 excerpt: "Seramik çömlek atölyesi deneyimi arayanlar için çamur türleri, fırınlama aşamaları ve atölye süreçlerine dair bilmen gereken tüm pratik detaylar."
@@ -15,8 +15,7 @@ image_credit_url: "https://unsplash.com/@taylorheeryphoto?utm_source=hobibul&utm
 subcategory: "seramik-comlek"
 draft: "false"
 ---
-
-Bir seramik atölyesine ilk kez adım attığında asıl mesele hemen kusursuz bir kupa üretmek değil, toprağın parmaklarının altında suya ve baskıya nasıl karşılık verdiğini anlamaktır. Dışarıdan bakıldığında çömlekçi tornasının başına geçip çamura birkaç saniye dokunarak zarif bir vazo ortaya çıkarmak çok zahmetsiz görünebilir. Tezgâhın başına oturduğunda ise çamurun merkezden kaçmaya ne kadar meyilli olduğunu, ellerinin en ufak tereddüdünü hemen yüzeye yansıttığını ve sabır göstermediğin anda formun kendi içine çöktüğünü fark edersin. 
+Bir seramik atölyesine ilk kez adım attığında asıl mesele hemen kusursuz bir kupa üretmek değil, toprağın parmaklarının altında suya ve baskıya nasıl karşılık verdiğini anlamaktır. Dışarıdan bakıldığında çömlekçi tornasının başına geçip çamura birkaç saniye dokunarak zarif bir vazo ortaya çıkarmak çok zahmetsiz görünebilir. Tezgâhın başına oturduğunda ise çamurun merkezden kaçmaya ne kadar meyilli olduğunu, ellerinin en ufak tereddüdünü hemen yüzeye yansıttığını ve sabır göstermediğin anda formun kendi içine çöktüğünü fark edersin. Aynı dikiş işinin devamı [nakış atölyesi](/makale/dikis-nakis-atolyesi-ile-kendi-tasarimlarini-hayata-gecir/) rehberinde.
 
 Kendi imkânlarınla masanda küçük denemeler yapabilirsin; fakat biçimlendirmeden kurutmaya, ilk fırından sırlamaya kadar uzanan aşamaların mantığını kavramak için bir atölye ortamında bulunmak işi çok daha anlaşılır kılar. Çünkü seramik, tek bir oturuşta bitip rafa kalkan bir uğraş değildir; çamurun farklı nem evrelerini takip etmeyi ve fırının çalışma prensiplerine saygı duymayı gerektiren aşamalı bir süreçtir.
 

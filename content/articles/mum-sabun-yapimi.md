@@ -3,7 +3,7 @@ title: "Mum Sabun Yapımı"
 slug: "mum-sabun-yapimi"
 category: "el-sanatlari"
 date: "2026-12-17"
-updated: "2026-12-17"
+updated: "2026-12-19"
 meta_title: "Mum Sabun Yapımı | Hobi Bul"
 meta_description: "Evde mum sabun yapımı ile kendi tasarımlarınızı oluşturun. Temel malzemeler, fitil seçimi ve pratik ipuçları bu rehberde sizi bekliyor."
 excerpt: "Evde mum sabun yapımı ile kendi tasarımlarınızı oluşturun. Temel malzemeler, fitil seçimi ve pratik ipuçları bu rehberde sizi bekliyor."
@@ -15,8 +15,7 @@ image_credit_url: "https://unsplash.com/@sonance?utm_source=hobibul&utm_medium=r
 subcategory: "mum-sabun"
 draft: "false"
 ---
-
-Mum sabun yapımı, mutfak tezgahını küçük bir atölyeye çevirip hem keyifli vakit geçirmeyi hem de eviniz için özgün eşyalar üretmeyi sağlayan en rahatlatıcı uğraşlardan biridir. Dışarıdan bakıldığında karmaşık süreçler gerektiriyormuş gibi gelse de asıl mantık ergitme, karıştırma ve kalıplama aşamalarından ibarettir. Kendi zevkine göre kokular seçmek, rengini ayarlamak ve tamamen el emeğiyle bir şeyler ortaya çıkarmak yorgunluktan uzaklaşmanı sağlar. Bu süreçte dikkat etmen gereken en önemli detay, sabun bazının veya mum hammaddesinin erime derecelerini doğru ayarlamak ve güvenlik önlemlerini elden bırakmamaktır.
+Mum sabun yapımı, mutfak tezgahını küçük bir atölyeye çevirip hem keyifli vakit geçirmeyi hem de eviniz için özgün eşyalar üretmeyi sağlayan en rahatlatıcı uğraşlardan biridir. Dışarıdan bakıldığında karmaşık süreçler gerektiriyormuş gibi gelse de asıl mantık ergitme, karıştırma ve kalıplama aşamalarından ibarettir. Kendi zevkine göre kokular seçmek, rengini ayarlamak ve tamamen el emeğiyle bir şeyler ortaya çıkarmak yorgunluktan uzaklaşmanı sağlar. Bu süreçte dikkat etmen gereken en önemli detay, sabun bazının veya mum hammaddesinin erime derecelerini doğru ayarlamak ve güvenlik önlemlerini elden bırakmamaktır. Aynı Takı Yapımı işinin devamı [takı yapımı seti](/makale/taki-yapimi-seti-nasil-secilir-yeni-baslayanlar-icin-rehber/) rehberinde.
 
 Hobi masasının üzerindeki malzemeler çoğaldıkça, hangi projenin ne kadarlık bir hazırlık gerektirdiğini bilmek işini oldukça kolaylaştırır. Farklı malzemeleri inceleyerek işe başlayabilir, ilk denemelerinde en basit kalıpları tercih edebilirsin. Karmaşık şekillere hemen geçmek yerine önce malzemenin ısıya nasıl tepki verdiğini gözlemlemek, yaşayabileceğin hayal kırıklıklarını engeller.
 

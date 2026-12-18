@@ -3,7 +3,7 @@ title: "Teknolojiye Başlangıç Sırası: Arduino, Raspberry Pi, 3D Yazıcı ve
 slug: "teknoloji-icin-yeni-baslayanlar-rehberi-ilk-alinacak-ekipmanlar"
 category: "teknoloji"
 date: "2026-11-01"
-updated: "2026-11-04"
+updated: "2026-12-19"
 meta_title: "Başlangıç Sırası: Arduino, Pi 5, Drone | Hobi Bul"
 meta_description: "İlk alışveriş sırası Arduino Uno, Raspberry Pi 5, Ender 3 V3 ve DJI Mini 4K. Her adım bir sonrakini neden beklettiğini söyler."
 excerpt: "Önce kontrol kartı, sonra Pi 5, ardından 3D yazıcı ve drone. Sıra, hepsini aynı gün alma diye kuruldu."
@@ -14,12 +14,11 @@ image_credit: "Clint Patterson"
 image_credit_url: "https://unsplash.com/@cbpsc1?utm_source=hobibul&utm_medium=referral"
 draft: "false"
 ---
-
 Çalışma masanın üzerindeki o boşluğu doldurmak istediğinde internetteki binlerce farklı parça kafanı karıştırabilir. Hangi kartı alacağını, hangi cihazla başlayacağını bilememek ilk başta oldukça yorucudur. Bütçeni yanlış bir ürüne harcamamak veya aldıktan sonra çekmecede bekletecek cihazlar almamak için önce temel mantığı oturtman gerekir. Teknoloji merakı sabır isteyen bir süreçtir ve doğru parçalarla yola çıkmak işini epey kolaylaştırır.
 
 ## Başlamadan Önce Bilmen Gerekenler
 
-Bir projeye girişirken elindeki bütçeyi nasıl dağıtacağını bilmek bütün hevesini korumanı sağlar. Çoğu insan hevesle en pahalı setleri sipariş eder ancak bu parçaların nasıl çalışacağını bilmediği için kısa sürede vazgeçer. Oysa temel düzeyde bir gibi bir kartla ufak adımlar atmak seni sistemin mantığıyla tanıştırır. Bu mikrodenetleyici, geniş topluluk desteği ve kullanım kolaylığı sayesinde elektronik projeleri için en yaygın kullanılan seçenekler arasındadır. Kablosuz bağlantı dahil değil ve işlem gücü sınırlı; fakat sensörlerle çalışmayı öğrenmek için bundan daha iyi bir başlangıç noktası bulamazsın. Eğer amacın sadece kablosuz projeler yapmaksa bu kart seni kısa sürede kısıtlayabilir. Teknoloji tasarım projeleri okul ödevlerinden profesyonel prototiplere kadar geniş bir yelpazeye sahiptir. Bu yüzden ne yapmak istediğini baştan netleştirmen gerekir.
+Bir projeye girişirken elindeki bütçeyi nasıl dağıtacağını bilmek bütün hevesini korumanı sağlar. Çoğu insan hevesle en pahalı setleri sipariş eder ancak bu parçaların nasıl çalışacağını bilmediği için kısa sürede vazgeçer. Oysa temel düzeyde bir gibi bir kartla ufak adımlar atmak seni sistemin mantığıyla tanıştırır. Bu mikrodenetleyici, geniş topluluk desteği ve kullanım kolaylığı sayesinde elektronik projeleri için en yaygın kullanılan seçenekler arasındadır. Kablosuz bağlantı dahil değil ve işlem gücü sınırlı; fakat sensörlerle çalışmayı öğrenmek için bundan daha iyi bir başlangıç noktası bulamazsın. Eğer amacın sadece kablosuz projeler yapmaksa bu kart seni kısa sürede kısıtlayabilir. Teknoloji tasarım projeleri okul ödevlerinden profesyonel prototiplere kadar geniş bir yelpazeye sahiptir. Bu yüzden ne yapmak istediğini baştan netleştirmen gerekir. Aynı 3D Yazıcı işinin devamı [Üretim Rehberi](/makale/3d-yazici-anahtarlik-nasil-basilir-tasarim-ve-uretim-rehberi/) rehberinde.
 
 Teknoloji ve tasarım alanında kaybolmamak için ilk başta karmaşık sistemlerden uzak durmalısın. İnternette gördüğün karmaşık yapılar seni korkutmasın; her büyük proje küçük bir kod satırı veya basit bir lehimle başlar.
 
@@ -76,4 +75,3 @@ Aynı işe bakan bir diğeri [Raspberry Pi 5 8GB](https://www.amazon.com.tr/dp/B
 İşe en ucuz ve temel kartlarla başlayıp, becerilerin ilerledikçe [Raspberry Pi 5 (8GB)](aff://raspberry-pi-5) veya 3D yazıcı gibi daha kapsamlı donanımlara bütçe ayırmak en sağlıklı yöntemdir.
 
 Bütçene uygun ilk parçayı seç, masanı kur ve sabırla küçük adımlarla ilerlemeye başla.
-

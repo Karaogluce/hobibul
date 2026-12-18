@@ -82,7 +82,13 @@
   "bilgi:seyahat-gezi:karavan:karavan-zemini-nasil-olmali",
   "bilgi:spor-fitness:raket-sporlari:raket-sporlari-omru-uzatir-mi",
   "bilgi:yazi-edebiyat:blog-yazarligi:blog-yazarligi-egitimi",
-  "bilgi:yazilim-kodlama:siber-guvenlik:siber-guvenlik-baskanligi"
+  "bilgi:yazilim-kodlama:siber-guvenlik:siber-guvenlik-baskanligi",
+  "bilgi:sanat:dikis-nakis:dikis-nakis-atolyesi",
+  "bilgi:teknoloji:3d-yazici:3d-yazici-anahtarlik",
+  "bilgi:bilim-astronomi:kimya-deney:kimya-deney-aletleri",
+  "bilgi:evcil-hayvan:kedi-bakimi:kedi-bakimi-aylik-masrafi",
+  "bilgi:yemek-mutfak:yemek-pisirme:yemek-pisirme-aleti",
+  "bilgi:el-sanatlari:taki-yapimi:taki-yapimi-seti"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -164,7 +170,13 @@
   "wH0FG219FE8",
   "2XPHSXVT_Ls",
   "XuAZaT0Lh6c",
-  "FCHlYvR5gJI"
+  "FCHlYvR5gJI",
+  "EZjEEBGCtaM",
+  "MtO8S9yazeU",
+  "C5pAjKmUSJE",
+  "qYlabBENQNQ",
+  "j6QSUeiW6vo",
+  "4Z-bBhehYs4"
  ],
  "atlanan": [
   {
@@ -2321,6 +2333,16 @@
    "anahtar": "bilgi:el-sanatlari:ahsap-isleri:ahsap-boyama-isleri",
    "neden": "kısa (667 kelime, güvenlik tabanı 800)",
    "tarih": "2026-12-16"
+  },
+  {
+   "anahtar": "bilgi:bilim-astronomi:mikroskop:mikroskop-nasil-kullanilir",
+   "neden": "kısa (636 kelime, güvenlik tabanı 800)",
+   "tarih": "2026-12-19"
+  },
+  {
+   "anahtar": "bilgi:sanat:kaligrafi-cizim:kaligrafi-nasil-ogrenilir",
+   "neden": "cümle ritmi monoton",
+   "tarih": "2026-12-19"
   }
  ],
  "makaleler": [
@@ -2723,6 +2745,36 @@
    "anahtar": "bilgi:yazilim-kodlama:siber-guvenlik:siber-guvenlik-baskanligi",
    "tarih": "2026-12-18",
    "slug": "siber-guvenlik-baskanligi-nedir-ve-nasil-calisir"
+  },
+  {
+   "anahtar": "bilgi:sanat:dikis-nakis:dikis-nakis-atolyesi",
+   "tarih": "2026-12-19",
+   "slug": "dikis-nakis-atolyesi-ile-kendi-tasarimlarini-hayata-gecir"
+  },
+  {
+   "anahtar": "bilgi:teknoloji:3d-yazici:3d-yazici-anahtarlik",
+   "tarih": "2026-12-19",
+   "slug": "3d-yazici-anahtarlik-nasil-basilir-tasarim-ve-uretim-rehberi"
+  },
+  {
+   "anahtar": "bilgi:bilim-astronomi:kimya-deney:kimya-deney-aletleri",
+   "tarih": "2026-12-19",
+   "slug": "kimya-deney-aletleri-nelerdir-evde-hangi-malzemelerle-baslanir"
+  },
+  {
+   "anahtar": "bilgi:evcil-hayvan:kedi-bakimi:kedi-bakimi-aylik-masrafi",
+   "tarih": "2026-12-19",
+   "slug": "kedi-bakimi-aylik-masrafi-ne-kadar-butce-planlama-rehberi"
+  },
+  {
+   "anahtar": "bilgi:yemek-mutfak:yemek-pisirme:yemek-pisirme-aleti",
+   "tarih": "2026-12-19",
+   "slug": "yemek-pisirme-aleti-secerken-nelere-dikkat-etmeli"
+  },
+  {
+   "anahtar": "bilgi:el-sanatlari:taki-yapimi:taki-yapimi-seti",
+   "tarih": "2026-12-19",
+   "slug": "taki-yapimi-seti-nasil-secilir-yeni-baslayanlar-icin-rehber"
   }
  ],
  "talep": [

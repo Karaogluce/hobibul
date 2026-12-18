@@ -3,7 +3,7 @@ title: "Punch Nakışı Nasıl Yapılır? Başlangıç Seti ve İlk Proje Rehber
 slug: "punch-nakisi-nasil-yapilir-baslangic-seti"
 category: "sanat"
 date: "2026-11-11"
-updated: "2026-11-16"
+updated: "2026-12-19"
 meta_title: "Punch Nakışı Nasıl Yapılır? Set ve İlk Proje | Hobi Bul"
 meta_description: "Punch nakışı nasıl yapılır: iğne, kasnak ve ip. İlk proje, sık yapılan hata ve set seçerken bakılacak yer. Ölçü uydurulmaz."
 excerpt: "Punch nakışı nasıl yapılır: iğne, kasnak ve ip. İlk proje, sık yapılan hata ve set seçerken bakılacak yer. Ölçü uydurulmaz."
@@ -15,7 +15,7 @@ image_credit_url: "https://unsplash.com/@keish_c?utm_source=hobibul&utm_medium=r
 subcategory: "dikis-nakis"
 draft: "false"
 ---
-Punch nakışı, son yıllarda [Dikiş & Nakış](/kategori/sanat/dikis-nakis/) kategorisinde en çok merak edilen, kumaş üzerine kabartmalı desenler işlemeyi sağlayan keyifli bir el sanatıdır. Hızlı ilerleyen yapısı ve tatmin edici sonuçlarıyla [evde el sanatları hobileri](/makale/evde-el-sanatlari-hobileri/) arasında adeta bir terapi yöntemi olarak öne çıkar; birkaç saat içinde kendi el emeği dekoratif ürünlerinizi ortaya koymanıza imkan tanır.
+Punch nakışı, son yıllarda [Dikiş & Nakış](/kategori/sanat/dikis-nakis/) kategorisinde en çok merak edilen, kumaş üzerine kabartmalı desenler işlemeyi sağlayan keyifli bir el sanatıdır. Hızlı ilerleyen yapısı ve tatmin edici sonuçlarıyla [evde el sanatları hobileri](/makale/evde-el-sanatlari-hobileri/) arasında adeta bir terapi yöntemi olarak öne çıkar; birkaç saat içinde kendi el emeği dekoratif ürünlerinizi ortaya koymanıza imkan tanır. Aynı dikiş işinin devamı [Dikiş Nakış Atölyesi](/makale/dikis-nakis-atolyesi-ile-kendi-tasarimlarini-hayata-gecir/) rehberinde.
 
 ## Punch nakışı nedir?
 > Punch nakışı; özel bir iğne yardımıyla ipliğin kumaş üzerine ilmekler halinde basılmasıyla yapılan, iğneli delme tekniğine dayanan kabartmalı bir nakış türüdür. Geleneksel nakış iğnelerinden farklı olarak bu teknikte iplik kumaşın arkasında kalmaz, ön yüzde yumuşak halkalar oluşturur.

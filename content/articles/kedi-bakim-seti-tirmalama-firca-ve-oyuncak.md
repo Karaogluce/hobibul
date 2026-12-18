@@ -4,7 +4,7 @@ slug: "kedi-bakim-seti-tirmalama-firca-ve-oyuncak"
 category: "evcil-hayvan"
 subcategory: "kedi-bakimi"
 date: "2026-10-28"
-updated: "2026-11-04"
+updated: "2026-12-19"
 meta_title: "Kedi Bakım Seti: Tırmalama, Fırça, Tuvalet | Hobi Bul"
 meta_description: "Kedi bakım seti: SmartCat tırmalama, KONG fırça, GoCat olta, Catit pist ve Petstages kule. Kum kabı sayfası doğrulanmadı."
 excerpt: "Önce tırmalama direği, sonra fırça. Oyuncak üçüncü. Kum kabının temiz ürün sayfası bu turda yok."
@@ -19,7 +19,6 @@ starter_label: "Tırmalama direğine bak"
 starter_text: "Koltuk gitmesin diye SmartCat tırmalama direği ile başla. Kayıt 80 cm ve sisal diyor. Link arama açar. Başlığı kontrol et."
 draft: "false"
 ---
-
 ## Kedin Eve Geldiğinde İlk Ne Almalısın?
 
 Yeni bir kediyle hayata başlıyorsan ya da evdeki düzeni oturtmaya çalışıyorsan, alışveriş listesinin başına tırmalama direğini, fırçayı ve oyuncakları koyman mantıklı olur. Kum kabı aslında en temel ihtiyaç ama şu an piyasada özellikleri tam doğrulanmış, "en iyisi budur" diyebileceğim bir ürün sayfası olmadığı için onu bu listeye eklemedim. Aramanı yaparken kedinin içinde rahatça dönebileceği bir ölçü seçmen yeterli. Şimdilik elimizdeki net verilere, yani tırmalama direği ve bakım ürünlerine odaklanalım.
@@ -29,7 +28,7 @@ Yeni bir kediyle hayata başlıyorsan ya da evdeki düzeni oturtmaya çalışıy
 Kediler sadece tırnak bilemek için değil, vücutlarını tam germek için de tırmalarlar. SmartCat Ultimate tırmalama direği 80 cm yüksekliğiyle tam olarak bu gerinme ihtiyacına hitap ediyor. Eğer alçak bir tahta alırsan kedin o meşhur gerinme hareketini yapamaz ve yine koltuğun kenarına döner. Sisal kaplı olması dayanıklılık açısından iyi ama bir noktaya dikkat etmen lazım: Kedin çok iri ve güçlüyse, tabanı sabit olsa bile altına ek bir ağırlık koyman gerekebilir. Kutusundan ekstra bir ağırlık çıkmıyor, o yüzden devrilme riskine karşı yerini iyi ayarlamalısın.
 
 **Kime uymaz?**
-Yavru kedisi olanlar veya bütçesini daha düşük tutmak isteyenler için 80 cm'lik bu direk fazla büyük ve pahalı gelebilir. Yer kaplamasın istiyorsan daha minimal çözümlere bakmalısın.
+Yavru kedisi olanlar veya bütçesini daha düşük tutmak isteyenler için 80 cm'lik bu direk fazla büyük ve pahalı gelebilir. Yer kaplamasın istiyorsan daha minimal çözümlere bakmalısın. Aynı Kedi Bakımı işinin devamı [Kedi Bakımı Aylık Masrafı](/makale/kedi-bakimi-aylik-masrafi-ne-kadar-butce-planlama-rehberi/) rehberinde.
 
 **Artıları:**
 - 80 cm boyuyla tam gerinme sağlar.
@@ -135,4 +134,3 @@ Son bir tavsiye: Tırmalama direğini kedinin en çok vakit geçirdiği odaya, m
 ## İlgili rehberler
 
 Evcil hayvan ekipmanlarına genel bakış için [evcil hayvan kategorisine](/kategori/evcil-hayvan/) göz atabilirsin. Köpek tarafı için de [köpek yürüyüş ve eğitim seti](/makale/kopek-yuruyus-ve-egitim-seti/) rehberi işine yarar.
-

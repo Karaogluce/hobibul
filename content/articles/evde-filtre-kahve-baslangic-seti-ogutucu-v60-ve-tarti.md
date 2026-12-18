@@ -4,7 +4,7 @@ slug: "evde-filtre-kahve-baslangic-seti-ogutucu-v60-ve-tarti"
 category: "yemek-mutfak"
 subcategory: "kahve"
 date: "2026-10-28"
-updated: "2026-11-12"
+updated: "2026-12-19"
 meta_title: "Filtre Kahve Başlangıç Seti: Öğütücü, V60, Tartı | Hobi Bul"
 meta_description: "Evde filtre kahve için öğütücü, Hario V60 ve tartı nasıl seçilir? De’Longhi Dedica KG 521.M, AeroPress ve French press karşılaştırması."
 excerpt: "Filtre kahvede fincanı öğütücü belirler. V60 kontrol verir, tartı ise aynı fincanı yarın da tutturmanı sağlar."
@@ -25,7 +25,7 @@ Evde iyi bir filtre kahve içmek istiyorsan, asıl mesele ekipmanın rengi ya da
 
 Sabahları sadece kendin için tek bir fincan hazırlayacaksan, konik dişli bir öğütücü, bir V60 ve zamanlayıcısı olan bir tartı sana yeter. Elindeki su ısıtıcısını hemen değiştirmen gerekmiyor; ince ağızlı bir kettle döküşü kolaylaştırsa da başlangıçta normal bir ısıtıcıyla da idare edebilirsin. Bütçenin aslan payını öğütücüye ayırman mantıklı çünkü ucuz bıçaklı doğrayıcılar kahveyi öğütmez, parçalar. Bu da fincanında hem toz hem de koca parçaların olmasına neden olur; sonuçta bir tarafı acı, diğer tarafı su gibi bir kahve içersin.
 
-Eğer mutfak listeni daha da genişletmek istersen [kahve ekipmanları](/kategori/yemek-mutfak/kahve/) sayfamıza bakabilirsin. Filtre kahvenin ötesine geçip pizza ya da ekmek gibi işlere de meraklıysan [evde pizza fırını](/makale/evde-pizza-firini-g3-ferrari-delizia-ile-baslangic/) yazısı ilginç gelebilir. Mutfağın tamamına dair ipuçları ise [yemek ve mutfak](/kategori/yemek-mutfak/) kategorisinde seni bekliyor.
+Eğer mutfak listeni daha da genişletmek istersen [kahve ekipmanları](/kategori/yemek-mutfak/kahve/) sayfamıza bakabilirsin. Filtre kahvenin ötesine geçip pizza ya da ekmek gibi işlere de meraklıysan [evde pizza fırını](/makale/evde-pizza-firini-g3-ferrari-delizia-ile-baslangic/) yazısı ilginç gelebilir. Mutfağın tamamına dair ipuçları ise [yemek ve mutfak](/kategori/yemek-mutfak/) kategorisinde seni bekliyor. Aynı Yemek Pişirme işinin devamı [Yemek pişirme aleti](/makale/yemek-pisirme-aleti-secerken-nelere-dikkat-etmeli/) rehberinde.
 
 ## De’Longhi Dedica KG 521.M: Her Sabah Aynı Standart
 

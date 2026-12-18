@@ -3,7 +3,7 @@ title: "Akvaryum Ekipmanı Seçimi: Tank, Filtre, Isıtıcı ve Hava Pompası"
 slug: "akvaryum-ekipmani-secimi-tank-filtre-isitici"
 category: "evcil-hayvan"
 date: "2026-11-02"
-updated: "2026-11-12"
+updated: "2026-12-19"
 meta_title: "Akvaryum Seçimi: Tank, Filtre, Isıtıcı, Pompa | Hobi Bul"
 meta_description: "Akvaryum kurarken hangi tank, filtre, ısıtıcı ve hava pompasını seçmelisin? Oda ve canlı türüne göre karşılaştırmalı rehber."
 excerpt: "Akvaryum kurarken hangi tank, filtre, ısıtıcı ve hava pompasını seçmelisin? Oda ve canlı türüne göre karşılaştırmalı rehber."
@@ -21,7 +21,7 @@ Hacme uygun filtre seçimi suyun berrak kalmasını sağlarken, sabit sıcaklık
 
 ## Yeni Başlayanlar İçin Temel Ekipman Seçimi
 
-Sıfırdan bir düzen kuruyorsan parçaları tek tek aramak yerine birbiriyle test edilmiş hazır setlere yönelmek işini hızlandırır. 54 litre cam tankı, iç filtresi, ısıtıcısı, gündüz/gece LED aydınlatması, balık yemi ve su hazırlama ürünüyle gelen, ilk kurulumda uyum sorunlarıyla uğraşmak istemeyenler için pratik bir pakettir. Paketteki iç filtre başlangıçta yeterli gelse de canlı yükünü artırdığında yetersiz kalabilir ve ileride daha güçlü bir filtrasyona geçmen gerekebilir. Ayrıca yalnızca boş bir cam tank alıp sistemi kendi toplayacak olanlara göre daha yüksek bir ilk satın alma bütçesi çıkarır.
+Sıfırdan bir düzen kuruyorsan parçaları tek tek aramak yerine birbiriyle test edilmiş hazır setlere yönelmek işini hızlandırır. 54 litre cam tankı, iç filtresi, ısıtıcısı, gündüz/gece LED aydınlatması, balık yemi ve su hazırlama ürünüyle gelen, ilk kurulumda uyum sorunlarıyla uğraşmak istemeyenler için pratik bir pakettir. Paketteki iç filtre başlangıçta yeterli gelse de canlı yükünü artırdığında yetersiz kalabilir ve ileride daha güçlü bir filtrasyona geçmen gerekebilir. Ayrıca yalnızca boş bir cam tank alıp sistemi kendi toplayacak olanlara göre daha yüksek bir ilk satın alma bütçesi çıkarır. Aynı Kedi Bakımı işinin devamı [Kedi Bakımı Aylık](/makale/kedi-bakimi-aylik-masrafi-ne-kadar-butce-planlama-rehberi/) rehberinde.
 
 Canlı sayın arttığında veya daha geniş hacimli bir akvaryuma geçtiğinde iç filtrelerin temizleme kapasitesi sınırda kalır. Küçük ve orta boy tanklarda mekanik ve biyolojik temizliği güçlendirmek istiyorsan, bakım sırasında pratiklik sağlayan ayrılabilir sepetlere sahip modelini tercih edebilirsin. Çok kademeli filtrasyonu kompakt bir gövdede sunması büyük avantajdır, fakat dolap içinde hortum ve bağlantı kurulumu gerektirdiğini ve iç filtrelere kıyasla daha yüksek bir bütçe istediğini hesaba katmalısın.
 

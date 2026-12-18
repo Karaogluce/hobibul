@@ -3,7 +3,7 @@ title: "Kadınlar İçin Evde Yapılacak 20 Hobi (Başlangıç Malzemeleriyle)"
 slug: "kadinlar-icin-evde-yapilacak-hobiler"
 category: "el-sanatlari"
 date: "2026-11-06"
-updated: "2026-12-17"
+updated: "2026-12-19"
 meta_title: "Kadınlar İçin Evde Yapılacak Hobiler: 20 Fikir | Hobi Bul"
 meta_description: "Kadınlar için evde yapılacak hobiler: örgü, mum, resim, takı ve ev bitkisi. İlk malzeme ve kime uygun olduğu, kadın terimine kilitli bir liste."
 excerpt: "Kadınlar için evde yapılacak hobiler: örgü, mum, resim, takı ve ev bitkisi. İlk malzeme ve kime uygun olduğu, kadın terimine kilitli bir liste."
@@ -67,7 +67,7 @@ Güzel yazı sanatı olan kaligrafi, özel uçlu kalemler ve mürekkeplerle harf
 
 ### Seramik (hava ile kuruyan kil)
 
-Fırınlama gerektirmeyen killer sayesinde evde tabak, bardak altlığı veya takı çanağı yapmak mümkündür. Ellerini çamura bulamak ve form vermek müthiş bir tatmin duygusu yaratır.
+Fırınlama gerektirmeyen killer sayesinde evde tabak, bardak altlığı veya takı çanağı yapmak mümkündür. Ellerini çamura bulamak ve form vermek müthiş bir tatmin duygusu yaratır. Aynı Takı Yapımı işinin devamı [yapımı seti](/makale/taki-yapimi-seti-nasil-secilir-yeni-baslayanlar-icin-rehber/) rehberinde.
 
 ## Ev ve yaşam hobileri
 

@@ -3,7 +3,7 @@ title: "Kimya & Deney Başlangıç Seti: İlk Alınacaklar (2026)"
 slug: "kimya-deney-baslangic-seti-ilk-alinacaklar-2026"
 category: "bilim-astronomi"
 date: "2026-10-30"
-updated: "2026-11-09"
+updated: "2026-12-19"
 meta_title: "Kimya & Deney Başlangıç Seti: İlk Alınacaklar | Hobi Bul"
 meta_description: "Kimya deney başlangıç seti seçiminde borosilikat cam, hazır kitler ve güvenlik önerileri. Evde bilime başlamak için rehber."
 excerpt: "Kimya deney başlangıç seti seçiminde borosilikat cam, hazır kitler ve güvenlik önerileri. Evde bilime başlamak için rehber."
@@ -22,7 +22,7 @@ Bilimsel deneyleri çalışma masasında canlandırmak, ezberlenen formülleri s
 
 ## Deney Seti Seçerken Nelere Bakmalı?
 
-Bir deney seti seçerken ilk bakman gereken nokta, setin içindeki kapların ve aletlerin hangi malzemeden üretildiğidir. Okul öncesi veya ilkokul çağındaki bir çocuk için kalın, kırılmaz ve yıkanabilir plastik parçalar mantıklıyken; lise düzeyinde reaksiyon takip edecek biri için cam kaplar gerekir. Kimyasal direnç sağlayan borosilikat cam ekipmanlar, ısıya ve kimyasallara karşı dayanıklı yapılarıyla öne çıkar. Eğer kimyayı yalnızca renkli köpükler üretilen anlık bir oyun olarak görmüyorsan, ekipmanın dayanıklılığı uzun vadeli kullanımın temel belirleyicisidir.
+Bir deney seti seçerken ilk bakman gereken nokta, setin içindeki kapların ve aletlerin hangi malzemeden üretildiğidir. Okul öncesi veya ilkokul çağındaki bir çocuk için kalın, kırılmaz ve yıkanabilir plastik parçalar mantıklıyken; lise düzeyinde reaksiyon takip edecek biri için cam kaplar gerekir. Kimyasal direnç sağlayan borosilikat cam ekipmanlar, ısıya ve kimyasallara karşı dayanıklı yapılarıyla öne çıkar. Eğer kimyayı yalnızca renkli köpükler üretilen anlık bir oyun olarak görmüyorsan, ekipmanın dayanıklılığı uzun vadeli kullanımın temel belirleyicisidir. Aynı kimya işinin devamı [Kimya deney aletleri nelerdir](/makale/kimya-deney-aletleri-nelerdir-evde-hangi-malzemelerle-baslanir/) rehberinde.
 
 İkinci kritik konu, setin içeriğindeki sarf malzemelerin sürekliliğidir. Bazı hazır kutular, sadece iki üç kere yapılabilecek miktarda reaktif barındırır ve kimyasallar bittiğinde kutu işlevsiz bir plastik yığınına dönüşebilir. Kılavuz kitapçığında yer alan deneylerin sıradan ev malzemeleriyle devam ettirilip ettirilemediğini kontrol etmelisin. Reaktiflerin bittiği anda kutunun kenara atılmaması için ya zengin içerikli bir set seçmeli ya da temel laboratuvar camlarını ayrı alarak bağımsız deneyler kurgulamalısın.
 
@@ -150,4 +150,3 @@ Borosilikat cam, normal camlara kıyasla ani ısı değişimlerine ve kimyasal a
 Thames & Kosmos Ooze Labs gibi hazır kitlerdeki reaktifler bittiğinde kılavuzda belirtilen alternatif ev malzemelerine yönelebilirsin. Birçok temel deney sirke, karbonat, nişasta ve sofra tuzu gibi mutfak ürünleriyle tekrarlanabilir. Daha ileri düzey deneyler içinse biten kimyasalların güvenli alternatiflerini temin ederek deney ortamını canlı tutabilirsin.
 
 Eğer kimyayı sadece eğlenceli bir oyun değil derin bir bilimsel uğraş olarak öğrenmek istiyorsan, geniş deney yelpazesi ve profesyonel rehberiyle Thames & Kosmos Chem C2000 setini tercih etmelisin.
-
