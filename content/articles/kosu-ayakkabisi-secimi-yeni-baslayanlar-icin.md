@@ -4,7 +4,7 @@ slug: "kosu-ayakkabisi-secimi-yeni-baslayanlar-icin"
 category: "spor-fitness"
 subcategory: "kosu"
 date: "2026-10-28"
-updated: "2026-11-09"
+updated: "2026-12-20"
 meta_title: "Koşu Ayakkabısı Seçimi: Yeni Başlayan Rehberi | Hobi Bul"
 meta_description: "Koşu ayakkabısı seçimi: adidas Duramo Speed 2, Nike Pegasus 41 ve ASICS Gel-Kayano 30. Dar kalıp, stabilite ve saat ayrı iş."
 excerpt: "İlk ayakkabıyı yastık masalına göre değil, kalıp ve zemine göre seç. Drop yazmıyorsa uydurma."
@@ -102,7 +102,7 @@ Telefon ve anahtarın koşarken sallanmasından rahatsız oluyorsan FlipBelt gib
 
 Yeni ayakkabını alır almaz hemen çok uzun koşulara çıkma. İlk gün yirmi dakikalık bir deneme yeterlidir. Eğer Pegasus kullanırken parmak köklerinde acı hissediyorsan kalıbı sana dar gelmiş demektir. Kayano'da bileklerin erkenden yoruluyorsa ağırlığına henüz alışamamış olabilirsin.
 
-Çorap seçimi de en az ayakkabı kadar kritiktir. Kalın bir koşu çorabı, zaten dar olan Pegasus'u ayağında daha da sıkıştırır. Bu yüzden ayakkabıyı hangi çorapla kullanacaksan onunla denemelisin. Bağcıkların çok sıkı olması veya dilin kayması da konforu bozar; hemen tabana suç atmadan önce dili ortalayıp bir tur daha dene.
+Çorap seçimi de en az ayakkabı kadar kritiktir. Kalın bir koşu çorabı, zaten dar olan Pegasus'u ayağında daha da sıkıştırır. Bu yüzden ayakkabıyı hangi çorapla kullanacaksan onunla denemelisin. Bağcıkların çok sıkı olması veya dilin kayması da konforu bozar; hemen tabana suç atmadan önce dili ortalayıp bir tur daha dene. Aynı Vücut Geliştirme işinin devamı [Vücut geliştirme aletleri rehberi](/makale/vucut-gelistirme-aletleri-rehberi-hangi-ekipman-ne-ise-yarar/) rehberinde.
 
 Yağmurlu havalarda bu modellerin su geçirmezlik özelliği olmadığını unutma. Islak asfaltta kaymamak için adımlarını biraz daha kısa tutmaya çalış. Eğer gerçekten su geçirmeyen bir şey arıyorsan, yine trekking rehberindeki botlara bakman gerekecek. Bu notların bir arada durduğu yer [Spor & Fitness notları](/kategori/spor-fitness/).
 
@@ -150,4 +150,3 @@ Fiyatlar ve stoklar sürekli değiştiği için senin için mantıklı olabilece
 | **Veri ve Destek** | ve [Forerunner 55](aff://garmin-forerunner-55) | Ayak desteği arayan ve gelişimini saatle izlemek isteyenlere. |
 
 İlk bütçeni ayakkabıya ayırırken teknik verisi yazmayan tabanlara çok güvenme. Duramo sayfasını aç, bedenin varsa değerlendir. Eğer ayağın dar ise Pegasus'a, daha fazla destek ve ağırlık arıyorsan Kayano'ya yönelmek en mantıklısı olur.
-

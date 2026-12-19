@@ -88,7 +88,13 @@
   "bilgi:bilim-astronomi:kimya-deney:kimya-deney-aletleri",
   "bilgi:evcil-hayvan:kedi-bakimi:kedi-bakimi-aylik-masrafi",
   "bilgi:yemek-mutfak:yemek-pisirme:yemek-pisirme-aleti",
-  "bilgi:el-sanatlari:taki-yapimi:taki-yapimi-seti"
+  "bilgi:el-sanatlari:taki-yapimi:taki-yapimi-seti",
+  "bilgi:muzik:keman-yayli:keman-nasil-calinir",
+  "bilgi:outdoor:kaya-tirmanis:kaya-tirmanisi-ayakkabisi",
+  "bilgi:seyahat-gezi:seyahat-fotograf:seyahat-fotograf-albumu",
+  "bilgi:spor-fitness:vucut-gelistirme:vucut-gelistirme-aletleri",
+  "bilgi:yazilim-kodlama:veri-bilimi:veri-bilimi-ve-yapay-zeka",
+  "bilgi:koleksiyon:vintage-antika:vintage-ile-antika-arasindaki-fark"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -176,7 +182,13 @@
   "C5pAjKmUSJE",
   "qYlabBENQNQ",
   "j6QSUeiW6vo",
-  "4Z-bBhehYs4"
+  "4Z-bBhehYs4",
+  "ZFE2jncsUuo",
+  "yqMe4L4p7XI",
+  "W_-6PWGbYaU",
+  "k47w6BeapCs",
+  "v9iowyOH7QQ",
+  "RkdOXqPINtM"
  ],
  "atlanan": [
   {
@@ -2343,6 +2355,11 @@
    "anahtar": "bilgi:sanat:kaligrafi-cizim:kaligrafi-nasil-ogrenilir",
    "neden": "cümle ritmi monoton",
    "tarih": "2026-12-19"
+  },
+  {
+   "anahtar": "bilgi:yazi-edebiyat:yaratici-yazarlik:yaratici-yazarlik-atolyesi",
+   "neden": "kısa (726 kelime, güvenlik tabanı 800)",
+   "tarih": "2026-12-20"
   }
  ],
  "makaleler": [
@@ -2775,6 +2792,36 @@
    "anahtar": "bilgi:el-sanatlari:taki-yapimi:taki-yapimi-seti",
    "tarih": "2026-12-19",
    "slug": "taki-yapimi-seti-nasil-secilir-yeni-baslayanlar-icin-rehber"
+  },
+  {
+   "anahtar": "bilgi:muzik:keman-yayli:keman-nasil-calinir",
+   "tarih": "2026-12-20",
+   "slug": "keman-nasil-calinir-yeni-baslayanlar-icin-temel-rehber"
+  },
+  {
+   "anahtar": "bilgi:outdoor:kaya-tirmanis:kaya-tirmanisi-ayakkabisi",
+   "tarih": "2026-12-20",
+   "slug": "kaya-tirmanisi-ayakkabisi-secerken-nelere-bakilmali"
+  },
+  {
+   "anahtar": "bilgi:seyahat-gezi:seyahat-fotograf:seyahat-fotograf-albumu",
+   "tarih": "2026-12-20",
+   "slug": "seyahat-fotograf-albumu-nasil-hazirlanir-yaratici-fikirler"
+  },
+  {
+   "anahtar": "bilgi:spor-fitness:vucut-gelistirme:vucut-gelistirme-aletleri",
+   "tarih": "2026-12-20",
+   "slug": "vucut-gelistirme-aletleri-rehberi-hangi-ekipman-ne-ise-yarar"
+  },
+  {
+   "anahtar": "bilgi:yazilim-kodlama:veri-bilimi:veri-bilimi-ve-yapay-zeka",
+   "tarih": "2026-12-20",
+   "slug": "veri-bilimi-ve-yapay-zeka-hobi-olarak-nasil-ogrenilir"
+  },
+  {
+   "anahtar": "bilgi:koleksiyon:vintage-antika:vintage-ile-antika-arasindaki-fark",
+   "tarih": "2026-12-20",
+   "slug": "vintage-ve-antika-arasindaki-farklar-nelerdir-nasil-anlasilir"
   }
  ],
  "talep": [

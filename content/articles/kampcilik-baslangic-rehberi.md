@@ -7,7 +7,7 @@ meta_title: "Yeni Başlayanlar İçin Kampçılık Rehberi 2026 | Hobi Bul"
 meta_description: "Kampçılığa yeni başlayanlar için kapsamlı rehber: çadır, uyku matı, ocak, fener ve su filtresi önerileri, artılar/eksiler ve satın alma bağlantıları."
 excerpt: "Kampçılığa yeni mi başlıyorsun? Çadırdan ocağa, uyku matından su filtresine kadar ilk kampın için ihtiyacın olan tüm ekipmanları, artıları ve eksileriyle bu rehberde topladık."
 date: "2026-10-27"
-updated: "2026-11-09"
+updated: "2026-12-20"
 image: "/img/makale/kamp-cadiri.webp"
 image_alt: "Ormanda kurulmuş kamp çadırı"
 image_credit: "Unsplash"
@@ -30,7 +30,7 @@ Temel olarak şu altı başlığı çözmen yeterli:
 * **Su:** Suyu içilebilir hale getiren bir filtre (eğer temiz su kaynağı yoksa).
 * **Taşıma:** Tüm bu malzemeleri içine alan, sırtını yormayacak bir çanta.
 
-Eğer arabayla gideceksen ağırlık çok sorun değil ama sırtında taşıyacağın bir rota planlıyorsan her gramın hesabını yapman gerekecek. İhtiyacına göre [kampçılık ekipmanları](/kategori/outdoor/kampcilik/) sayfasına göz atabilirsin. Çadır boyutuna karar veremediysen [kamp çadırı seçimi](/makale/en-iyi-kamp-cadiri-secimi-2026-2-ve-4-kisilik-karsilastirma/) rehberi işini kolaylaştırır. Ayakkabı konusu ise bambaşka bir dünya, onun için [trekking bot rehberi](/makale/trekking-bot-secimi-gore-tex-baslangic-botlari/) yazısına bakmanı öneririm.
+Eğer arabayla gideceksen ağırlık çok sorun değil ama sırtında taşıyacağın bir rota planlıyorsan her gramın hesabını yapman gerekecek. İhtiyacına göre [kampçılık ekipmanları](/kategori/outdoor/kampcilik/) sayfasına göz atabilirsin. Çadır boyutuna karar veremediysen [kamp çadırı seçimi](/makale/en-iyi-kamp-cadiri-secimi-2026-2-ve-4-kisilik-karsilastirma/) rehberi işini kolaylaştırır. Ayakkabı konusu ise bambaşka bir dünya, onun için [trekking bot rehberi](/makale/trekking-bot-secimi-gore-tex-baslangic-botlari/) yazısına bakmanı öneririm. Aynı Kaya Tırmanışı işinin devamı [Kaya Tırmanışı Ayakkabısı Seçerken](/makale/kaya-tirmanisi-ayakkabisi-secerken-nelere-bakilmali/) rehberinde.
 
 ## Başlangıç için işini görecek ürün önerileri
 
