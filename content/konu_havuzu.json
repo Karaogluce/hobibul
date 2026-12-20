@@ -2929,11 +2929,12 @@
   "alt": "3d-yazici",
   "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "incelenecek",
-   "tip": "sss",
-   "neden": "ürün eşiği (1/2)",
-   "urun": 1,
-   "ham_tip_onerisi": null
+   "durum": "yinelenen",
+   "tip": null,
+   "neden": "mevcut makale",
+   "urun": 0,
+   "ham_tip_onerisi": null,
+   "eslesen": "3d-yazici-anahtarlik-nasil-basilir-tasarim-ve-uretim-rehberi.md"
   }
  },
  {
@@ -10690,11 +10691,12 @@
   "alt": "siber-guvenlik",
   "tip_onerisi": null,
   "siniflandirma": {
-   "durum": "incelenecek",
-   "tip": "bilgi",
-   "neden": "başlık kurulamadı",
+   "durum": "yinelenen",
+   "tip": null,
+   "neden": "mevcut makale",
    "urun": 0,
-   "ham_tip_onerisi": null
+   "ham_tip_onerisi": null,
+   "eslesen": "siber-guvenlik-baskanligi-nedir-ve-nasil-calisir.md"
   }
  },
  {
@@ -12635,6 +12637,2847 @@
    "neden": "elle eklendi (2026-11-19)",
    "urun": 0,
    "ham_tip_onerisi": "bilgi"
+  }
+ },
+ {
+  "sorgu": "dağcılık turizmi nedir",
+  "kategori": "outdoor",
+  "alt": "dagcilik-trekking",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "dağcılık dex nedir",
+  "kategori": "outdoor",
+  "alt": "dagcilik-trekking",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "trekking ayakkabı nedir",
+  "kategori": "outdoor",
+  "alt": "dagcilik-trekking",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "trekking bisiklet nedir",
+  "kategori": "outdoor",
+  "alt": "dagcilik-trekking",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "trekking lisansı nasıl alınır",
+  "kategori": "outdoor",
+  "alt": "dagcilik-trekking",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "trekking malzemeleri nelerdir",
+  "kategori": "outdoor",
+  "alt": "dagcilik-trekking",
+  "tip_onerisi": "kontrol_listesi"
+ },
+ {
+  "sorgu": "balıkçılık advent calendar",
+  "kategori": "outdoor",
+  "alt": "balikcilik",
+  "tip_onerisi": "bilgi",
+  "h1": "Balıkçılık Advent Calendar",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "balıkçılık av bayi",
+  "kategori": "outdoor",
+  "alt": "balikcilik",
+  "tip_onerisi": "bilgi",
+  "h1": "Balıkçılık Av Bayi",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "balıkçılık başlangıç seti",
+  "kategori": "outdoor",
+  "alt": "balikcilik",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "ticari",
+   "neden": "ürün eşiği (0/3)",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "balıkçılık biyolojisi ve populasyon dinamiği",
+  "kategori": "outdoor",
+  "alt": "balikcilik",
+  "tip_onerisi": "bilgi",
+  "h1": "Balıkçılık Biyolojisi Ve Populasyon Dinamiği",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "bisiklet hecelerine nasıl ayrılır",
+  "kategori": "outdoor",
+  "alt": "bisiklet",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": null,
+   "neden": "başka bağlam (inceleme)",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "bisiklet nasıl yazılır ingilizce",
+  "kategori": "outdoor",
+  "alt": "bisiklet",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "bisiklet nedir ne işe yarar",
+  "kategori": "outdoor",
+  "alt": "bisiklet",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "bisiklet nedir ingilizce",
+  "kategori": "outdoor",
+  "alt": "bisiklet",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "bisiklet gidonu nedir",
+  "kategori": "outdoor",
+  "alt": "bisiklet",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "tığ işi hırka örgü modelleri anlatımlı",
+  "kategori": "el-sanatlari",
+  "alt": "orgu-tig",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "yinelenen",
+   "tip": "bilgi",
+   "neden": "yakın niyet",
+   "urun": 0,
+   "ham_tip_onerisi": null,
+   "eslesen": "yakın niyet"
+  }
+ },
+ {
+  "sorgu": "takı ve mücevher yapımı nedir",
+  "kategori": "el-sanatlari",
+  "alt": "taki-yapimi",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "takı yapımı aksesuarları",
+  "kategori": "el-sanatlari",
+  "alt": "taki-yapimi",
+  "tip_onerisi": "bilgi",
+  "h1": "Takı Yapımı Aksesuarları",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "doğrulanmış ürün yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "ahşap doğrama işleri",
+  "kategori": "el-sanatlari",
+  "alt": "ahsap-isleri",
+  "tip_onerisi": "bilgi",
+  "h1": "Ahşap Doğrama İşleri",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "resim boyama atatürk",
+  "kategori": "el-sanatlari",
+  "alt": "resim-boyama",
+  "tip_onerisi": "bilgi",
+  "h1": "Resim Boyama Atatürk",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "resim boyama bilgisayarda",
+  "kategori": "el-sanatlari",
+  "alt": "resim-boyama",
+  "tip_onerisi": "bilgi",
+  "h1": "Resim Boyama Bilgisayarda",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "resim boyama butter",
+  "kategori": "el-sanatlari",
+  "alt": "resim-boyama",
+  "tip_onerisi": "bilgi",
+  "h1": "Resim Boyama Butter",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "resim boyama için",
+  "kategori": "el-sanatlari",
+  "alt": "resim-boyama",
+  "tip_onerisi": "bilgi",
+  "h1": "Resim Boyama İçin",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "resim boyama büyük",
+  "kategori": "el-sanatlari",
+  "alt": "resim-boyama",
+  "tip_onerisi": "bilgi",
+  "h1": "Resim Boyama Büyük",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "resim boyama crush",
+  "kategori": "el-sanatlari",
+  "alt": "resim-boyama",
+  "tip_onerisi": "bilgi",
+  "h1": "Resim Boyama Crush",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "mum yapımı nasıl",
+  "kategori": "el-sanatlari",
+  "alt": "mum-sabun",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "bilgi",
+   "neden": "başlık kurulamadı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "sabun yapımı nasıl olur",
+  "kategori": "el-sanatlari",
+  "alt": "mum-sabun",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "bilgi",
+   "neden": "başlık kurulamadı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "evde el yapımı sabun nasıl yapılır",
+  "kategori": "el-sanatlari",
+  "alt": "mum-sabun",
+  "tip_onerisi": "nasil_yapilir"
+ },
+ {
+  "sorgu": "mum yapımı anaokulu",
+  "kategori": "el-sanatlari",
+  "alt": "mum-sabun",
+  "tip_onerisi": "bilgi",
+  "h1": "Mum Yapımı Anaokulu",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "doğrulanmış ürün yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "mum yapımı kursu",
+  "kategori": "el-sanatlari",
+  "alt": "mum-sabun",
+  "tip_onerisi": "bilgi",
+  "h1": "Mum Yapımı Kursu",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "doğrulanmış ürün yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "mum yapımı boyası",
+  "kategori": "el-sanatlari",
+  "alt": "mum-sabun",
+  "tip_onerisi": "bilgi",
+  "h1": "Mum Yapımı Boyası",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "doğrulanmış ürün yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "diamond painting nedir",
+  "kategori": "el-sanatlari",
+  "alt": "diamond-painting",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "diamond painting nasıl yapılır",
+  "kategori": "el-sanatlari",
+  "alt": "diamond-painting",
+  "tip_onerisi": "nasil_yapilir"
+ },
+ {
+  "sorgu": "diamond painting atatürk",
+  "kategori": "el-sanatlari",
+  "alt": "diamond-painting",
+  "tip_onerisi": "bilgi",
+  "h1": "Diamond Painting Atatürk",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "diamond painting action",
+  "kategori": "el-sanatlari",
+  "alt": "diamond-painting",
+  "tip_onerisi": "bilgi",
+  "h1": "Diamond Painting Action",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "diamond painting adventskalender",
+  "kategori": "el-sanatlari",
+  "alt": "diamond-painting",
+  "tip_onerisi": "bilgi",
+  "h1": "Diamond Painting Adventskalender",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "diamond painting anleitung",
+  "kategori": "el-sanatlari",
+  "alt": "diamond-painting",
+  "tip_onerisi": "bilgi",
+  "h1": "Diamond Painting Anleitung",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "diamond painting calendar",
+  "kategori": "el-sanatlari",
+  "alt": "diamond-painting",
+  "tip_onerisi": "bilgi",
+  "h1": "Diamond Painting Calendar",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "diamond painting art",
+  "kategori": "el-sanatlari",
+  "alt": "diamond-painting",
+  "tip_onerisi": "bilgi",
+  "h1": "Diamond Painting Art",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "diamond painting asmr ps4 review",
+  "kategori": "el-sanatlari",
+  "alt": "diamond-painting",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "bilgi",
+   "neden": "başlık kurulamadı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "diamond painting bardak altlığı",
+  "kategori": "el-sanatlari",
+  "alt": "diamond-painting",
+  "tip_onerisi": "bilgi",
+  "h1": "Diamond Painting Bardak Altlığı",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "diamond painting boncuk",
+  "kategori": "el-sanatlari",
+  "alt": "diamond-painting",
+  "tip_onerisi": "bilgi",
+  "h1": "Diamond Painting Boncuk",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "diamond painting bilder",
+  "kategori": "el-sanatlari",
+  "alt": "diamond-painting",
+  "tip_onerisi": "bilgi",
+  "h1": "Diamond Painting Bilder",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "diamond painting barn",
+  "kategori": "el-sanatlari",
+  "alt": "diamond-painting",
+  "tip_onerisi": "bilgi",
+  "h1": "Diamond Painting Barn",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "diamond painting bookmarks",
+  "kategori": "el-sanatlari",
+  "alt": "diamond-painting",
+  "tip_onerisi": "bilgi",
+  "h1": "Diamond Painting Bookmarks",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "diamond painting book",
+  "kategori": "el-sanatlari",
+  "alt": "diamond-painting",
+  "tip_onerisi": "bilgi",
+  "h1": "Diamond Painting Book",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "gitar zırhı nedir",
+  "kategori": "muzik",
+  "alt": "gitar",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "gitar nasıl kargolanır",
+  "kategori": "muzik",
+  "alt": "gitar",
+  "tip_onerisi": "sss",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "sss",
+   "neden": null,
+   "urun": 2,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "piyano klavye kaç tuş var",
+  "kategori": "muzik",
+  "alt": "klavye-piyano",
+  "tip_onerisi": "bilgi",
+  "h1": "Piyano Klavye Kaç Tuş Var",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "klavye piyano nota",
+  "kategori": "muzik",
+  "alt": "klavye-piyano",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "yinelenen",
+   "tip": "bilgi",
+   "neden": "yakın niyet",
+   "urun": 0,
+   "ham_tip_onerisi": null,
+   "eslesen": "yakın niyet"
+  }
+ },
+ {
+  "sorgu": "davul ingilizcesi nedir",
+  "kategori": "muzik",
+  "alt": "davul-perkusyon",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "davul derisi nedir",
+  "kategori": "muzik",
+  "alt": "davul-perkusyon",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "perküsyon anahtarı nedir",
+  "kategori": "muzik",
+  "alt": "davul-perkusyon",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "dj eğitim seti",
+  "kategori": "muzik",
+  "alt": "dj-produksiyon",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "ticari",
+   "neden": "ürün eşiği (2/3)",
+   "urun": 2,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "dj ekipman seti",
+  "kategori": "muzik",
+  "alt": "dj-produksiyon",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "ticari",
+   "neden": "ürün eşiği (2/3)",
+   "urun": 2,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "dj seti 2 el",
+  "kategori": "muzik",
+  "alt": "dj-produksiyon",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "ticari",
+   "neden": "ürün eşiği (2/3)",
+   "urun": 2,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "evde dj seti",
+  "kategori": "muzik",
+  "alt": "dj-produksiyon",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "ticari",
+   "neden": "ürün eşiği (2/3)",
+   "urun": 2,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "dj hoparlör seti",
+  "kategori": "muzik",
+  "alt": "dj-produksiyon",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "ticari",
+   "neden": "ürün eşiği (2/3)",
+   "urun": 2,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "keman reçinesi nedir",
+  "kategori": "muzik",
+  "alt": "keman-yayli",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "keman nasıl bir şey",
+  "kategori": "muzik",
+  "alt": "keman-yayli",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "bilgi",
+   "neden": "başlık kurulamadı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "keman nasıl kurulur",
+  "kategori": "muzik",
+  "alt": "keman-yayli",
+  "tip_onerisi": "nasil_yapilir"
+ },
+ {
+  "sorgu": "raspberry pi elektronik kompendium",
+  "kategori": "teknoloji",
+  "alt": "raspberry-pi-elektronik",
+  "tip_onerisi": "bilgi",
+  "h1": "Raspberry Pi Elektronik Kompendium",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 2,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "3d yazıcı araba parçası",
+  "kategori": "teknoloji",
+  "alt": "3d-yazici",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "yinelenen",
+   "tip": "bilgi",
+   "neden": "yakın niyet",
+   "urun": 1,
+   "ham_tip_onerisi": null,
+   "eslesen": "yakın niyet"
+  }
+ },
+ {
+  "sorgu": "3d yazıcı alırken nelere dikkat edilmeli",
+  "kategori": "teknoloji",
+  "alt": "3d-yazici",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "ticari",
+   "neden": "ürün eşiği (1/3)",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "3d yazıcı büyük",
+  "kategori": "teknoloji",
+  "alt": "3d-yazici",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "yinelenen",
+   "tip": "bilgi",
+   "neden": "yakın niyet",
+   "urun": 1,
+   "ham_tip_onerisi": null,
+   "eslesen": "yakın niyet"
+  }
+ },
+ {
+  "sorgu": "3d yazıcı bakım seti",
+  "kategori": "teknoloji",
+  "alt": "3d-yazici",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "ticari",
+   "neden": "ürün eşiği (1/3)",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "3d yazıcı combo",
+  "kategori": "teknoloji",
+  "alt": "3d-yazici",
+  "tip_onerisi": "bilgi",
+  "h1": "3D Yazıcı Combo",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "3d yazıcı cihazı",
+  "kategori": "teknoloji",
+  "alt": "3d-yazici",
+  "tip_onerisi": "bilgi",
+  "h1": "3D Yazıcı Cihazı",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "drone lisansı nasıl alınır",
+  "kategori": "teknoloji",
+  "alt": "drone",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "drone nedir ne işe yarar",
+  "kategori": "teknoloji",
+  "alt": "drone",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "drone nasıl gelişmiştir",
+  "kategori": "teknoloji",
+  "alt": "drone",
+  "tip_onerisi": "sss",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "sss",
+   "neden": null,
+   "urun": 2,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "robotik kodlama nasıl",
+  "kategori": "teknoloji",
+  "alt": "robotik",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "yinelenen",
+   "tip": null,
+   "neden": "mevcut kuyruk",
+   "urun": 0,
+   "ham_tip_onerisi": null,
+   "eslesen": "evde robotik kodlama nasıl yapılır"
+  }
+ },
+ {
+  "sorgu": "robotik kodlama aletleri",
+  "kategori": "teknoloji",
+  "alt": "robotik",
+  "tip_onerisi": "bilgi",
+  "h1": "Robotik Kodlama Aletleri",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "robotik kodlama algoritma",
+  "kategori": "teknoloji",
+  "alt": "robotik",
+  "tip_onerisi": "bilgi",
+  "h1": "Robotik Kodlama Algoritma",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "robotik kodlama başlangıç",
+  "kategori": "teknoloji",
+  "alt": "robotik",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "rehber",
+   "neden": "ürün eşiği (1/3)",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "robotik kodlama boyama",
+  "kategori": "teknoloji",
+  "alt": "robotik",
+  "tip_onerisi": "bilgi",
+  "h1": "Robotik Kodlama Boyama",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "pul koleksiyonu kaç para eder",
+  "kategori": "koleksiyon",
+  "alt": "pul-para",
+  "tip_onerisi": "bilgi",
+  "h1": "Pul Koleksiyonu Kaç Para Eder",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "para pul koleksiyon",
+  "kategori": "koleksiyon",
+  "alt": "pul-para",
+  "tip_onerisi": "bilgi",
+  "h1": "Para Pul Koleksiyon",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "pul ve para koleksiyoncuları",
+  "kategori": "koleksiyon",
+  "alt": "pul-para",
+  "tip_onerisi": "bilgi",
+  "h1": "Pul Ve Para Koleksiyoncuları",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "pul köşesi madeni para paketi",
+  "kategori": "koleksiyon",
+  "alt": "pul-para",
+  "tip_onerisi": "bilgi",
+  "h1": "Pul Köşesi Madeni Para Paketi",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "pull para natacion",
+  "kategori": "koleksiyon",
+  "alt": "pul-para",
+  "tip_onerisi": "bilgi",
+  "h1": "Pull Para Natacion",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "lego model arabalar",
+  "kategori": "koleksiyon",
+  "alt": "lego-model",
+  "tip_onerisi": "ticari",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "ticari",
+   "neden": null,
+   "urun": 3,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "lego model a car",
+  "kategori": "koleksiyon",
+  "alt": "lego-model",
+  "tip_onerisi": "ticari",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "ticari",
+   "neden": null,
+   "urun": 3,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "lego model creator",
+  "kategori": "koleksiyon",
+  "alt": "lego-model",
+  "tip_onerisi": "ticari",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "ticari",
+   "neden": null,
+   "urun": 3,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "lego model cleaner",
+  "kategori": "koleksiyon",
+  "alt": "lego-model",
+  "tip_onerisi": "ticari",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "ticari",
+   "neden": null,
+   "urun": 3,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "lego model city",
+  "kategori": "koleksiyon",
+  "alt": "lego-model",
+  "tip_onerisi": "ticari",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "ticari",
+   "neden": null,
+   "urun": 3,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "lego model kit",
+  "kategori": "koleksiyon",
+  "alt": "lego-model",
+  "tip_onerisi": "ticari",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "ticari",
+   "neden": null,
+   "urun": 3,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "lego model cabinet",
+  "kategori": "koleksiyon",
+  "alt": "lego-model",
+  "tip_onerisi": "ticari",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "ticari",
+   "neden": null,
+   "urun": 3,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "lego model concorde",
+  "kategori": "koleksiyon",
+  "alt": "lego-model",
+  "tip_onerisi": "ticari",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "ticari",
+   "neden": null,
+   "urun": 3,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "lego model cat",
+  "kategori": "koleksiyon",
+  "alt": "lego-model",
+  "tip_onerisi": "ticari",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "ticari",
+   "neden": null,
+   "urun": 3,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "lego model designer",
+  "kategori": "koleksiyon",
+  "alt": "lego-model",
+  "tip_onerisi": "ticari",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "ticari",
+   "neden": null,
+   "urun": 3,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "lego model display case",
+  "kategori": "koleksiyon",
+  "alt": "lego-model",
+  "tip_onerisi": "ticari",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "ticari",
+   "neden": null,
+   "urun": 3,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "lego model download",
+  "kategori": "koleksiyon",
+  "alt": "lego-model",
+  "tip_onerisi": "ticari",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "ticari",
+   "neden": null,
+   "urun": 3,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "lego model software",
+  "kategori": "koleksiyon",
+  "alt": "lego-model",
+  "tip_onerisi": "ticari",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "ticari",
+   "neden": null,
+   "urun": 3,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "kart oyunları briç",
+  "kategori": "koleksiyon",
+  "alt": "kart-oyunlari",
+  "tip_onerisi": "bilgi",
+  "h1": "Kart Oyunları Briç",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "kart bulma oyunları",
+  "kategori": "koleksiyon",
+  "alt": "kart-oyunlari",
+  "tip_onerisi": "bilgi",
+  "h1": "Kart Bulma Oyunları",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "kart oyunları caiz mi",
+  "kategori": "koleksiyon",
+  "alt": "kart-oyunlari",
+  "tip_onerisi": "bilgi",
+  "h1": "Kart Oyunları Caiz Mi",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "doğrulanmış ürün yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "puzzle fix nedir",
+  "kategori": "koleksiyon",
+  "alt": "puzzle",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "puzzle halısı nasıl kullanılır",
+  "kategori": "koleksiyon",
+  "alt": "puzzle",
+  "tip_onerisi": "bilgi",
+  "h1": "Puzzle Halısı Nasıl Kullanılır?",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "doğrulanmış ürün yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "puzzle halısından puzzle nasıl kaldırılır",
+  "kategori": "koleksiyon",
+  "alt": "puzzle",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "bilgi",
+   "neden": "başlık kurulamadı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "puzzle nasıl yapıştırılır",
+  "kategori": "koleksiyon",
+  "alt": "puzzle",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "bilgi",
+   "neden": "başlık kurulamadı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "puzzle nasıl yapılır",
+  "kategori": "koleksiyon",
+  "alt": "puzzle",
+  "tip_onerisi": "nasil_yapilir"
+ },
+ {
+  "sorgu": "puzzle nasıl ters çevrilir",
+  "kategori": "koleksiyon",
+  "alt": "puzzle",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "bilgi",
+   "neden": "başlık kurulamadı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "puzzle nasıl sabitlenir",
+  "kategori": "koleksiyon",
+  "alt": "puzzle",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "bilgi",
+   "neden": "başlık kurulamadı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "puzzle nasıl oynanır",
+  "kategori": "koleksiyon",
+  "alt": "puzzle",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "bilgi",
+   "neden": "başlık kurulamadı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "puzzle nasıl üretilir",
+  "kategori": "koleksiyon",
+  "alt": "puzzle",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "bilgi",
+   "neden": "başlık kurulamadı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "puzzle nasıl duvara asılır",
+  "kategori": "koleksiyon",
+  "alt": "puzzle",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "bilgi",
+   "neden": "başlık kurulamadı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "puzzle türkçesi nedir",
+  "kategori": "koleksiyon",
+  "alt": "puzzle",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "puzzle halısı nedir",
+  "kategori": "koleksiyon",
+  "alt": "puzzle",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "puzzle advent calendar",
+  "kategori": "koleksiyon",
+  "alt": "puzzle",
+  "tip_onerisi": "bilgi",
+  "h1": "Puzzle Advent Calendar",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "puzzle alt tablası",
+  "kategori": "koleksiyon",
+  "alt": "puzzle",
+  "tip_onerisi": "bilgi",
+  "h1": "Puzzle Alt Tablası",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "puzzle city 3d yapı blokları",
+  "kategori": "koleksiyon",
+  "alt": "puzzle",
+  "tip_onerisi": "bilgi",
+  "h1": "Puzzle City 3D Yapı Blokları",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "masa oyunu catan",
+  "kategori": "koleksiyon",
+  "alt": "masaustu-oyun",
+  "tip_onerisi": "bilgi",
+  "h1": "Masa Oyunu Catan",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "masa oyunu cocuk",
+  "kategori": "koleksiyon",
+  "alt": "masaustu-oyun",
+  "tip_onerisi": "bilgi",
+  "h1": "Masa Oyunu Çocuk",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "masa curling oyunu",
+  "kategori": "koleksiyon",
+  "alt": "masaustu-oyun",
+  "tip_onerisi": "bilgi",
+  "h1": "Masa Curling Oyunu",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "masa oyunu kelime",
+  "kategori": "koleksiyon",
+  "alt": "masaustu-oyun",
+  "tip_onerisi": "bilgi",
+  "h1": "Masa Oyunu Kelime",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "masa disk oyunu",
+  "kategori": "koleksiyon",
+  "alt": "masaustu-oyun",
+  "tip_onerisi": "bilgi",
+  "h1": "Masa Disk Oyunu",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "masa düzenleme oyunu",
+  "kategori": "koleksiyon",
+  "alt": "masaustu-oyun",
+  "tip_onerisi": "bilgi",
+  "h1": "Masa Düzenleme Oyunu",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "koşu nasıl arttırılır",
+  "kategori": "spor-fitness",
+  "alt": "kosu",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "sss",
+   "neden": "ürün eşiği (1/2)",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "koşu nasıl olmalı",
+  "kategori": "spor-fitness",
+  "alt": "kosu",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "sss",
+   "neden": "ürün eşiği (1/2)",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "yoga ve pilates eğitmeni nasıl olunur",
+  "kategori": "spor-fitness",
+  "alt": "yoga-pilates",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": null,
+   "neden": "başka bağlam (inceleme)",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "yoga pilates blok",
+  "kategori": "spor-fitness",
+  "alt": "yoga-pilates",
+  "tip_onerisi": "bilgi",
+  "h1": "Yoga Pilates Blok",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "yoga pilates barı",
+  "kategori": "spor-fitness",
+  "alt": "yoga-pilates",
+  "tip_onerisi": "bilgi",
+  "h1": "Yoga Pilates Barı",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "yoga pilates bag",
+  "kategori": "spor-fitness",
+  "alt": "yoga-pilates",
+  "tip_onerisi": "bilgi",
+  "h1": "Yoga Pilates Bag",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "yoga pilates board",
+  "kategori": "spor-fitness",
+  "alt": "yoga-pilates",
+  "tip_onerisi": "bilgi",
+  "h1": "Yoga Pilates Board",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "yoga pilates boho",
+  "kategori": "spor-fitness",
+  "alt": "yoga-pilates",
+  "tip_onerisi": "bilgi",
+  "h1": "Yoga Pilates Boho",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "yoga pilates çemberi",
+  "kategori": "spor-fitness",
+  "alt": "yoga-pilates",
+  "tip_onerisi": "bilgi",
+  "h1": "Yoga Pilates Çemberi",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "yoga pilates near me",
+  "kategori": "spor-fitness",
+  "alt": "yoga-pilates",
+  "tip_onerisi": "bilgi",
+  "h1": "Yoga Pilates Near Me",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "yoga pilates class",
+  "kategori": "spor-fitness",
+  "alt": "yoga-pilates",
+  "tip_onerisi": "bilgi",
+  "h1": "Yoga Pilates Class",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "yoga pilates clothing brands",
+  "kategori": "spor-fitness",
+  "alt": "yoga-pilates",
+  "tip_onerisi": "bilgi",
+  "h1": "Yoga Pilates Clothing Brands",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "yoga pilates calisthenics",
+  "kategori": "spor-fitness",
+  "alt": "yoga-pilates",
+  "tip_onerisi": "bilgi",
+  "h1": "Yoga Pilates Calisthenics",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "yoga pilates course",
+  "kategori": "spor-fitness",
+  "alt": "yoga-pilates",
+  "tip_onerisi": "bilgi",
+  "h1": "Yoga Pilates Course",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "yüzme derecesi nedir",
+  "kategori": "spor-fitness",
+  "alt": "yuzme",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "yüzme eğitmeni nasıl olunur",
+  "kategori": "spor-fitness",
+  "alt": "yuzme",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": null,
+   "neden": "başka bağlam (inceleme)",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "yüzme nasıl geliştirilir",
+  "kategori": "spor-fitness",
+  "alt": "yuzme",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "bilgi",
+   "neden": "başlık kurulamadı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "yüzme kesesi nedir",
+  "kategori": "spor-fitness",
+  "alt": "yuzme",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "vücut geliştirme milli sporcu nasıl olunur",
+  "kategori": "spor-fitness",
+  "alt": "vucut-gelistirme",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": null,
+   "neden": "başka bağlam (inceleme)",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "vücut geliştirme antrenörü nasıl olunur",
+  "kategori": "spor-fitness",
+  "alt": "vucut-gelistirme",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": null,
+   "neden": "başka bağlam (inceleme)",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "vücut geliştirme için en iyi vitaminler",
+  "kategori": "spor-fitness",
+  "alt": "vucut-gelistirme",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "ticari",
+   "neden": "ürün eşiği (0/3)",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "vücut geliştirme atleti",
+  "kategori": "spor-fitness",
+  "alt": "vucut-gelistirme",
+  "tip_onerisi": "bilgi",
+  "h1": "Vücut Geliştirme Atleti",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "vücut geliştirme antrenörlük kursu",
+  "kategori": "spor-fitness",
+  "alt": "vucut-gelistirme",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "yinelenen",
+   "tip": "bilgi",
+   "neden": "yakın niyet",
+   "urun": 0,
+   "ham_tip_onerisi": null,
+   "eslesen": "yakın niyet"
+  }
+ },
+ {
+  "sorgu": "vücut geliştirme antrenörlüğü",
+  "kategori": "spor-fitness",
+  "alt": "vucut-gelistirme",
+  "tip_onerisi": "bilgi",
+  "h1": "Vücut Geliştirme Antrenörlüğü",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "dövüş sporları antrenman programı",
+  "kategori": "spor-fitness",
+  "alt": "dovus-sporlari",
+  "tip_onerisi": "bilgi",
+  "h1": "Dövüş Sporları Antrenman Programı",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "fotoğrafçılık enstantane nedir",
+  "kategori": "sanat",
+  "alt": "fotografcilik",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "fotoğrafçılık altın oran",
+  "kategori": "sanat",
+  "alt": "fotografcilik",
+  "tip_onerisi": "bilgi",
+  "h1": "Fotoğrafçılık Altın Oran",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "fotoğrafçılık hangi üniversitelerde var",
+  "kategori": "sanat",
+  "alt": "fotografcilik",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "ticari",
+   "neden": "ürün eşiği (1/3)",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "fotoğrafçılık bölümü dersleri",
+  "kategori": "sanat",
+  "alt": "fotografcilik",
+  "tip_onerisi": "bilgi",
+  "h1": "Fotoğrafçılık Bölümü Dersleri",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "fotoğrafçılık basit usul olur mu",
+  "kategori": "sanat",
+  "alt": "fotografcilik",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "sss",
+   "neden": "ürün eşiği (1/2)",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "kaligrafi nedir 6. sınıf",
+  "kategori": "sanat",
+  "alt": "kaligrafi-cizim",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "kaligrafi nedir uzun",
+  "kategori": "sanat",
+  "alt": "kaligrafi-cizim",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "kaligrafi nasıl çizilir",
+  "kategori": "sanat",
+  "alt": "kaligrafi-cizim",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": null,
+   "neden": "başka bağlam (inceleme)",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "kaligrafi nedir örnek",
+  "kategori": "sanat",
+  "alt": "kaligrafi-cizim",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "kaligrafi nedir araştırma",
+  "kategori": "sanat",
+  "alt": "kaligrafi-cizim",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "çizim için en iyi ipad",
+  "kategori": "sanat",
+  "alt": "kaligrafi-cizim",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": null,
+   "neden": "başka bağlam (inceleme)",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "dikiş nakış hocası nasıl olunur",
+  "kategori": "sanat",
+  "alt": "dikis-nakis",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": null,
+   "neden": "başka bağlam (inceleme)",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "dikis nakis ingilizce ceviri",
+  "kategori": "sanat",
+  "alt": "dikis-nakis",
+  "tip_onerisi": "bilgi",
+  "h1": "Dikiş Nakış İngilizce Ceviri",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "dikiş nakış defteri",
+  "kategori": "sanat",
+  "alt": "dikis-nakis",
+  "tip_onerisi": "bilgi",
+  "h1": "Dikiş Nakış Defteri",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "heykel kaidesi nedir",
+  "kategori": "sanat",
+  "alt": "heykel",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "yemek pişirme aparatları",
+  "kategori": "yemek-mutfak",
+  "alt": "yemek-pisirme",
+  "tip_onerisi": "bilgi",
+  "h1": "Yemek Pişirme Aparatları",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "yemek pişirme aşamaları",
+  "kategori": "yemek-mutfak",
+  "alt": "yemek-pisirme",
+  "tip_onerisi": "bilgi",
+  "h1": "Yemek Pişirme Aşamaları",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 1,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "barista kahve cekirdek",
+  "kategori": "yemek-mutfak",
+  "alt": "kahve",
+  "tip_onerisi": "bilgi",
+  "h1": "Barista Kahve Cekirdek",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 2,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "ekmek pasta tarifi",
+  "kategori": "yemek-mutfak",
+  "alt": "ekmek-pasta",
+  "tip_onerisi": "bilgi",
+  "h1": "Ekmek Pasta Tarifi",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "ev bitkileri ve anlamları",
+  "kategori": "bahce-bitki",
+  "alt": "ev-bitkileri",
+  "tip_onerisi": "bilgi",
+  "h1": "Ev Bitkileri Ve Anlamları",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "ev bitkileri için ilaç",
+  "kategori": "bahce-bitki",
+  "alt": "ev-bitkileri",
+  "tip_onerisi": "bilgi",
+  "h1": "Ev Bitkileri İçin İlaç",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "ev bitkileri için gübre",
+  "kategori": "bahce-bitki",
+  "alt": "ev-bitkileri",
+  "tip_onerisi": "bilgi",
+  "h1": "Ev Bitkileri İçin Gübre",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "ev bitkileri sineklenmesine ne iyi gelir",
+  "kategori": "bahce-bitki",
+  "alt": "ev-bitkileri",
+  "tip_onerisi": "bilgi",
+  "h1": "Ev Bitkileri Sineklenmesine Ne İyi Gelir",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "ev içi bitkileri",
+  "kategori": "bahce-bitki",
+  "alt": "ev-bitkileri",
+  "tip_onerisi": "bilgi",
+  "h1": "Ev İçi Bitkileri",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "bonsai nedir japon",
+  "kategori": "bahce-bitki",
+  "alt": "bonsai",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "bonsai çiçeği nedir",
+  "kategori": "bahce-bitki",
+  "alt": "bonsai",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "köpek yavru bakımı",
+  "kategori": "evcil-hayvan",
+  "alt": "kopek-bakimi",
+  "tip_onerisi": "bilgi",
+  "h1": "Köpek Yavru Bakımı",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "doğrulanmış ürün yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "kedi bakımı evde",
+  "kategori": "evcil-hayvan",
+  "alt": "kedi-bakimi",
+  "tip_onerisi": "bilgi",
+  "h1": "Kedi Bakımı Evde",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "doğrulanmış ürün yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "balık akvaryum nasıl yapılır",
+  "kategori": "evcil-hayvan",
+  "alt": "akvaryum",
+  "tip_onerisi": "nasil_yapilir"
+ },
+ {
+  "sorgu": "akvaryum balık alma",
+  "kategori": "evcil-hayvan",
+  "alt": "akvaryum",
+  "tip_onerisi": "bilgi",
+  "h1": "Akvaryum Balık Alma",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 4,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "akvaryum balık denizli",
+  "kategori": "evcil-hayvan",
+  "alt": "akvaryum",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "bilgi",
+   "neden": "başlık kurulamadı",
+   "urun": 4,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "akvaryum balık boyama",
+  "kategori": "evcil-hayvan",
+  "alt": "akvaryum",
+  "tip_onerisi": "bilgi",
+  "h1": "Akvaryum Balık Boyama",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 4,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "kuş tırnak bakımı",
+  "kategori": "evcil-hayvan",
+  "alt": "kus-bakimi",
+  "tip_onerisi": "bilgi",
+  "h1": "Kuş Tırnak Bakımı",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "doğrulanmış ürün yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "mikroskop revolver nedir",
+  "kategori": "bilim-astronomi",
+  "alt": "mikroskop",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "mikroskop nedir 5 sınıf",
+  "kategori": "bilim-astronomi",
+  "alt": "mikroskop",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "mikroskop nedir migros",
+  "kategori": "bilim-astronomi",
+  "alt": "mikroskop",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "mikroskop nedir ilkokul",
+  "kategori": "bilim-astronomi",
+  "alt": "mikroskop",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "kimya deney araçları",
+  "kategori": "bilim-astronomi",
+  "alt": "kimya-deney",
+  "tip_onerisi": "bilgi",
+  "h1": "Kimya Deney Araçları",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "kimya deney düzeneği",
+  "kategori": "bilim-astronomi",
+  "alt": "kimya-deney",
+  "tip_onerisi": "bilgi",
+  "h1": "Kimya Deney Düzeneği",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "kimya deney eşyaları",
+  "kategori": "bilim-astronomi",
+  "alt": "kimya-deney",
+  "tip_onerisi": "bilgi",
+  "h1": "Kimya Deney Eşyaları",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "meteoroloji nasıl hava tahmini yapar",
+  "kategori": "bilim-astronomi",
+  "alt": "meteoroloji",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "bilgi",
+   "neden": "başlık kurulamadı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "sırt çantası beymen",
+  "kategori": "seyahat-gezi",
+  "alt": "backpacking",
+  "tip_onerisi": "bilgi",
+  "h1": "Sırt Çantası Beymen",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "sırt çantası boyutları",
+  "kategori": "seyahat-gezi",
+  "alt": "backpacking",
+  "tip_onerisi": "bilgi",
+  "h1": "Sırt Çantası Boyutları",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "sırt çantası bebek için",
+  "kategori": "seyahat-gezi",
+  "alt": "backpacking",
+  "tip_onerisi": "bilgi",
+  "h1": "Sırt Çantası Bebek İçin",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "karavan webasto nasıl çalışır",
+  "kategori": "seyahat-gezi",
+  "alt": "karavan",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "bilgi",
+   "neden": "başlık kurulamadı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "karavan nasıl ısınır",
+  "kategori": "seyahat-gezi",
+  "alt": "karavan",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "bilgi",
+   "neden": "başlık kurulamadı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "karavan nasıl bağlanır",
+  "kategori": "seyahat-gezi",
+  "alt": "karavan",
+  "tip_onerisi": "bilgi",
+  "h1": "Karavan Nasıl Bağlanır?",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "doğrulanmış ürün yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "karavan türkçesi nedir",
+  "kategori": "seyahat-gezi",
+  "alt": "karavan",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "karavan için en iyi akü",
+  "kategori": "seyahat-gezi",
+  "alt": "karavan",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "ticari",
+   "neden": "ürün eşiği (0/3)",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "vlog kamerası dj",
+  "kategori": "seyahat-gezi",
+  "alt": "vlog",
+  "tip_onerisi": "bilgi",
+  "h1": "Vlog Kamerası DJ",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "vlog kamerası en iyi",
+  "kategori": "seyahat-gezi",
+  "alt": "vlog",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "ticari",
+   "neden": "ürün eşiği (0/3)",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "vlog kamerası epey",
+  "kategori": "seyahat-gezi",
+  "alt": "vlog",
+  "tip_onerisi": "bilgi",
+  "h1": "Vlog Kamerası Epey",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "vlog kamerası ekşi",
+  "kategori": "seyahat-gezi",
+  "alt": "vlog",
+  "tip_onerisi": "bilgi",
+  "h1": "Vlog Kamerası Ekşi",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "web geliştirme ajansı",
+  "kategori": "yazilim-kodlama",
+  "alt": "web-gelistirme",
+  "tip_onerisi": "bilgi",
+  "h1": "Web Geliştirme Ajansı",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "web geliştirme yol haritası",
+  "kategori": "yazilim-kodlama",
+  "alt": "web-gelistirme",
+  "tip_onerisi": "bilgi",
+  "h1": "Web Geliştirme Yol Haritası",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "oyun geliştirme ve programlama bölümü nedir",
+  "kategori": "yazilim-kodlama",
+  "alt": "oyun-gelistirme",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "elendi",
+   "tip": null,
+   "neden": "tanım/sözlük sorgusu",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "oyun geliştirme hangi bölüm",
+  "kategori": "yazilim-kodlama",
+  "alt": "oyun-gelistirme",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "incelenecek",
+   "tip": "ticari",
+   "neden": "ürün eşiği (0/3)",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "oyun geliştirme devlet desteği",
+  "kategori": "yazilim-kodlama",
+  "alt": "oyun-gelistirme",
+  "tip_onerisi": "bilgi",
+  "h1": "Oyun Geliştirme Devlet Desteği",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "oyun geliştirme discord",
+  "kategori": "yazilim-kodlama",
+  "alt": "oyun-gelistirme",
+  "tip_onerisi": "bilgi",
+  "h1": "Oyun Geliştirme Discord",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "siber güvenlik öğrenmek için en iyi homelab kurulumları",
+  "kategori": "yazilim-kodlama",
+  "alt": "siber-guvenlik",
+  "tip_onerisi": "bilgi",
+  "h1": "Siber Güvenlik Öğrenmek İçin En İyi Homelab Kurulumları",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "doğrulanmış ürün yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "siber güvenlik akademisi",
+  "kategori": "yazilim-kodlama",
+  "alt": "siber-guvenlik",
+  "tip_onerisi": "bilgi",
+  "h1": "Siber Güvenlik Akademisi",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "siber güvenlik alanları",
+  "kategori": "yazilim-kodlama",
+  "alt": "siber-guvenlik",
+  "tip_onerisi": "bilgi",
+  "h1": "Siber Güvenlik Alanları",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "siber güvenlik coinleri",
+  "kategori": "yazilim-kodlama",
+  "alt": "siber-guvenlik",
+  "tip_onerisi": "bilgi",
+  "h1": "Siber Güvenlik Coinleri",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "siber güvenlik cumhurbaşkanlığı",
+  "kategori": "yazilim-kodlama",
+  "alt": "siber-guvenlik",
+  "tip_onerisi": "bilgi",
+  "h1": "Siber Güvenlik Cumhurbaşkanlığı",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "siber güvenlik cia",
+  "kategori": "yazilim-kodlama",
+  "alt": "siber-guvenlik",
+  "tip_onerisi": "bilgi",
+  "h1": "Siber Güvenlik Cia",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "yazarlık atölyesi ali ural",
+  "kategori": "yazi-edebiyat",
+  "alt": "yazarlik",
+  "tip_onerisi": "bilgi",
+  "h1": "Yazarlık Atölyesi Ali Ural",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "yaratıcı yazarlık egzersiz planı",
+  "kategori": "yazi-edebiyat",
+  "alt": "yaratici-yazarlik",
+  "tip_onerisi": null,
+  "siniflandirma": {
+   "durum": "yinelenen",
+   "tip": "bilgi",
+   "neden": "yakın niyet",
+   "urun": 0,
+   "ham_tip_onerisi": null,
+   "eslesen": "yakın niyet"
+  }
+ },
+ {
+  "sorgu": "yaratıcı yazarlık ders kitabı",
+  "kategori": "yazi-edebiyat",
+  "alt": "yaratici-yazarlik",
+  "tip_onerisi": "bilgi",
+  "h1": "Yaratıcı Yazarlık Ders Kitabı",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "kitap okuma ağacı",
+  "kategori": "yazi-edebiyat",
+  "alt": "okuma",
+  "tip_onerisi": "bilgi",
+  "h1": "Kitap Okuma Ağacı",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
+  }
+ },
+ {
+  "sorgu": "kitap okuma atölyesi",
+  "kategori": "yazi-edebiyat",
+  "alt": "okuma",
+  "tip_onerisi": "bilgi",
+  "h1": "Kitap Okuma Atölyesi",
+  "siniflandirma": {
+   "durum": "uygun",
+   "tip": "bilgi",
+   "neden": "tip sinyali yok; bilgi yazısı",
+   "urun": 0,
+   "ham_tip_onerisi": null
   }
  }
 ]
