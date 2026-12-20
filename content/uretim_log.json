@@ -94,7 +94,13 @@
   "bilgi:seyahat-gezi:seyahat-fotograf:seyahat-fotograf-albumu",
   "bilgi:spor-fitness:vucut-gelistirme:vucut-gelistirme-aletleri",
   "bilgi:yazilim-kodlama:veri-bilimi:veri-bilimi-ve-yapay-zeka",
-  "bilgi:koleksiyon:vintage-antika:vintage-ile-antika-arasindaki-fark"
+  "bilgi:koleksiyon:vintage-antika:vintage-ile-antika-arasindaki-fark",
+  "bilgi:yazi-edebiyat:yaratici-yazarlik:yaratici-yazarlik-atolyesi",
+  "bilgi:sanat:fotografcilik:fotografcilik-altin-oran",
+  "bilgi:bilim-astronomi:meteoroloji:meteoroloji-hava-balonu",
+  "bilgi:evcil-hayvan:kopek-bakimi:kopek-bakimi-aylik-masrafi",
+  "bilgi:yemek-mutfak:kahve:evde-espresso-icin-ogutum-ayari-nasil-tuturulur",
+  "bilgi:bahce-bitki:bahcecilik:toprak-analizi-yaptirmadan-bahce-topragini-anlamanin-yollari"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -188,7 +194,13 @@
   "W_-6PWGbYaU",
   "k47w6BeapCs",
   "v9iowyOH7QQ",
-  "RkdOXqPINtM"
+  "RkdOXqPINtM",
+  "TylGd9EfMd0",
+  "xWLYn_GQx2g",
+  "8SjeH5pZbjw",
+  "A3FeZXYIxJ8",
+  "zfs8Ao6_SuQ",
+  "4z3lnwEvZQw"
  ],
  "atlanan": [
   {
@@ -2360,6 +2372,21 @@
    "anahtar": "bilgi:yazi-edebiyat:yaratici-yazarlik:yaratici-yazarlik-atolyesi",
    "neden": "kısa (726 kelime, güvenlik tabanı 800)",
    "tarih": "2026-12-20"
+  },
+  {
+   "anahtar": "bilgi:bilim-astronomi:mikroskop:mikroskop-nasil-kullanilir",
+   "neden": "kısa (725 kelime, güvenlik tabanı 800)",
+   "tarih": "2026-12-21"
+  },
+  {
+   "anahtar": "bilgi:sanat:kaligrafi-cizim:kaligrafi-nasil-ogrenilir",
+   "neden": "abartılı/kanıtsız ifade çok",
+   "tarih": "2026-12-21"
+  },
+  {
+   "anahtar": "bilgi:teknoloji:oyun-pc-modlama:oyun-modlama-programi",
+   "neden": "kısa (549 kelime, güvenlik tabanı 800)",
+   "tarih": "2026-12-21"
   }
  ],
  "makaleler": [
@@ -2822,6 +2849,36 @@
    "anahtar": "bilgi:koleksiyon:vintage-antika:vintage-ile-antika-arasindaki-fark",
    "tarih": "2026-12-20",
    "slug": "vintage-ve-antika-arasindaki-farklar-nelerdir-nasil-anlasilir"
+  },
+  {
+   "anahtar": "bilgi:yazi-edebiyat:yaratici-yazarlik:yaratici-yazarlik-atolyesi",
+   "tarih": "2026-12-21",
+   "slug": "yaratici-yazarlik-atolyesi-ile-kendi-hikayeni-yazmaya-basla"
+  },
+  {
+   "anahtar": "bilgi:sanat:fotografcilik:fotografcilik-altin-oran",
+   "tarih": "2026-12-21",
+   "slug": "fotografcilikta-altin-oran-nasil-uygulanir-kompozisyon-rehberi"
+  },
+  {
+   "anahtar": "bilgi:bilim-astronomi:meteoroloji:meteoroloji-hava-balonu",
+   "tarih": "2026-12-21",
+   "slug": "meteoroloji-hava-balonu-nasil-yapilir-gokyuzunu-kesfet"
+  },
+  {
+   "anahtar": "bilgi:evcil-hayvan:kopek-bakimi:kopek-bakimi-aylik-masrafi",
+   "tarih": "2026-12-21",
+   "slug": "kopek-bakimi-aylik-masrafi-ne-kadar-butce-rehberi"
+  },
+  {
+   "anahtar": "bilgi:yemek-mutfak:kahve:evde-espresso-icin-ogutum-ayari-nasil-tuturulur",
+   "tarih": "2026-12-21",
+   "slug": "evde-espresso-icin-ogutum-ayari-nasil-tuturulur"
+  },
+  {
+   "anahtar": "bilgi:bahce-bitki:bahcecilik:toprak-analizi-yaptirmadan-bahce-topragini-anlamanin-yollari",
+   "tarih": "2026-12-21",
+   "slug": "toprak-analizi-yaptirmadan-bahce-topragini-anlamanin-yollari"
   }
  ],
  "talep": [

@@ -3,7 +3,7 @@ title: "Kedi Bakımı Aylık Masrafı Ne Kadar? Bütçe Planlama Rehberi"
 slug: "kedi-bakimi-aylik-masrafi-ne-kadar-butce-planlama-rehberi"
 category: "evcil-hayvan"
 date: "2026-12-19"
-updated: "2026-12-19"
+updated: "2026-12-21"
 meta_title: "Kedi bakımı aylık masrafı ne kadar tutar? | Hobi Bul"
 meta_description: "Kedi bakımı aylık masrafı ne kadar tutar? Mama, kum ve veteriner giderleriyle evcil hayvan bütçesi planlama rehberi ve pratik tasarruf ipuçları."
 excerpt: "Kedi bakımı aylık masrafı ne kadar tutar? Mama, kum ve veteriner giderleriyle evcil hayvan bütçesi planlama rehberi ve pratik tasarruf ipuçları."
@@ -15,14 +15,13 @@ image_credit_url: "https://unsplash.com/@razee48?utm_source=hobibul&utm_medium=r
 subcategory: "kedi-bakimi"
 draft: "false"
 ---
-
 Kedi bakımı masrafı, eve yeni bir patili dost getirmeyi düşünenlerin ya da mevcut bütçesini gözden geçirmek isteyenlerin en çok merak ettiği konuların başında geliyor. Sevimli dostunun karnını doyurmaktan kum kabını yenilemeye, rutin kontrollerden oyuncaklara kadar her kalemin aile bütçesine yansıyan somut bir karşılığı bulunuyor. Bu masraflar kedinin yaşına, sağlık durumuna ve tercih edilen bakım ürünlerinin kalitesine göre değişiklik gösteriyor. Evdeki hesap çarşıya uymazken, minik dostunun temel ihtiyaçlarını karşılamak için aylık harcamaları doğru öngörmek büyük önem taşıyor.
 
 ## Temel Bilgiler
 
 Bir kedinin aylık masraf kalemleri genellikle mama, kum ve veteriner harcamaları olmak üzere üç ana gruba ayrılıyor. Mama seçimi, aylık bütçenin en büyük dilimini oluşturuyor; çünkü kedinin yaşına, kısırlaştırılmış olup olmamasına veya özel bir sağlık durumuna göre mama kalitesi ve dolayısıyla maliyeti değişiyor. Kaliteli bir kuru mama veya yaş mama dengesi kurmak, uzun vadede veteriner masraflarını düşüren en önemli etkenlerin başında geliyor. Kum masrafı ise kullanılan kumun türüne ve evdeki kedi sayısına göre şekilleniyor. Çoklu kedi bakımı yapıyorsan kum tüketimi katlanarak artabiliyor. 
 
-Veteriner giderleri ise aylık bütçenin düzenli olarak ayrılması gereken harcamalar arasında yer alıyor. Her ay veterinere gitmesen bile yıllık aşılar, parazit uygulamaları ve acil durumlar için bir kenara bütçe ayırmak cüzdanını korur. Kimi aylar sadece mama ve kum masrafı varken, kimi aylar dış parazit uygulaması veya mama değişimi bütçeyi sarsabilir. Bu yüzden ortalama bir harcama havuzu oluşturmak, ani masraflar karşısında hazırlıklı olmanı sağlar.
+Veteriner giderleri ise aylık bütçenin düzenli olarak ayrılması gereken harcamalar arasında yer alıyor. Her ay veterinere gitmesen bile yıllık aşılar, parazit uygulamaları ve acil durumlar için bir kenara bütçe ayırmak cüzdanını korur. Kimi aylar sadece mama ve kum masrafı varken, kimi aylar dış parazit uygulaması veya mama değişimi bütçeyi sarsabilir. Bu yüzden ortalama bir harcama havuzu oluşturmak, ani masraflar karşısında hazırlıklı olmanı sağlar. Aynı Köpek Bakımı işinin devamı [Bütçe Rehberi](/makale/kopek-bakimi-aylik-masrafi-ne-kadar-butce-rehberi/) rehberinde.
 
 ## Kimler İçin Uygun, Kimler İçin Değil?
 

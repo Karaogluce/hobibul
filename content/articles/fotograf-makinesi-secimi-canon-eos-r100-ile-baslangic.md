@@ -4,7 +4,7 @@ slug: "fotograf-makinesi-secimi-canon-eos-r100-ile-baslangic"
 category: "sanat"
 subcategory: "fotografcilik"
 date: "2026-10-28"
-updated: "2026-11-09"
+updated: "2026-12-21"
 meta_title: "Fotoğraf Makinesi: Canon EOS R100 Başlangıç | Hobi Bul"
 meta_description: "Başlangıç fotoğraf makinesi: Canon EOS R100 kit, travel kit 24,1 MP APS-C ve Sony A7 III gövde. Lens kutuda mı, sayfada bak."
 excerpt: "İlk gövdeyi lensi kutuda olan APS-C kit ile al. Tam kare, lenssiz gövde olarak ayrı bir kapı."
@@ -79,7 +79,7 @@ Eurasia garantisiyle gelmesi büyük avantaj, gövdenin suya ve toza dayanıklı
 
 ## Diğer modeller ve yardımcı ekipmanlar
 
-Eğer havadan çekim yapmak istersen [Drone seçimi](/makale/drone-secimi-yeni-baslayanlar-icin/) yazımıza bakabilirsin; genel fotoğraf dünyası içinse [fotoğrafçılık](/kategori/sanat/fotografcilik/) kategorimiz seni bekliyor. Katalogda karşına çıkabilecek diğer seçeneklere de şöyle bir değinelim:
+Eğer havadan çekim yapmak istersen [Drone seçimi](/makale/drone-secimi-yeni-baslayanlar-icin/) yazımıza bakabilirsin; genel fotoğraf dünyası içinse [fotoğrafçılık](/kategori/sanat/fotografcilik/) kategorimiz seni bekliyor. Katalogda karşına çıkabilecek diğer seçeneklere de şöyle bir değinelim: Aynı fotoğrafçılık işinin devamı [Fotoğrafçılıkta Altın Oran Nasıl Uygulanır](/makale/fotografcilikta-altin-oran-nasil-uygulanir-kompozisyon-rehberi/) rehberinde.
 
 - **Canon EOS R50:** Daha kompakt bir yapı ve otomatik odaklama odaklı bir cihaz ama lens durumunu ayrıca kontrol etmen lazım.
 - **Sony A6400:** Hızlıdır, kompakttır ama menüsü yeni başlayanlar için biraz karmaşık gelebilir.

@@ -3,7 +3,7 @@ title: "Mikroskopta Preparat Hazırlarken Hava Kabarcığından Kaçınma"
 slug: "mikroskopta-preparat-hazirlarken-hava-kabarcigindan-kacinma"
 category: "bilim-astronomi"
 date: "2026-11-19"
-updated: "2026-11-19"
+updated: "2026-12-21"
 meta_title: "Mikroskopta Hava Kabarcığı Olmadan Preparat | Hobi Bul"
 meta_description: "Mikroskop preparat hava kabarcığı sorununu çözmek, net gözlem yapmanızı sağlar. Lam ve lamel yerleştirirken dikkat etmeniz gereken püf noktaları."
 excerpt: "Mikroskop preparat hava kabarcığı sorununu çözmek, net gözlem yapmanızı sağlar. Lam ve lamel yerleştirirken dikkat etmeniz gereken püf noktaları."
@@ -15,8 +15,7 @@ image_credit_url: "https://unsplash.com/@yassine_khalfalli?utm_source=hobibul&ut
 subcategory: "mikroskop"
 draft: "false"
 ---
-
-Mikroskop preparat hava kabarcığı, incelediğin örneğin detaylarını tamamen gizleyebilir ve odaklanmanı zorlaştırabilir. Bu can sıkıcı görüntünün önüne geçmek için lamelin açısını ve sıvının miktarını doğru ayarlaman gerekir.
+Mikroskop preparat hava kabarcığı, incelediğin örneğin detaylarını tamamen gizleyebilir ve odaklanmanı zorlaştırabilir. Bu can sıkıcı görüntünün önüne geçmek için lamelin açısını ve sıvının miktarını doğru ayarlaman gerekir. Aynı hava işinin devamı [meteoroloji hava balonu](/makale/meteoroloji-hava-balonu-nasil-yapilir-gokyuzunu-kesfet/) rehberinde.
 
 ## Temel Bilgiler
 

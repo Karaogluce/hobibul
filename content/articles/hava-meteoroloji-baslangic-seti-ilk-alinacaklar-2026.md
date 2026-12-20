@@ -3,7 +3,7 @@ title: "Hava & Meteoroloji Başlangıç Seti: İlk Alınacaklar (2026)"
 slug: "hava-meteoroloji-baslangic-seti-ilk-alinacaklar-2026"
 category: "bilim-astronomi"
 date: "2026-10-31"
-updated: "2026-11-09"
+updated: "2026-12-21"
 meta_title: "Meteoroloji Başlangıç Seti: İlk Alınacaklar | Hobi Bul"
 meta_description: "Kendi meteoroloji istasyonunu kurmak isteyenler için hava durumu başlangıç seti rehberi. İlk alınacak cihazlar ve kurulum önerileri."
 excerpt: "Kendi meteoroloji istasyonunu kurmak isteyenler için hava durumu başlangıç seti rehberi. İlk alınacak cihazlar ve kurulum önerileri."
@@ -18,7 +18,7 @@ draft: "false"
 ---
 Kendi hava durumu istasyonunu kurup balkonundan veya bahçenden gerçek zamanlı veri toplamak istiyorsan, ilk etapta sıcaklık, nem, rüzgar ve yağışı tek merkezden okuyan dengeli bir istasyonla başlamalısın. Doğrudan modeline yönelebilir, böylece karmaşık montaj süreçlerine boğulmadan temel atmosfer olaylarını evindeki ekrandan takip edebilirsin.
 
-Meteoroloji hobisine başlarken yapılan en büyük hata, akıllı telefonlardaki genel tahminlerin yeterli olacağını varsaymaktır. Bölgesel hava durumu raporları genellikle onlarca kilometre uzaktaki havaalanı veya tepe istasyonlarından alınır. Senin yaşadığın sokaktaki rüzgar koridoru, beton blokların yarattığı ısı adası ya da vadide kalan bahçenin nem oranı resmi istasyonların radarına girmez. Kendi sensörlerini kurduğunda, sabah hissettiğin ayazın kaç dereceye denk geldiğini, fırtınanın tam olarak hangi saatte ne şiddette vurduğunu ve toprağına ne kadar yağış düştüğünü doğrudan kendi ölçümlerinle görürsün.
+Meteoroloji hobisine başlarken yapılan en büyük hata, akıllı telefonlardaki genel tahminlerin yeterli olacağını varsaymaktır. Bölgesel hava durumu raporları genellikle onlarca kilometre uzaktaki havaalanı veya tepe istasyonlarından alınır. Senin yaşadığın sokaktaki rüzgar koridoru, beton blokların yarattığı ısı adası ya da vadide kalan bahçenin nem oranı resmi istasyonların radarına girmez. Kendi sensörlerini kurduğunda, sabah hissettiğin ayazın kaç dereceye denk geldiğini, fırtınanın tam olarak hangi saatte ne şiddette vurduğunu ve toprağına ne kadar yağış düştüğünü doğrudan kendi ölçümlerinle görürsün. Aynı hava işinin devamı [Meteoroloji Hava Balonu Nasıl Yapılır](/makale/meteoroloji-hava-balonu-nasil-yapilir-gokyuzunu-kesfet/) rehberinde.
 
 Evde hava olaylarını gözlemlemek, yalnızca ekrana bakıp dereceyi okumaktan ibaret değildir. Zamanla rüzgar yönü değişimlerinin hangi bulut tipini getirdiğini, barometrik basınçtaki ani düşüşlerin ne kadar süre sonra yağmura dönüştüğünü fark etmeye başlarsın. Bu uğraş, doğanın ritmini kendi yaşam alanında sayısallaştırmanın en keyifli yoludur.
 
@@ -139,4 +139,3 @@ Giriş ve orta seviye meteoroloji istasyonları genellikle sıcaklık, nem, rüz
 WiFi bağlantısına ve ağ modülüne sahip olan Ambient Weather WS-2902C gibi modeller, topladığın verileri Weather Underground ve benzeri uluslararası ağlara otomatik olarak yükler. Bu sayede istasyonun küresel harita üzerinde bağımsız bir meteoroloji noktası olarak görünür. Hem sen dünyanın neresinde olursan ol evinin verilerine telefonundan ulaşırsın hem de çevrendeki diğer hava gözlemcileri senin verilerinden faydalanabilir.
 
 Balkon veya bahçenin fiziksel sınırlarını belirleyip bütçene uygun bir sensör paketi seçtikten sonra doğru gölge ve hava akımı noktasını bularak ilk ölçümlerine hemen başlayabilirsin.
-

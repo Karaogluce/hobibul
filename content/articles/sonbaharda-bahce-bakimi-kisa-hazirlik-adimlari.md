@@ -3,7 +3,7 @@ title: "Sonbaharda Bahçe Bakımı: Kışa Hazırlık Adımları"
 slug: "sonbaharda-bahce-bakimi-kisa-hazirlik-adimlari"
 category: "bahce-bitki"
 date: "2026-11-21"
-updated: "2026-11-21"
+updated: "2026-12-21"
 meta_title: "Sonbaharda Bahçe Bakımı: Kışa Hazırlık Adımları | Hobi Bul"
 meta_description: "Sonbaharda bahçe bakımı nasıl yapılır? Toprak hazırlığı, budama ve kışa hazırlık adımlarıyla bitkilerinizi soğuk aylardan koruyun."
 excerpt: "Sonbaharda bahçe bakımı nasıl yapılır? Toprak hazırlığı, budama ve kışa hazırlık adımlarıyla bitkilerinizi soğuk aylardan koruyun."
@@ -15,8 +15,7 @@ image_credit_url: "https://unsplash.com/@kazuend?utm_source=hobibul&utm_medium=r
 subcategory: "bahcecilik"
 draft: "false"
 ---
-
-Sonbahar, bitkilerin soğuk hava dalgalarına direnç kazanması ve ilkbaharda daha gür yeşermesi için yılın en kritik dönemidir. Toprağın yavaş yavaş soğuduğu ve yaprakların sararmaya başladığı bu aylarda atacağın doğru adımlar, bitki köklerinin kış boyunca güvenle dinlenmesini sağlar. Toprak ısısının dengede olduğu ekim ve kasım aylarında yapılacak temizlik, gübreleme ve budama işlemleri bahçenin genel sağlığını doğrudan etkiler. Bu süreçte temel yöntemleri uygulayarak bitkilerinin direncini artırabilir, don olaylarına karşı güçlü bir kalkan oluşturabilirsin.
+Sonbahar, bitkilerin soğuk hava dalgalarına direnç kazanması ve ilkbaharda daha gür yeşermesi için yılın en kritik dönemidir. Toprağın yavaş yavaş soğuduğu ve yaprakların sararmaya başladığı bu aylarda atacağın doğru adımlar, bitki köklerinin kış boyunca güvenle dinlenmesini sağlar. Toprak ısısının dengede olduğu ekim ve kasım aylarında yapılacak temizlik, gübreleme ve budama işlemleri bahçenin genel sağlığını doğrudan etkiler. Bu süreçte temel yöntemleri uygulayarak bitkilerinin direncini artırabilir, don olaylarına karşı güçlü bir kalkan oluşturabilirsin. Aynı bahçecilik işinin devamı [Toprak Analizi Yaptırmadan Bahçe](/makale/toprak-analizi-yaptirmadan-bahce-topragini-anlamanin-yollari/) rehberinde.
 
 ## Bahçeyi Kışa Hazırlarken Temel Bilgiler
 
