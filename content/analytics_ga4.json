@@ -1,11 +1,7 @@
 {
- "generated_at": "2026-12-19",
+ "generated_at": "2026-12-20",
  "period_days": 30,
  "visitors_daily": [
-  {
-   "date": "2026-11-19",
-   "users": 1
-  },
   {
    "date": "2026-11-20",
    "users": 1
@@ -76,13 +72,13 @@
   },
   {
    "date": "2026-12-19",
-   "users": 1
+   "users": 5
   }
  ],
  "channels": [
   {
    "name": "Organic Search",
-   "sessions": 23
+   "sessions": 27
   },
   {
    "name": "Direct",
@@ -107,6 +103,12 @@
    "slug": "mikroskopta-preparat-hazirlarken-hava-kabarcigindan-kacinma",
    "title": "Mikroskopta Preparat Hazırlarken Hava Kabarcığından Kaçınma",
    "views": 2
+  },
+  {
+   "path": "/makale/3d-yazici-anahtarlik-nasil-basilir-tasarim-ve-uretim-rehberi/",
+   "slug": "3d-yazici-anahtarlik-nasil-basilir-tasarim-ve-uretim-rehberi",
+   "title": "3D Yazıcı Anahtarlık Nasıl Basılır? Tasarım ve Üretim Rehberi",
+   "views": 1
   },
   {
    "path": "/makale/bisiklet-pedali-nasil-sokulur/",
@@ -142,12 +144,6 @@
    "path": "/makale/en-cok-satan-lego-2026-w48/",
    "slug": "en-cok-satan-lego-2026-w48",
    "title": "Bu Haftanın En Çok Satan 3 LEGO ve model Ürünü (23 Kasım 2026)",
-   "views": 1
-  },
-  {
-   "path": "/makale/en-cok-satan-lego-2026-w50/",
-   "slug": "en-cok-satan-lego-2026-w50",
-   "title": "Bu Haftanın En Çok Satan 3 LEGO ve model Ürünü (7 Aralık 2026)",
    "views": 1
   }
  ]
