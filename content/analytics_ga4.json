@@ -1,11 +1,7 @@
 {
- "generated_at": "2026-12-20",
+ "generated_at": "2026-12-21",
  "period_days": 30,
  "visitors_daily": [
-  {
-   "date": "2026-11-20",
-   "users": 1
-  },
   {
    "date": "2026-11-21",
    "users": 1
@@ -78,7 +74,7 @@
  "channels": [
   {
    "name": "Organic Search",
-   "sessions": 27
+   "sessions": 25
   },
   {
    "name": "Direct",
@@ -99,12 +95,6 @@
    "views": 2
   },
   {
-   "path": "/makale/mikroskopta-preparat-hazirlarken-hava-kabarcigindan-kacinma/",
-   "slug": "mikroskopta-preparat-hazirlarken-hava-kabarcigindan-kacinma",
-   "title": "Mikroskopta Preparat Hazırlarken Hava Kabarcığından Kaçınma",
-   "views": 2
-  },
-  {
    "path": "/makale/3d-yazici-anahtarlik-nasil-basilir-tasarim-ve-uretim-rehberi/",
    "slug": "3d-yazici-anahtarlik-nasil-basilir-tasarim-ve-uretim-rehberi",
    "title": "3D Yazıcı Anahtarlık Nasıl Basılır? Tasarım ve Üretim Rehberi",
@@ -114,12 +104,6 @@
    "path": "/makale/bisiklet-pedali-nasil-sokulur/",
    "slug": "bisiklet-pedali-nasil-sokulur",
    "title": "Bisiklet Pedalı Nasıl Sökülür?",
-   "views": 1
-  },
-  {
-   "path": "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w47/",
-   "slug": "bu-haftanin-en-cok-satan-kitaplari-2026-w47",
-   "title": "Bu Haftanın En Çok Satan 3 Kitabı (16 Kasım 2026)",
    "views": 1
   },
   {
@@ -144,6 +128,18 @@
    "path": "/makale/en-cok-satan-lego-2026-w48/",
    "slug": "en-cok-satan-lego-2026-w48",
    "title": "Bu Haftanın En Çok Satan 3 LEGO ve model Ürünü (23 Kasım 2026)",
+   "views": 1
+  },
+  {
+   "path": "/makale/en-cok-satan-lego-2026-w50/",
+   "slug": "en-cok-satan-lego-2026-w50",
+   "title": "Bu Haftanın En Çok Satan 3 LEGO ve model Ürünü (7 Aralık 2026)",
+   "views": 1
+  },
+  {
+   "path": "/makale/en-cok-satan-muzik-2026-w48/",
+   "slug": "en-cok-satan-muzik-2026-w48",
+   "title": "Bu Haftanın En Çok Satan 3 Müzik aleti Ürünü (23 Kasım 2026)",
    "views": 1
   }
  ]
