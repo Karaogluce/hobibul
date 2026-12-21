@@ -100,7 +100,13 @@
   "bilgi:bilim-astronomi:meteoroloji:meteoroloji-hava-balonu",
   "bilgi:evcil-hayvan:kopek-bakimi:kopek-bakimi-aylik-masrafi",
   "bilgi:yemek-mutfak:kahve:evde-espresso-icin-ogutum-ayari-nasil-tuturulur",
-  "bilgi:bahce-bitki:bahcecilik:toprak-analizi-yaptirmadan-bahce-topragini-anlamanin-yollari"
+  "bilgi:bahce-bitki:bahcecilik:toprak-analizi-yaptirmadan-bahce-topragini-anlamanin-yollari",
+  "bilgi:muzik:klavye-piyano:klavye-ile-piyano",
+  "bilgi:teknoloji:oyun-pc-modlama:oyun-modlama-programi",
+  "bilgi:koleksiyon:pul-para:pul-koleksiyonu-kac-para-eder",
+  "bilgi:seyahat-gezi:vlog:vlog-kamerasi-nasil-kullanilir",
+  "bilgi:yazi-edebiyat:yazarlik:yazarlik-atolyesi-ucretsiz",
+  "bilgi:yazilim-kodlama:web-gelistirme:web-sitesi-gelistirme"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -200,7 +206,13 @@
   "8SjeH5pZbjw",
   "A3FeZXYIxJ8",
   "zfs8Ao6_SuQ",
-  "4z3lnwEvZQw"
+  "4z3lnwEvZQw",
+  "PukZSAi_K5o",
+  "YoIq2GyYcAU",
+  "tWlDIMpMnIw",
+  "k1LIMMsm8bg",
+  "qnm5RTmMasE",
+  "xJ_TZuEDyuo"
  ],
  "atlanan": [
   {
@@ -2387,6 +2399,11 @@
    "anahtar": "bilgi:teknoloji:oyun-pc-modlama:oyun-modlama-programi",
    "neden": "kısa (549 kelime, güvenlik tabanı 800)",
    "tarih": "2026-12-21"
+  },
+  {
+   "anahtar": "bilgi:yazilim-kodlama:web-gelistirme:web-gelistirme-araclari",
+   "neden": "kısa (660 kelime, güvenlik tabanı 800)",
+   "tarih": "2026-12-22"
   }
  ],
  "makaleler": [
@@ -2879,6 +2896,36 @@
    "anahtar": "bilgi:bahce-bitki:bahcecilik:toprak-analizi-yaptirmadan-bahce-topragini-anlamanin-yollari",
    "tarih": "2026-12-21",
    "slug": "toprak-analizi-yaptirmadan-bahce-topragini-anlamanin-yollari"
+  },
+  {
+   "anahtar": "bilgi:muzik:klavye-piyano:klavye-ile-piyano",
+   "tarih": "2026-12-22",
+   "slug": "klavye-ile-piyano-farki-muzige-hangisiyle-baslamalisin"
+  },
+  {
+   "anahtar": "bilgi:teknoloji:oyun-pc-modlama:oyun-modlama-programi",
+   "tarih": "2026-12-22",
+   "slug": "oyun-modlama-programi-en-iyi-araclar-ve-baslangic-rehberi"
+  },
+  {
+   "anahtar": "bilgi:koleksiyon:pul-para:pul-koleksiyonu-kac-para-eder",
+   "tarih": "2026-12-22",
+   "slug": "pul-koleksiyonu-kac-para-eder"
+  },
+  {
+   "anahtar": "bilgi:seyahat-gezi:vlog:vlog-kamerasi-nasil-kullanilir",
+   "tarih": "2026-12-22",
+   "slug": "vlog-kamerasi-nasil-kullanilir-baslangic-rehberi-ve-ipuclari"
+  },
+  {
+   "anahtar": "bilgi:yazi-edebiyat:yazarlik:yazarlik-atolyesi-ucretsiz",
+   "tarih": "2026-12-22",
+   "slug": "yazarlik-atolyesi-ucretsiz-kendini-gelistirmenin-yollari"
+  },
+  {
+   "anahtar": "bilgi:yazilim-kodlama:web-gelistirme:web-sitesi-gelistirme",
+   "tarih": "2026-12-22",
+   "slug": "web-sitesi-gelistirme-nasil-ogrenilir-sifirdan-kodlama-rehberi"
   }
  ],
  "talep": [

@@ -3,7 +3,7 @@ title: "LEGO & Model Ekipmanı Alırken Yapılan 7 Hata ve Nasıl Kaçınılır"
 slug: "lego-model-ekipmani-alirken-yapilan-7-hata-ve-nasil-kacinilir"
 category: "koleksiyon"
 date: "2026-11-08"
-updated: "2026-11-08"
+updated: "2026-12-22"
 meta_title: "LEGO ve Model Ekipmanı Alırken 7 Hata | Hobi Bul"
 meta_description: "LEGO ve model kiti alırken bütçenizi ve vaktinizi koruyun. Lego alırken yapılan hatalar ve doğru set seçimi için pratik rehber."
 excerpt: "LEGO ve model kiti alırken bütçenizi ve vaktinizi koruyun. Lego alırken yapılan hatalar ve doğru set seçimi için pratik rehber."
@@ -15,7 +15,6 @@ image_credit_url: "https://unsplash.com/@byfortytwo?utm_source=hobibul&utm_mediu
 subcategory: "lego-model"
 draft: "false"
 ---
-
 Masanın başına hevesle oturup kutuyu açtıktan kısa süre sonra karmaşık parçalar ya da yer darlığı yüzünden hevesin kaçıyorsa yalnız değilsin. Yeni bir modele başlarken sadece kutunun üzerindeki resmin albenisine kapılmak yerine, bu seti ne amaçla aldığını ve bittiğinde nereye koyacağını baştan düşünmen gerekir.
 
 Model yapmak sabır gerektirdiği kadar doğru tercihler de ister; plansız girişilen işler genelde yarım kalmış gövdelerle ve dolap bekleyen kutularla biter. Süreci keyifli kılmak için en sık düşülen hataları bilmen ve kutu seçimini kendi beklentine göre yapman işini epey kolaylaştıracaktır.
@@ -38,7 +37,7 @@ Setin birleşim mantığı ile senin ya da hediye alacağın kişinin el beceris
 
 Bir modeli tamamlamak işin yalnızca ilk kısmıdır; asıl mesele, bittiğinde onu nereye yerleştireceğindir. Masanda ya da kitaplığında önceden yer ayarlamadıysan, o kadar emek verdiğin tasarım ya kutusuna geri döner ya da kapalı kapaklar ardında unutulup gider.
 
-Büyük ve tek parça bir gövde yerine modüler tasarımlara yönelmek, özellikle dar çalışma masalarında sana geniş hareket alanı kazandırır. Sergileme planını baştan kurarsan, ortaya çıkan işi izlemekten aldığın zevk de uzun süre devam eder.
+Büyük ve tek parça bir gövde yerine modüler tasarımlara yönelmek, özellikle dar çalışma masalarında sana geniş hareket alanı kazandırır. Sergileme planını baştan kurarsan, ortaya çıkan işi izlemekten aldığın zevk de uzun süre devam eder. Aynı pul işinin devamı [Pul Koleksiyonu Kaç Para Eder](/makale/pul-koleksiyonu-kac-para-eder/) rehberinde.
 
 ### 3. Masada veya Rafta Ayrılacak Alanı Hesaba Katmamak
 * **Neden sorun:** Çiçek ve bitki tasarımları ortama ferahlık katsa da tek parça büyük gövdeler dar masalarda monitörün önünü kapatabilir veya çalışma alanını kısıtlayabilir.

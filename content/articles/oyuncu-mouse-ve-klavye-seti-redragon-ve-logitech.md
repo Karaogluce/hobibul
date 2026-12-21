@@ -4,7 +4,7 @@ slug: "oyuncu-mouse-ve-klavye-seti-redragon-ve-logitech"
 category: "teknoloji"
 subcategory: "oyun-pc-modlama"
 date: "2026-10-28"
-updated: "2026-10-29"
+updated: "2026-12-22"
 meta_title: "Oyuncu Klavye ve Mouse: Kumara ve G213 | Hobi Bul"
 meta_description: "Oyuncu klavye ve mouse seti: Redragon K552 Kumara, Logitech G213, G102 ve G502 HERO. Mekanik ile Mech-Dome aynı şey değil."
 excerpt: "Türkçe Q istiyorsan önce dizilime bak. Kırmızı switch ile Mech-Dome aynı tık değildir."
@@ -19,7 +19,6 @@ starter_label: "Kumara K552 sayfasına bak"
 starter_text: "Mekanik ve Türkçe Q için Redragon K552-KR Kumara duruyor. Kırmızı switch, TKL ve kablolu. Sepet düğmesini sayfada kontrol et."
 draft: "false"
 ---
-
 ## Mekanik mi Sessiz mi? Klavyede Karar Verme Süreci
 
 Oyuncu seti kurarken ilk bakman gereken yer klavye dizilimi, sonra fareye geçebilirsin. Eğer klavye Türkçe Q değilse, her tuşa bastığında alışkanlıkların yüzünden tökezleyebilirsin. Bir de şu switch meselesi var; her "oyuncu klavyesi" mekanik değildir. Mekanik switch ile membran sistem aynı sesi ve hissi vermez. Kutuda veya açıklamada "mekanik" ibaresini görmüyorsan, o klavyeyi mekanik sanma.
@@ -30,7 +29,7 @@ Redragon K552 Kumara, mekanik ve kırmızı switch arayanlar için doğrudan bir
 
 ## Logitech G213: Konfor ve Sessizlik Arayanlara
 
-Logitech G213, mekanik klavye sesinden hoşlanmayanlar için üretilmiş gibi. İçindeki "Mech-Dome" tuşlar mekanik hissini taklit etmeye çalışıyor ama aslında 50 gram kuvvetle çalışan sessiz bir yapıya sahip. Yani o meşhur "tık" sesini bu klavyede duyamazsın. Üzerindeki avuç desteği ve iki kademeli açı ayarı, uzun süre oyun oynarken bileklerinin daha az yorulmasını sağlar. 
+Logitech G213, mekanik klavye sesinden hoşlanmayanlar için üretilmiş gibi. İçindeki "Mech-Dome" tuşlar mekanik hissini taklit etmeye çalışıyor ama aslında 50 gram kuvvetle çalışan sessiz bir yapıya sahip. Yani o meşhur "tık" sesini bu klavyede duyamazsın. Üzerindeki avuç desteği ve iki kademeli açı ayarı, uzun süre oyun oynarken bileklerinin daha az yorulmasını sağlar. Aynı oyun işinin devamı [Oyun Modlama Programı](/makale/oyun-modlama-programi-en-iyi-araclar-ve-baslangic-rehberi/) rehberinde.
 
 Klavyenin 60 ml dökülme testi var, bu da ufak kazalara karşı biraz daha dayanıklı olduğu anlamına geliyor. Ama dikkat et, 60 ml dediğimiz miktar bir küçük çay bardağını bile doldurmaz. Bu yüzden dayanıklı diye klavyenin başında çok rahat davranmamakta fayda var. Medya tuşları sayesinde müziği doğrudan klavyeden kontrol edebilmen de kullanım kolaylığı sağlıyor.
 

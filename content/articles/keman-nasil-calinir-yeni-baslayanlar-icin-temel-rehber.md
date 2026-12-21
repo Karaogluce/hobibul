@@ -3,7 +3,7 @@ title: "Keman Nasıl Çalınır? Yeni Başlayanlar İçin Temel Rehber"
 slug: "keman-nasil-calinir-yeni-baslayanlar-icin-temel-rehber"
 category: "muzik"
 date: "2026-12-20"
-updated: "2026-12-20"
+updated: "2026-12-22"
 meta_title: "Keman Nasıl Çalınır? Temel Başlangıç Rehberi | Hobi Bul"
 meta_description: "Keman nasıl çalınır merak ediyorsan doğru duruş, yay tutuşu, nota yerleri ve yeni başlayanlara özel tüm pratik detayları bu rehberde bulabilirsin."
 excerpt: "Keman nasıl çalınır merak ediyorsan doğru duruş, yay tutuşu, nota yerleri ve yeni başlayanlara özel tüm pratik detayları bu rehberde bulabilirsin."
@@ -15,10 +15,9 @@ image_credit_url: "https://unsplash.com/@circod?utm_source=hobibul&utm_medium=re
 subcategory: "keman-yayli"
 draft: "false"
 ---
-
 Keman çalmayı öğrenmek istiyorsan bakman gereken ilk yer parmakların değil, duruşun ve sağ kolunun rahatlığıdır. Kemanı sol köprücük kemiğinin üzerine oturtup çenenle hafifçe sabitlediğinde gövdenin seninle birlikte nefes almasına izin vermelisin. Boynunu kasmadan, omuzlarını yukarı kaldırmadan durmayı başardığında hem sol elin klavyede serbestçe gezinir hem de yayın tellere uyguladığı temas temizleşir. Perdesiz bir çalgı olduğu için ilk başta gözünü korkutabilir; fakat doğru tutuş açısını oturttuğunda ses çıkarmak düşündüğünden çok daha dengeli bir sürece dönüşür.
 
-Çoğu kişi kemanı eline alır almaz hemen sol el parmaklarını klavyeye dizip tanıdık şarkıları çalmaya çalışır. Oysa tınıyı, sesin gürlüğünü ve kalitesini asıl yöneten yer sağ elinle tuttuğun yaydır. Yayı doğru hızla çekmediğinde veya tele gereğinden fazla baskı uyguladığında çıkan o çatlak ton, hevesini hemen kırmasın. Sağ kolunun ağırlığını yayın üzerine dengeli biçimde aktarmayı öğrendiğinde, gıcırtılar yerini çok daha sıcak ve pürüzsüz seslere bırakır.
+Çoğu kişi kemanı eline alır almaz hemen sol el parmaklarını klavyeye dizip tanıdık şarkıları çalmaya çalışır. Oysa tınıyı, sesin gürlüğünü ve kalitesini asıl yöneten yer sağ elinle tuttuğun yaydır. Yayı doğru hızla çekmediğinde veya tele gereğinden fazla baskı uyguladığında çıkan o çatlak ton, hevesini hemen kırmasın. Sağ kolunun ağırlığını yayın üzerine dengeli biçimde aktarmayı öğrendiğinde, gıcırtılar yerini çok daha sıcak ve pürüzsüz seslere bırakır. Aynı klavye işinin devamı [Piyano Farkı](/makale/klavye-ile-piyano-farki-muzige-hangisiyle-baslamalisin/) rehberinde.
 
 ## Kemanda Ses Çıkarmanın ve Klavyenin Temel Yapısı
 

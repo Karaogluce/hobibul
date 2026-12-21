@@ -3,7 +3,7 @@ title: "Gitar Nasıl Çalınır? Tutuş, Temel Akor ve İlk Ritim"
 slug: "gitar-nasil-calinir"
 category: "muzik"
 date: "2026-11-02"
-updated: "2026-11-09"
+updated: "2026-12-22"
 meta_title: "Gitar Nasıl Çalınır? Akor ve Tutuş | Hobi Bul"
 meta_description: "Gitar nasıl çalınır: sandalyede tutuş, perde arkasına basış, iki temel akor ve her gün kısa ritim çalışması. Tel seçimi de burada."
 excerpt: "Tutuş, perde arkasına basış ve iki temel akor. Her gün kısa ritim, haftada bir uzun oturuştan daha hızlı oturur."
@@ -15,7 +15,7 @@ image_credit_url: "https://unsplash.com/@gabrielgurrola?utm_source=hobibul&utm_m
 subcategory: "gitar"
 draft: "false"
 ---
-Gitar çalmaya başlamak için saatlerce karmaşık nota teorisine gömülmene gerek yok. Elini klavyeye rahatça yerleştirip perdelerin hemen arkasına dik basmayı kavradığın an, telleri temiz tınlatmaya başlarsın. Başlangıçta işaret ve orta parmağını doğru perdelere koyarak iki temel akor basmak, ardından sağ elinle ritmik vuruşlar yapmak işin temelini kurmana yeter.
+Gitar çalmaya başlamak için saatlerce karmaşık nota teorisine gömülmene gerek yok. Elini klavyeye rahatça yerleştirip perdelerin hemen arkasına dik basmayı kavradığın an, telleri temiz tınlatmaya başlarsın. Başlangıçta işaret ve orta parmağını doğru perdelere koyarak iki temel akor basmak, ardından sağ elinle ritmik vuruşlar yapmak işin temelini kurmana yeter. Aynı klavye işinin devamı [Müziğe Hangisiyle Başlamalısın](/makale/klavye-ile-piyano-farki-muzige-hangisiyle-baslamalisin/) rehberinde.
 
 İlk haftalarda parmak uçlarının sızlaması son derece olağan bir durumdur. Deri sertleşene kadar parmakların tellere alışırken her gün düzenli aralıklarla çalışmak, haftada bir gün oturup saatlerce pratik yapmaktan çok daha hızlı refleks kazandırır. Kas hafızan geliştikçe tellere hiç bakmadan doğru yerlere basabildiğini fark edeceksin.
 
@@ -100,4 +100,3 @@ Elektro gitarda manyetik çekimi sağlayan nikel kaplı teller kullanılır. Sta
 Temponu düşürüp iki akor arasında sağ elini hiç durdurmadan sol el parmaklarını aynı anda kaldırmaya odaklanmalısın. Parmaklarını tellere sırayla yerleştirmek yerine, elini havada akorun basılış kalıbına sokup tek hamlede klavyeye indirmek geçişleri hızlandırır.
 
 Günde kısa da olsa düzenli pratik yap, parmak uçlarının sertleşmesine fırsat tanı ve geçişlerde ritmi hiç bozmadan akıcı çalmaya odaklan.
-

@@ -3,7 +3,7 @@ title: "Oyun Geliştirme Aşamaları"
 slug: "oyun-gelistirme-asamalari"
 category: "yazilim-kodlama"
 date: "2026-12-17"
-updated: "2026-12-20"
+updated: "2026-12-22"
 meta_title: "Oyun Geliştirme Aşamaları | Hobi Bul"
 meta_description: "Oyun geliştirme aşamaları hakkında bilmeniz gerekenler, programlama süreçleri ve proje yönetiminin temel adımları bu rehberde."
 excerpt: "Oyun geliştirme aşamaları hakkında bilmeniz gerekenler, programlama süreçleri ve proje yönetiminin temel adımları bu rehberde."
@@ -21,7 +21,7 @@ Oyun geliştirme, sıfırdan dijital bir evren inşa ederken izlenen yaratıcı 
 
 ## Temel Bilgiler
 
-Tasarım belgesi bittikten sonra işin mutfağına, yani üretim aşamasına geçilir. Bu noktada oyun motoru seçimi yapılır ve temel kodlama altyapısı kurulmaya başlanır. Oyun geliştirme süreçleri, karakterin hareket etmesi, menülerin çalışması ve skor sisteminin işlemesi gibi mekaniklerin sıfırdan yazılmasını ya da mevcut motor araçlarıyla optimize edilmesini kapsar. Kodlama yaparken sadece çalışan bir sistem kurmak yetmez; aynı zamanda gelecekte eklenecek yeni özelliklerin sistemi çökertecek bir karmaşa yaratmaması için temiz bir mimari oluşturmak gerekir.
+Tasarım belgesi bittikten sonra işin mutfağına, yani üretim aşamasına geçilir. Bu noktada oyun motoru seçimi yapılır ve temel kodlama altyapısı kurulmaya başlanır. Oyun geliştirme süreçleri, karakterin hareket etmesi, menülerin çalışması ve skor sisteminin işlemesi gibi mekaniklerin sıfırdan yazılmasını ya da mevcut motor araçlarıyla optimize edilmesini kapsar. Kodlama yaparken sadece çalışan bir sistem kurmak yetmez; aynı zamanda gelecekte eklenecek yeni özelliklerin sistemi çökertecek bir karmaşa yaratmaması için temiz bir mimari oluşturmak gerekir. Aynı Web Geliştirme işinin devamı [Web Sitesi Geliştirme Nasıl Öğrenilir](/makale/web-sitesi-gelistirme-nasil-ogrenilir-sifirdan-kodlama-rehberi/) rehberinde.
 
 Üretim evresi ilerledikçe grafik, ses ve arayüz elemanları projeye dahil edilir. Kodlar ile görsellerin birleştiği bu dönemde oyun yavaş yavaş şekillenmeye başlar. İlk başta sadece renkli kutulardan ibaret olan karakterler yerini modellere bırakır, çevre tasarımı tamamlanır ve arka plan müzikleri eklenir. Bu süreçte performans optimizasyonu büyük önem taşır; çünkü en iyi fikir bile düşük kare hızlarında çalışıyorsa oyuncuya keyif vermez. Bellek yönetimi, çizim çağrılarının azaltılması ve kodların gereksiz döngülerden arındırılması bu aşamada ele alınır.
 

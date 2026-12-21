@@ -4,7 +4,7 @@ slug: "bu-haftanin-en-cok-satan-kitaplari-2026-w52"
 category: "yazi-edebiyat"
 subcategory: "okuma"
 date: "2026-12-21"
-updated: "2026-12-21"
+updated: "2026-12-22"
 meta_title: "Bu Haftanın En Çok Satan 3 Kitabı (21 Aralık 2026)"
 meta_description: "21 Aralık 2026 Amazon.com.tr kitap çok satanlar: Portakal ve Ekmek Bıçağı, Taş Kağıt Makas, Evvel Zaman - Yılın En Çok Konuşulan Romanı."
 excerpt: "21 Aralık 2026 Amazon.com.tr kitap çok satanlar: Portakal ve Ekmek Bıçağı, Taş Kağıt Makas, Evvel Zaman - Yılın En Çok Konuşulan Romanı."
@@ -22,7 +22,7 @@ Uyum ile öfke arasında sıkışan kısa bir roman.
 
 ### Konusu
 
-Herkesin birbirine benzediği, görünmez kurallara uymanın zorunlu sayıldığı bir düzen var. Oh Yeong-a o düzenin içinde gülümseyen, alttan alan bir öğretmen; gününü başkalarının beklentisine göre kuruyor. Bu uyum onda çaresizlik ve öfke biriktiriyor. Çıkışı, dört haftalık bir duygu düzenleme programında arıyor. Program, kişiyi daha iyi bir haline taşıyacağını söylüyor. Müdahale beklenenden farklı işliyor. Yeong-a sosyal filtreleri ve yorucu sorumlulukları bırakıp ilk kez kuralsız haliyle karşılaşıyor ve toplumun dayattığı idealleri dağıtmaya yöneliyor. Bu hâl hem tehlikeli hem çekici duruyor. Cheong Ye, Kore edebiyatında öne çıkan genç yazarlar arasında anılıyor. Roman, herkesi tek tipe zorlayan toplumu ve kişinin kendi sınırını konu ediyor.
+Herkesin birbirine benzediği, görünmez kurallara uymanın zorunlu sayıldığı bir düzen var. Oh Yeong-a o düzenin içinde gülümseyen, alttan alan bir öğretmen; gününü başkalarının beklentisine göre kuruyor. Bu uyum onda çaresizlik ve öfke biriktiriyor. Çıkışı, dört haftalık bir duygu düzenleme programında arıyor. Program, kişiyi daha iyi bir haline taşıyacağını söylüyor. Müdahale beklenenden farklı işliyor. Yeong-a sosyal filtreleri ve yorucu sorumlulukları bırakıp ilk kez kuralsız haliyle karşılaşıyor ve toplumun dayattığı idealleri dağıtmaya yöneliyor. Bu hâl hem tehlikeli hem çekici duruyor. Cheong Ye, Kore edebiyatında öne çıkan genç yazarlar arasında anılıyor. Roman, herkesi tek tipe zorlayan toplumu ve kişinin kendi sınırını konu ediyor. Aynı yazarlık işinin devamı [Atölyesi Ücretsiz](/makale/yazarlik-atolyesi-ucretsiz-kendini-gelistirmenin-yollari/) rehberinde.
 
 ### Kimler sevmeli
 
