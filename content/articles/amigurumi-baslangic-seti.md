@@ -3,7 +3,7 @@ title: "Amigurumi Başlangıç Seti: İlk Alınacaklar ve Temel Teknikler"
 slug: "amigurumi-baslangic-seti"
 category: "el-sanatlari"
 date: "2026-11-20"
-updated: "2026-11-20"
+updated: "2026-12-23"
 meta_title: "Amigurumi Başlangıç Seti ve Temel Teknikler | Hobi Bul"
 meta_description: "Amigurumi başlangıç seti: tığ, ip ve işaretleyici. Sihirli halka gibi temel teknik ve ilk parçada neyin şart olduğu. Numara uydurulmaz."
 excerpt: "Amigurumi başlangıç seti: tığ, ip ve işaretleyici. Sihirli halka gibi temel teknik ve ilk parçada neyin şart olduğu. Numara uydurulmaz."
@@ -15,8 +15,7 @@ image_credit_url: "https://unsplash.com/@a_preusser?utm_source=hobibul&utm_mediu
 subcategory: "orgu-tig"
 draft: "false"
 ---
-
-Amigurumi başlangıç seti arayışındaysan, karşında duran renkli ip yumakları ve tığ yığınları gözünü korkutmasın çünkü doğru parçaları seçmek işin en eğlenceli kısmıdır. Boş vakitlerini değerlendirmek ya da sevdiklerine kendi el emeğinle sevimli oyuncaklar örmek istiyorsan, bu işe başlarken karmaşık malzemelere ihtiyacın yok. Sadece birkaç temel araçla hemen bugünden başlayabilir, minik ilmeklerin arasına hayal gücünü katabilirsin.
+Amigurumi başlangıç seti arayışındaysan, karşında duran renkli ip yumakları ve tığ yığınları gözünü korkutmasın çünkü doğru parçaları seçmek işin en eğlenceli kısmıdır. Boş vakitlerini değerlendirmek ya da sevdiklerine kendi el emeğinle sevimli oyuncaklar örmek istiyorsan, bu işe başlarken karmaşık malzemelere ihtiyacın yok. Sadece birkaç temel araçla hemen bugünden başlayabilir, minik ilmeklerin arasına hayal gücünü katabilirsin. Aynı Deri İşçiliği işinin devamı [deri işçiliği atölyesi](/makale/deri-isciligi-atolyesi-ile-kendi-tasarimlarini-nasil-yaparsin/) rehberinde.
 
 > Amigurumiye başlamak için bir tığ, amigurumiye uygun pamuklu veya akrilik ip, dolgu elyafı, güvenlik gözleri, sayı işaretleyici ve yün iğnesi yeterlidir. Tığ numarasını ipin önerdiği numaradan biraz küçük seçmek, dolgunun dışarı görünmemesi için sık bir doku sağlar. Hazır kitler bu malzemeleri tek pakette sunar.
 

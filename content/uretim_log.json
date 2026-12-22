@@ -106,7 +106,13 @@
   "bilgi:koleksiyon:pul-para:pul-koleksiyonu-kac-para-eder",
   "bilgi:seyahat-gezi:vlog:vlog-kamerasi-nasil-kullanilir",
   "bilgi:yazi-edebiyat:yazarlik:yazarlik-atolyesi-ucretsiz",
-  "bilgi:yazilim-kodlama:web-gelistirme:web-sitesi-gelistirme"
+  "bilgi:yazilim-kodlama:web-gelistirme:web-sitesi-gelistirme",
+  "bilgi:spor-fitness:yuzme:yuzme-nasil-ogrenilir",
+  "bilgi:teknoloji:raspberry-pi-elektronik:raspberry-pi-elektronik-set",
+  "bilgi:evcil-hayvan:akvaryum:akvaryum-balik-agi",
+  "bilgi:outdoor:kampcilik:kampcilik-spor-mu",
+  "bilgi:el-sanatlari:deri-isleri:deri-isciligi-atolyesi",
+  "bilgi:sanat:kaligrafi-cizim:kaligrafi-kalemi-nasil-tutulur"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -212,7 +218,13 @@
   "tWlDIMpMnIw",
   "k1LIMMsm8bg",
   "qnm5RTmMasE",
-  "xJ_TZuEDyuo"
+  "xJ_TZuEDyuo",
+  "gRof2_Ftu7A",
+  "afZVP8xbbw0",
+  "IGhBpVA_qzw",
+  "5LHzBpiTuzQ",
+  "p2dpUK3AfCM",
+  "TKk29MxSjAA"
  ],
  "atlanan": [
   {
@@ -2404,6 +2416,16 @@
    "anahtar": "bilgi:yazilim-kodlama:web-gelistirme:web-gelistirme-araclari",
    "neden": "kısa (660 kelime, güvenlik tabanı 800)",
    "tarih": "2026-12-22"
+  },
+  {
+   "anahtar": "bilgi:outdoor:kampcilik:kampcilik-ile-ilgili-bilgiler",
+   "neden": "kısa (667 kelime, güvenlik tabanı 800)",
+   "tarih": "2026-12-23"
+  },
+  {
+   "anahtar": "bilgi:outdoor:kampcilik:kampcilik-icin-gerekli-malzemeler",
+   "neden": "kısa (726 kelime, güvenlik tabanı 800)",
+   "tarih": "2026-12-23"
   }
  ],
  "makaleler": [
@@ -2926,6 +2948,36 @@
    "anahtar": "bilgi:yazilim-kodlama:web-gelistirme:web-sitesi-gelistirme",
    "tarih": "2026-12-22",
    "slug": "web-sitesi-gelistirme-nasil-ogrenilir-sifirdan-kodlama-rehberi"
+  },
+  {
+   "anahtar": "bilgi:spor-fitness:yuzme:yuzme-nasil-ogrenilir",
+   "tarih": "2026-12-23",
+   "slug": "yuzme-nasil-ogrenilir-sifirdan-baslayanlar-icin-temel-rehber"
+  },
+  {
+   "anahtar": "bilgi:teknoloji:raspberry-pi-elektronik:raspberry-pi-elektronik-set",
+   "tarih": "2026-12-23",
+   "slug": "raspberry-pi-elektronik-seti-ile-neler-yapabilirsiniz"
+  },
+  {
+   "anahtar": "bilgi:evcil-hayvan:akvaryum:akvaryum-balik-agi",
+   "tarih": "2026-12-23",
+   "slug": "akvaryum-balik-agi-nasil-secilir-dogru-model-secimi"
+  },
+  {
+   "anahtar": "bilgi:outdoor:kampcilik:kampcilik-spor-mu",
+   "tarih": "2026-12-23",
+   "slug": "kampcilik-spor-mu-kamp-yapmanin-fiziksel-ve-zihinsel-faydalari"
+  },
+  {
+   "anahtar": "bilgi:el-sanatlari:deri-isleri:deri-isciligi-atolyesi",
+   "tarih": "2026-12-23",
+   "slug": "deri-isciligi-atolyesi-ile-kendi-tasarimlarini-nasil-yaparsin"
+  },
+  {
+   "anahtar": "bilgi:sanat:kaligrafi-cizim:kaligrafi-kalemi-nasil-tutulur",
+   "tarih": "2026-12-23",
+   "slug": "kaligrafi-kalemi-nasil-tutulur-dogru-teknikler-ve-ipuclari"
   }
  ],
  "talep": [

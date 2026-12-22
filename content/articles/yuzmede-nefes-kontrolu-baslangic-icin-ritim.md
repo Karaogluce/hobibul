@@ -3,7 +3,7 @@ title: "Yüzmede Nefes Kontrolü: Başlangıç İçin Ritim"
 slug: "yuzmede-nefes-kontrolu-baslangic-icin-ritim"
 category: "spor-fitness"
 date: "2026-11-20"
-updated: "2026-11-20"
+updated: "2026-12-23"
 meta_title: "Yüzmede Nefes Kontrolü: Başlangıç İçin Ritim | Hobi Bul"
 meta_description: "Yüzmede nefes kontrolü ve doğru ritim oluşturma yöntemleri. Su altında rahat hareket etmek ve kondisyonu artırmak için pratik ipuçları."
 excerpt: "Yüzmede nefes kontrolü ve doğru ritim oluşturma yöntemleri. Su altında rahat hareket etmek ve kondisyonu artırmak için pratik ipuçları."
@@ -15,14 +15,13 @@ image_credit_url: "https://unsplash.com/@marcusxsnapz?utm_source=hobibul&utm_med
 subcategory: "yuzme"
 draft: "false"
 ---
-
 Yüzmede nefes kontrolü, havuz kulvarında metreleri devirirken ya da açık suda ilerlerken işin en çok tıkanılan kısmıdır; çünkü vücut suyun altındayken nefes verme ve su üstüne çıkınca hızlıca alma dengesini kurmak ilk başta karmaşık gelebilir. Kulvara yeni adım atan pek çok kişi kol hareketlerine odaklanırken nefes almayı unuttuğu için kısa sürede tıkanır ve antrenmanını yarım bırakmak zorunda kalır. Oysa mesele kas gücünden ziyade, nefesi suya nasıl bıraktığınla ve kafanı hangi açıyla çevirdiğinle ilgilidir. Su üstündeyken koca bir nefes almaya çalışmak yerine, su altındayken burnundan yavaşça kabarcıklar çıkararak akciğerleri boşaltmak ritmin anahtarıdır.
 
 ## Temel Bilgiler
 
 Haftada birkaç kez kapalı bir yüzme havuzu yolunu tutuyorsan, suyun kaldırma kuvvetine alışmak kadar solunum zamanlamasını oturtmak da zaman alır. Yüzme bilmeyen kalmasın mottosuyla açılan kurslarda eğitmenlerin ilk öğrettiği şey, kafayı sudan çıkarıp nefes almak değil, tam tersine yüzü suya gömüp suyu üflemektir. Akciğerlerindeki havayı tamamen boşaltmadan yeni nefes almaya çalışmak panik yaratır ve kalp atış hızını gereksiz yere yükseltir. Su altındayken burnundan düzenli bir akışla hava bırakırsan, başını yana çevirdiğin an tek yapman gereken şey ağzından hızlıca taze hava çekmek olur. 
 
-Bu dengeyi kurarken yüzme tahtası gibi temel yardımcılar bacak vuruşuna odaklanmanı sağlarken nefes kaygısını ortadan kaldırır. Ellerini tahtanın ucuna uzatıp yüzünü suya bırakarak sadece nefes verme ve alma döngüsüne konsantre olabilirsin. Serbest stilde her iki ya da üç kol çekişinde bir nefes almak, vücudun bir tarafına aşırı yük binmesini engeller. Başını omzunun üzerinden geriye doğru değil, vücudun uzun ekseniyle birlikte hafifçe döndürmelisin; aksi takdirde kalça düşer ve suyun direncini artırırsın.
+Bu dengeyi kurarken yüzme tahtası gibi temel yardımcılar bacak vuruşuna odaklanmanı sağlarken nefes kaygısını ortadan kaldırır. Ellerini tahtanın ucuna uzatıp yüzünü suya bırakarak sadece nefes verme ve alma döngüsüne konsantre olabilirsin. Serbest stilde her iki ya da üç kol çekişinde bir nefes almak, vücudun bir tarafına aşırı yük binmesini engeller. Başını omzunun üzerinden geriye doğru değil, vücudun uzun ekseniyle birlikte hafifçe döndürmelisin; aksi takdirde kalça düşer ve suyun direncini artırırsın. Aynı yüzme işinin devamı [Yüzme Nasıl Öğrenilir](/makale/yuzme-nasil-ogrenilir-sifirdan-baslayanlar-icin-temel-rehber/) rehberinde.
 
 ## Kimler İçin Uygun, Kimler İçin Değil?
 

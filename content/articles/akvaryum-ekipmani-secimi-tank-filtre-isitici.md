@@ -3,7 +3,7 @@ title: "Akvaryum Ekipmanı Seçimi: Tank, Filtre, Isıtıcı ve Hava Pompası"
 slug: "akvaryum-ekipmani-secimi-tank-filtre-isitici"
 category: "evcil-hayvan"
 date: "2026-11-02"
-updated: "2026-12-19"
+updated: "2026-12-23"
 meta_title: "Akvaryum Seçimi: Tank, Filtre, Isıtıcı, Pompa | Hobi Bul"
 meta_description: "Akvaryum kurarken hangi tank, filtre, ısıtıcı ve hava pompasını seçmelisin? Oda ve canlı türüne göre karşılaştırmalı rehber."
 excerpt: "Akvaryum kurarken hangi tank, filtre, ısıtıcı ve hava pompasını seçmelisin? Oda ve canlı türüne göre karşılaştırmalı rehber."
@@ -15,7 +15,7 @@ image_credit_url: "https://unsplash.com/@jokostudios?utm_source=hobibul&utm_medi
 subcategory: "akvaryum"
 draft: "false"
 ---
-Sucul canlı beslemeye başlarken en sık yapılan hata, rastgele ekipmanları bir araya getirip tankın biyolojik dengesini riske atmaktır. Petshop raflarında gördüğün her filtre ya da aydınlatma senin kuracağın hacme uyum sağlamayabilir. Sağlıklı bir akvaryum düzeni kurmanın yolu, besleyeceğin balık sayısını ve tankın litresini baştan belirleyip bu ölçülere uygun temel malzemeleri seçmekten geçer. Aynı akvaryum işinin devamı [Akvaryum Balık Ekipmanları](/makale/en-iyi-akvaryum-balik-ekipmanlari-2026-alim-rehberi/) rehberinde. Aynı başlık altındaki diğer rehberler [Akvaryum & Balık](/kategori/evcil-hayvan/akvaryum/) sayfasında. Aynı akvaryum işinin devamı [Akvaryum Balık Ekipmanı](/makale/akvaryum-balik-ekipmani-alirken-yapilan-7-hata-ve-nasil-kacinilir/) rehberinde.
+Sucul canlı beslemeye başlarken en sık yapılan hata, rastgele ekipmanları bir araya getirip tankın biyolojik dengesini riske atmaktır. Petshop raflarında gördüğün her filtre ya da aydınlatma senin kuracağın hacme uyum sağlamayabilir. Sağlıklı bir akvaryum düzeni kurmanın yolu, besleyeceğin balık sayısını ve tankın litresini baştan belirleyip bu ölçülere uygun temel malzemeleri seçmekten geçer. Aynı akvaryum işinin devamı [Akvaryum Balık Ekipmanları](/makale/en-iyi-akvaryum-balik-ekipmanlari-2026-alim-rehberi/) rehberinde. Aynı başlık altındaki diğer rehberler [Akvaryum & Balık](/kategori/evcil-hayvan/akvaryum/) sayfasında. Aynı akvaryum işinin devamı [Akvaryum Balık Ekipmanı](/makale/akvaryum-balik-ekipmani-alirken-yapilan-7-hata-ve-nasil-kacinilir/) rehberinde. Aynı akvaryum işinin devamı [Akvaryum Balık Ağı Nasıl Seçilir](/makale/akvaryum-balik-agi-nasil-secilir-dogru-model-secimi/) rehberinde.
 
 Hacme uygun filtre seçimi suyun berrak kalmasını sağlarken, sabit sıcaklık sunan bir ısıtıcı da canlıların bağışıklığını korur. Malzeme listeni netleştirmeden alışverişe çıkarsan yetersiz motorlar ya da uyumsuz parçalar yüzünden kısa sürede sorun yaşayabilirsin.
 

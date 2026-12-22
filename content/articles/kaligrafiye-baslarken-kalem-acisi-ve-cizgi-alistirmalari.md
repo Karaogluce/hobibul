@@ -3,7 +3,7 @@ title: "Kaligrafiye Başlarken Kalem Açısı ve Çizgi Alıştırmaları"
 slug: "kaligrafiye-baslarken-kalem-acisi-ve-cizgi-alistirmalari"
 category: "sanat"
 date: "2026-11-20"
-updated: "2026-11-20"
+updated: "2026-12-23"
 meta_title: "Kaligrafi: Kalem Açısı ve Çizgi Alıştırmaları | Hobi Bul"
 meta_description: "Kaligrafi kalem açısı ve temel çizgi alıştırmaları ile harf hatlarını düzgün kurun, el becerinizi geliştirin. Yeni başlayan için artı ve eksi notu da var."
 excerpt: "Kaligrafi kalem açısı ve temel çizgi alıştırmaları ile harf hatlarını düzgün kurun, el becerinizi geliştirin. Yeni başlayan için artı ve eksi notu da var."
@@ -15,8 +15,7 @@ image_credit_url: "https://unsplash.com/@aaronburden?utm_source=hobibul&utm_medi
 subcategory: "kaligrafi-cizim"
 draft: "false"
 ---
-
-Kaligrafi kalem açısı, kağıt üzerindeki ilk çizgiyi çekerken elinin aldığı eğimi doğrudan belirleyen en temel detaydır. Masanın başına oturup mürekkebi hazırladığında, ucun kağıda tam olarak hangi derecede temas edeceği, çizeceğin hattın kalın veya ince çıkmasını sağlar. Yanlış bir eğimle başlarsan, ne kadar sabırlı olursan ol harfler birbirine uyum sağlayamaz ve o aradığın akıcı görünüm bir türlü ortaya çıkmaz.
+Kaligrafi kalem açısı, kağıt üzerindeki ilk çizgiyi çekerken elinin aldığı eğimi doğrudan belirleyen en temel detaydır. Masanın başına oturup mürekkebi hazırladığında, ucun kağıda tam olarak hangi derecede temas edeceği, çizeceğin hattın kalın veya ince çıkmasını sağlar. Yanlış bir eğimle başlarsan, ne kadar sabırlı olursan ol harfler birbirine uyum sağlayamaz ve o aradığın akıcı görünüm bir türlü ortaya çıkmaz. Aynı kaligrafi işinin devamı [Kaligrafi Kalemi Nasıl Tutulur](/makale/kaligrafi-kalemi-nasil-tutulur-dogru-teknikler-ve-ipuclari/) rehberinde.
 
 Eline ilk kez bir kaligrafi aracı aldığında, çizgilerin düz ve pürüzsüz çıkması için kas hafızasının henüz oluşmadığını fark edersin. Sayfanın üzerine dikey çizgiler çizmeyi deneyerek işe koyulabilirsin; böylece kalemin kağıtla olan sürtünmesini hissedersin. Kolunu sıkarak değil, bileğini ve dirseğini birlikte hareket ettirerek kağıt üzerinde yumuşak geçişler denemelisin.
 

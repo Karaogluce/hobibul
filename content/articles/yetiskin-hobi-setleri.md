@@ -3,7 +3,7 @@ title: "Yetişkin Hobi Setleri: Hangisi Alınır? (Boyama, Maket, Diamond Painti
 slug: "yetiskin-hobi-setleri"
 category: "el-sanatlari"
 date: "2026-11-07"
-updated: "2026-12-17"
+updated: "2026-12-23"
 meta_title: "Yetişkin Hobi Setleri: Hangisini Almalı? | Hobi Bul"
 meta_description: "Yetişkin hobi setleri: boyama, maket, diamond painting, punch ve amigurumi. Hangisi sana ya da hediyeye uyar, derin rehber nerede durur."
 excerpt: "Yetişkin hobi setleri: boyama, maket, diamond painting, punch ve amigurumi. Hangisi sana ya da hediyeye uyar, derin rehber nerede durur."
@@ -59,7 +59,7 @@ Amigurumi setleri tığ işi kullanarak sevimli hayvan veya figürler örmenizi 
 
 ### Mum ve sabun kitleri
 
-Mum ve sabun yapım kitleri evinizde kendi kokularınızı ve renklerinizi yaratmanıza olanak tanıyan, erit ve dök mantığıyla çalışan pratik atölye setleridir. Aynı mum işinin devamı [Mum Sabun Yapımı](/makale/mum-sabun-yapimi/) rehberinde.
+Mum ve sabun yapım kitleri evinizde kendi kokularınızı ve renklerinizi yaratmanıza olanak tanıyan, erit ve dök mantığıyla çalışan pratik atölye setleridir. Aynı mum işinin devamı [Mum Sabun Yapımı](/makale/mum-sabun-yapimi/) rehberinde. Aynı Deri İşçiliği işinin devamı [işçiliği atölyesi](/makale/deri-isciligi-atolyesi-ile-kendi-tasarimlarini-nasil-yaparsin/) rehberinde.
 
 Kimyasal içermeyen, kişiselleştirilmiş ev kozmetikleri üretmek isteyenler için kokulu mum ve organik sabun kitleri keyifli bir akşam aktivitesi sunar. Malzemelerin ölçülü verilmesi sayesinde hata payı düşüktür.
 

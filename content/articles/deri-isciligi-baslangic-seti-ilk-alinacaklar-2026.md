@@ -3,7 +3,7 @@ title: "Deri İşçiliği Başlangıç Seti: İlk Alınacaklar (2026)"
 slug: "deri-isciligi-baslangic-seti-ilk-alinacaklar-2026"
 category: "el-sanatlari"
 date: "2026-10-31"
-updated: "2026-12-16"
+updated: "2026-12-23"
 meta_title: "Deri İşçiliği Başlangıç Seti: İlk Alınacaklar | Hobi Bul"
 meta_description: "Deri işçiliği başlangıç seti arayanlar için ilk alınacak aletler, temel malzemeler ve paket önerileri bu rehberde detaylarıyla inceleniyor."
 excerpt: "Deri işçiliği başlangıç seti arayanlar için ilk alınacak aletler, temel malzemeler ve paket önerileri bu rehberde detaylarıyla inceleniyor."
@@ -22,7 +22,7 @@ Kendi cüzdanını, kartlığını ya da anahtarlığını dikmek isteyen herkes
 
 ## Satın Almadan Önce Nelere Bakmalı?
 
-Masanın başına geçip ilk deri parçanı kesmeden önce, elindeki malzemenin ve aletlerin ne işe yaradığını iyi kavramalısın. Deri işlemeye niyetlendiğinde karşına ilk çıkacak ayrım deri türüdür. Piyasada kimyasal yöntemlerle işlenmiş krom deriler ile bitkisel yöntemlerle tabaklanmış ve kısaca veg-tan olarak anılan deriler bulunur. Kendi tasarımlarını şekillendirmek, üzerine motif işlemek ya da kenarlarını parlatmak istiyorsan bitkisel tabaklanmış derilere yönelmelisin. Krom deriler yumuşak yapısıyla ceket ya da döşemeye uygun olsa da el aletleriyle kenar düzeltme ve kalıp verme çalışmalarında seni fazlasıyla zorlar.
+Masanın başına geçip ilk deri parçanı kesmeden önce, elindeki malzemenin ve aletlerin ne işe yaradığını iyi kavramalısın. Deri işlemeye niyetlendiğinde karşına ilk çıkacak ayrım deri türüdür. Piyasada kimyasal yöntemlerle işlenmiş krom deriler ile bitkisel yöntemlerle tabaklanmış ve kısaca veg-tan olarak anılan deriler bulunur. Kendi tasarımlarını şekillendirmek, üzerine motif işlemek ya da kenarlarını parlatmak istiyorsan bitkisel tabaklanmış derilere yönelmelisin. Krom deriler yumuşak yapısıyla ceket ya da döşemeye uygun olsa da el aletleriyle kenar düzeltme ve kalıp verme çalışmalarında seni fazlasıyla zorlar. Aynı Deri İşçiliği işinin devamı [Deri İşçiliği Atölyesi](/makale/deri-isciligi-atolyesi-ile-kendi-tasarimlarini-nasil-yaparsin/) rehberinde.
 
 Alet tarafında ise en sık düşülen tuzak, ucuz metal alaşımlardan üretilmiş ve eline oturmayan parçaları topluca almaktır. Kesim aletinin yeterince keskin olmaması yalnızca deriyi yıpratmakla kalmaz, aynı zamanda elini kaydırmana ve güvenlik riskleri yaşamana neden olur. Sağlam çelikten imal edilmiş kesici ve kenar alıcılar, derinin liflerini ezmeden tek hamlede keser. [Deri İşçiliği](/kategori/el-sanatlari/deri-isleri/) alanında ilerlemek istiyorsan, elindeki bıçağın ve kenar aletinin bilenmeye uygun yapıda olması uzun vadede işini çok kolaylaştıracaktır.
 
