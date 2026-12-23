@@ -4,7 +4,7 @@ slug: "dj-kontrol-cihazi-secimi-yeni-baslayanlar"
 category: "muzik"
 subcategory: "dj-produksiyon"
 date: "2026-10-28"
-updated: "2026-11-09"
+updated: "2026-12-24"
 meta_title: "DJ Kontrol Cihazı: DDJ-FLX4 ve Numark Rehberi | Hobi Bul"
 meta_description: "DJ kontrol cihazı seçimi: Pioneer DDJ-FLX4, Numark Party Mix III, MixTrack Go ve Mixtrack Pro FX. Kutuda yazılım var mı, onu kontrol et."
 excerpt: "İlk kontrol cihazında kanal sayısı yetmez. Kutuda hangi yazılım var, ona bak. Serato her kutuda yok."
@@ -29,7 +29,7 @@ Pioneer DDJ-FLX4 aldığında rekordbox DJ kutudan dahil çıkıyor ama iş Sera
 
 Party Mix III, MixTrack Go ve Mixtrack Pro FX modellerinin üçü de Serato DJ Lite ile geliyor. Hatta ilk ikisi Algoriddim djay ile de uyumlu. Burada önemli olan şu: Aynı akşam hem rekordbox hem Serato kurmaya çalışma. Birini seçip onun üzerinden gitmezsen, öteki yazılımın kısa yolları ve mantığı eline ayağına dolaşır.
 
-Bilgisayarının işletim sistemi de önemli. FLX4 için Windows 10-11 veya macOS 10.15-11.2 gibi spesifik sürümler belirtilmiş. Eğer sistemin bunlardan çok daha yeniyse, "nasıl olsa çalışır" demeyip bir kontrol etmende fayda var. Bu arada kulaklık genelde ayrı satılır. Katalogda Audio-Technica ATH-M50x gibi kapalı ve katlanabilir modeller öneriliyor ama bunların kablo yapısı özeldir ve kafayı biraz sıkabilir, bunu da aklında tut. Müzik ekipmanları hakkında daha geniş bir perspektif istersen [DJ ve prodüksiyon](/kategori/muzik/dj-produksiyon/) kategorisine göz atabilirsin; ama gitar gibi başka bir dünyaya niyetin varsa seni [elektro gitar seti](/makale/elektro-gitar-baslangic-seti-gitar-amfi-ve-ilk-pedal/) yazısına alalım. Aynı DJ işinin devamı [İlk Alınacak Ekipmanlar](/makale/dj-produksiyon-icin-yeni-baslayanlar-rehberi-ilk-alinacak-ekipmanlar/) rehberinde.
+Bilgisayarının işletim sistemi de önemli. FLX4 için Windows 10-11 veya macOS 10.15-11.2 gibi spesifik sürümler belirtilmiş. Eğer sistemin bunlardan çok daha yeniyse, "nasıl olsa çalışır" demeyip bir kontrol etmende fayda var. Bu arada kulaklık genelde ayrı satılır. Katalogda Audio-Technica ATH-M50x gibi kapalı ve katlanabilir modeller öneriliyor ama bunların kablo yapısı özeldir ve kafayı biraz sıkabilir, bunu da aklında tut. Müzik ekipmanları hakkında daha geniş bir perspektif istersen [DJ ve prodüksiyon](/kategori/muzik/dj-produksiyon/) kategorisine göz atabilirsin; ama gitar gibi başka bir dünyaya niyetin varsa seni [elektro gitar seti](/makale/elektro-gitar-baslangic-seti-gitar-amfi-ve-ilk-pedal/) yazısına alalım. Aynı DJ işinin devamı [İlk Alınacak Ekipmanlar](/makale/dj-produksiyon-icin-yeni-baslayanlar-rehberi-ilk-alinacak-ekipmanlar/) rehberinde. Aynı DJ işinin devamı [prodüksiyon eğitimi](/makale/dj-produksiyon-egitimi-ile-kendi-muziklerini-nasil-uretirsin/) rehberinde.
 
 ## Pioneer DDJ-FLX4: Rekordbox ile Öğrenmek
 
@@ -133,4 +133,3 @@ Stok ve fiyat durumuna göre seçimini yapabilirsin ama temel ayrım şu şekild
 | **Performans ve Görsellik** | [Party Mix III](aff://numark-party-mix-iii) veya [Pro FX](aff://numark-mixtrack-pro-fx) | 16 pad, ışıklar veya büyük jog’lar. |
 
 Tavsiyem, önce hangi yazılımı kullanacağına karar ver. Rekordbox istiyorsan FLX4, "ben Serato ile başlayacağım ve cihazım hafif olsun" diyorsan Go modeline yönel. Görsellik ve bol pad istiyorsan Party Mix III tam o boşluğu dolduruyor.
-

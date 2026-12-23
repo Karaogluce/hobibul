@@ -115,7 +115,10 @@
   "bilgi:sanat:kaligrafi-cizim:kaligrafi-kalemi-nasil-tutulur",
   "bilgi:spor-fitness:evde-fitness:evde-fitness-aletleri",
   "bilgi:koleksiyon:puzzle:puzzle-alt-tablasi",
-  "bilgi:el-sanatlari:orgu-tig:orgu-tig-isi-bebek-battaniye-modelleri"
+  "bilgi:el-sanatlari:orgu-tig:orgu-tig-isi-bebek-battaniye-modelleri",
+  "bilgi:muzik:dj-produksiyon:dj-produksiyon-egitimi",
+  "bilgi:bilim-astronomi:teleskop-astronomi:ilk-teleskopla-ay-gozlemi-baslangic-icin-rehber",
+  "bilgi:bahce-bitki:ev-bitkileri:ev-bitkileri-agac"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -230,7 +233,10 @@
   "TKk29MxSjAA",
   "t65cRTlG9kk",
   "WPNyo1vrdw0",
-  "pifMW-o5fQ4"
+  "pifMW-o5fQ4",
+  "Sby_GQz1-5E",
+  "JUh8kYEauFs",
+  "vuovi2aRFhU"
  ],
  "atlanan": [
   {
@@ -3039,6 +3045,21 @@
    "anahtar": "bilgi:el-sanatlari:orgu-tig:orgu-tig-isi-bebek-battaniye-modelleri",
    "tarih": "2026-12-24",
    "slug": "bebek-battaniye-modelleri-orgu-ve-tig-isi-fikirleri"
+  },
+  {
+   "anahtar": "bilgi:muzik:dj-produksiyon:dj-produksiyon-egitimi",
+   "tarih": "2026-12-24",
+   "slug": "dj-produksiyon-egitimi-ile-kendi-muziklerini-nasil-uretirsin"
+  },
+  {
+   "anahtar": "bilgi:bilim-astronomi:teleskop-astronomi:ilk-teleskopla-ay-gozlemi-baslangic-icin-rehber",
+   "tarih": "2026-12-24",
+   "slug": "ilk-teleskopla-ay-gozlemi-baslangic-icin-rehber"
+  },
+  {
+   "anahtar": "bilgi:bahce-bitki:ev-bitkileri:ev-bitkileri-agac",
+   "tarih": "2026-12-24",
+   "slug": "ev-bitkileri-agac-turleri-nelerdir-ic-mekanda-yetisenler"
   }
  ],
  "talep": [

@@ -3,7 +3,7 @@ title: "Teleskop Astronomi Fizik"
 slug: "teleskop-astronomi-fizik"
 category: "bilim-astronomi"
 date: "2026-12-15"
-updated: "2026-12-21"
+updated: "2026-12-24"
 meta_title: "Teleskop Astronomi Fizik | Hobi Bul"
 meta_description: "Teleskop, astronomi ve fizik ilkelerini birleştirerek gökyüzünü gözlemlemenin püf noktalarını ve cihaz seçiminde dikkat edilmesi gerekenleri öğrenin."
 excerpt: "Teleskop, astronomi ve fizik ilkelerini birleştirerek gökyüzünü gözlemlemenin püf noktalarını ve cihaz seçiminde dikkat edilmesi gerekenleri öğrenin."
@@ -23,7 +23,7 @@ Optik sistemlerin arkasındaki fizik kuralları, gökyüzünden gelen fotonları
 
 Balkonuna veya bahçene kurduğun bir optik sistemle ilk defa Ay kraterlerini incelediğinde, ışığın kırılma ve odaklanma süreçlerinin ellerinin altında nasıl çalıştığını fark edersin. Teleskop yapımı veya ev yapımı optik denemelerle ilgilenenler, aynaların eğrilik yarıçapı ve odak uzaklığı gibi kavramların teoriden ibaret olmadığını, hesaplamalar gerektirdiğini anlarlar. Tarihsel süreçte teleskopu kim icat etti sorusunun yanıtı gözlükçülere uzansa da, bu aletlerin fiziksel temellerini oturtan isimlerin başında Galileo ve Newton gelir. Newton, merceklerin yarattığı renk sapmalarını çözmek için aynalı sistemi geliştirerek optik alanında yeni bir sayfa açmıştır.
 
-Optik düzeneklerin içinde yer alan bileşenler, birbirleriyle uyum içinde çalışmak zorundadır. Örneğin, odak uzaklığı büyük olan bir sistem yüksek büyütme sağlasa da, ışık toplama kapasitesi ve görüş alanı daralır. Bu dengeyi kurarken kategorideki diğer rehberlere göz atabilir, ışık kirliliğinin gözlem kalitesine olan etkilerini optik veriler ışığında inceleyebilirsin. Fiziksel sınırların dışına çıkmak optik olarak mümkün değildir; bu yüzden cihazın çapı büyüdükçe toplandığı ışık miktarı ve elde edilen detay artar.
+Optik düzeneklerin içinde yer alan bileşenler, birbirleriyle uyum içinde çalışmak zorundadır. Örneğin, odak uzaklığı büyük olan bir sistem yüksek büyütme sağlasa da, ışık toplama kapasitesi ve görüş alanı daralır. Bu dengeyi kurarken kategorideki diğer rehberlere göz atabilir, ışık kirliliğinin gözlem kalitesine olan etkilerini optik veriler ışığında inceleyebilirsin. Fiziksel sınırların dışına çıkmak optik olarak mümkün değildir; bu yüzden cihazın çapı büyüdükçe toplandığı ışık miktarı ve elde edilen detay artar. Aynı teleskop işinin devamı [İlk Teleskopla Ay Gözlemi](/makale/ilk-teleskopla-ay-gozlemi-baslangic-icin-rehber/) rehberinde.
 
 Işığın dalga boyu ve atmosferik kırılma gibi fiziksel etkenler, gözlem yapılan yerin rakımını ve hava koşullarını doğrudan önemli hale getirir. Yüksek dağ tepelerine kurulan profesyonel gözlemevleri, atmosfer tabakasının kalınlığını en aza indirmek ve yıldızların titremesini önlemek için bu coğrafi konumlarda yer alır. Amatör gözlemciler de benzer şekilde, şehir ışıklarından uzak yüksek plateau bölgelerini tercih ederek teleskoplarının teorik sınırlarına daha yakın performans elde ederler.
 

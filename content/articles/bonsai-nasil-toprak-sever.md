@@ -3,7 +3,7 @@ title: "Bonsai nasıl toprak sever?"
 slug: "bonsai-nasil-toprak-sever"
 category: "bahce-bitki"
 date: "2026-11-09"
-updated: "2026-11-09"
+updated: "2026-12-24"
 meta_title: "Bonsai nasıl toprak sever? | Hobi Bul"
 meta_description: "Bonsai nasıl toprak sever öğrenin. Drenaj, saksı seçimi ve bonsai ağacı bakımı için doğru toprak yapısı hakkında pratik rehber."
 excerpt: "Bonsai nasıl toprak sever öğrenin. Drenaj, saksı seçimi ve bonsai ağacı bakımı için doğru toprak yapısı hakkında pratik rehber."
@@ -17,7 +17,7 @@ draft: "false"
 ---
 Bonsai yetiştirmeye heves ettiysen aklında tutman gereken ilk şey, bu ağaçların klasik bahçe toprağında ya da marketten aldığın torfta sağlıklı kalamayacağıdır. Minyatür bir saksıda köklerin ihtiyacı olan temel şey, nemi tutarken fazla suyu hızla dışarı atan, havadar ve tanecikli bir yapıdır. Sulama yaptığın anda su yüzeyde çamurlaşıp kalmıyorsa ve saksı deliklerinden derhal süzülüyorsa doğru bir zemin kurmuşsun demektir. Aynı başlık altındaki diğer rehberler [Bahçe & Bitki notları](/kategori/bahce-bitki/) sayfasında. [Bonsai notları](/kategori/bahce-bitki/bonsai/) bu parçanın yanındaki seçimleri topluyor.
 
-Sığ saksılarda yaşayan minyatür ağaçlar çok dar bir hacimde kök geliştirmek zorunda kalır. Sıkışan ve çamurlaşan bir toprakta kökler havasız kalıp çürür; gereğinden fazla kaba ve gevşek bir harçta ise ne nem tutunabilir ne de bitki beslenebilir. Buradaki asıl mesele, ağacın köklerine hem yetecek kadar nem hem de rahat nefes alacak gözenekli boşluklar bırakabilmektir.
+Sığ saksılarda yaşayan minyatür ağaçlar çok dar bir hacimde kök geliştirmek zorunda kalır. Sıkışan ve çamurlaşan bir toprakta kökler havasız kalıp çürür; gereğinden fazla kaba ve gevşek bir harçta ise ne nem tutunabilir ne de bitki beslenebilir. Buradaki asıl mesele, ağacın köklerine hem yetecek kadar nem hem de rahat nefes alacak gözenekli boşluklar bırakabilmektir. Aynı Ev Bitkileri işinin devamı [Türleri Nelerdir](/makale/ev-bitkileri-agac-turleri-nelerdir-ic-mekanda-yetisenler/) rehberinde.
 
 ## Bonsai Toprağında Drenaj ve Tane Yapısı Neden Kritik?
 
@@ -86,4 +86,3 @@ Toprak yüzeyine parmağınla dokunduğunda nem hissetmiyorsan ve toprağın ren
 ---
 
 Bonsai bakımında ağacın ömrünü belirleyen asıl unsur, köklerin ne kadar rahat nefes alabildiğidir. Saksı altındaki tahliye deliklerini mutlaka açık tut, su tutuculuk ile havalanma dengesini ağacının türüne göre ayarla ve kökleri çamur içinde bırakmayacak süzek karışımları tercih et.
-

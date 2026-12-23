@@ -3,7 +3,7 @@ title: "Ev Bitkileri Nasıl Bakılır?"
 slug: "ev-bitkileri-nasil-bakilir"
 category: "bahce-bitki"
 date: "2026-12-15"
-updated: "2026-12-15"
+updated: "2026-12-24"
 meta_title: "Ev Bitkileri Nasıl Bakılır? | Hobi Bul"
 meta_description: "Ev bitkileri nasıl bakılır sorusunun yanıtını, doğru sulama, toprak seçimi ve bakım ipuçlarıyla [Ev Bitkileri](/kategori/bahce-bitki/ev-bitkileri/) rehberinde."
 excerpt: "Ev bitkileri nasıl bakılır sorusunun yanıtını, doğru sulama, toprak seçimi ve bakım ipuçlarıyla [Ev Bitkileri](/kategori/bahce-bitki/ev-bitkileri/) rehberinde."
@@ -15,7 +15,6 @@ image_credit_url: "https://unsplash.com/@luisabrimble?utm_source=hobibul&utm_med
 subcategory: "ev-bitkileri"
 draft: "false"
 ---
-
 Ev bitkilerine bakmak, salonun köşesini yeşilliklerle doldurup da her aldığı çiçeği birkaç hafta içinde kurutan herkesin ortak derdidir. Salonun bir köşesine yerleştirdiğin o zarif yapraklı dostun yaprakları sararmaya başladıysa, muhtemelen sulama rutununda ya da ışık dengesinde küçük bir yanlışlık yapıyorsun demektir. Çiçekçiden aldığın o canlı görünümü korumak, bitkinin doğasını ev ortamında taklit etmekten geçer. Saksı değişiminden gübreleme zamanına kadar atacağın her doğru adım, yaprakların cansızlaşmasını engeller ve bitkinin evine uyum sağlamasını kolaylaştırır.
 
 ## Ev Bitkileri İçin Doğru Yer ve Toprak Seçimi
@@ -32,7 +31,7 @@ Bitkilerin kök yapısı geliştikçe mevcut saksı onlara dar gelmeye başlar v
 
 Evde bitki yetiştirmek, günün yorgunluğunu toprakla uğraşarak atmak isteyenler için güzel bir meditasyon aracıdır; ancak her ev tipi bu sorumluluğu kaldıramaz. Sık seyahat eden, günlerce evde bulunmayan ya da bitkilerin su saatini sürekli unuttuysan, ev bitkileri senin için hayal kırıklığı yaratabilir. Buna karşılık, sabah kahvesini içerken yaprakları kontrol etmeyi seven, evdeki nem dengesini bitkilerle dengelemek isteyenler bu hobiden büyük keyif alır.
 
-Evin az ışık alan kuzey cepheli odalarına sahipse, ev bitkileri çiçekli türler yerine yapraklı ve gölgeye dayanıklı yeşillikler arasından seçilmelidir. Evde kedi veya köpek besliyorsan, bazı popüler ev bitkileri ağaç formundaki türlerin yaprakları evcil hayvanlar için toksik etki gösterebileceğinden, tür seçimini yaparken dostlarının güvenliğini mutlaka göz önünde bulundurmalısın.
+Evin az ışık alan kuzey cepheli odalarına sahipse, ev bitkileri çiçekli türler yerine yapraklı ve gölgeye dayanıklı yeşillikler arasından seçilmelidir. Evde kedi veya köpek besliyorsan, bazı popüler ev bitkileri ağaç formundaki türlerin yaprakları evcil hayvanlar için toksik etki gösterebileceğinden, tür seçimini yaparken dostlarının güvenliğini mutlaka göz önünde bulundurmalısın. Aynı Ev Bitkileri işinin devamı [Ev Bitkileri Ağaç Türleri Nelerdir](/makale/ev-bitkileri-agac-turleri-nelerdir-ic-mekanda-yetisenler/) rehberinde.
 
 Evinde yeterli cam kenarı alanı bulunmayan, tüm gün perdeleri kapalı tutan veya evcil hayvanının sürekli toprak eşeleme huyu olanlar için bu hobi zorlayıcı olabilir. Sürekli seyahat eden biriysen ve bitkilerle ilgilenecek kimse yoksa, canlı bitki yerine yapay alternatiflere yönelmek senin için çok daha mantıklı bir karar olacaktır.
 

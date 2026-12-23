@@ -4,7 +4,7 @@ slug: "bonsai-baslangic-seti-makas-tel-ve-toprak"
 category: "bahce-bitki"
 subcategory: "bonsai"
 date: "2026-10-28"
-updated: "2026-11-09"
+updated: "2026-12-24"
 meta_title: "Bonsai Seti: Makas, Tel, Toprak ve Gübre | Hobi Bul"
 meta_description: "Bonsai başlangıç seti: 10 parça alet, alüminyum tel, Compo toprak, ince makas ve Genta sıvı besin. Canlı ağaç LEGO değildir; ölçüye bak."
 excerpt: "Canlı bonsai için önce makas ve süzülen toprak. Tel, dal kalınlaşınca gelir. LEGO bonsai ayrı kutudur."
@@ -21,7 +21,7 @@ draft: "false"
 ---
 ## Canlı Bir Bonsaiye Başlarken Neler Lazım?
 
-Canlı bir bonsai bakmaya niyetlendiysen, ağaçtan bile önce iyi süzülen bir toprağa ve temiz kesen bir makasa ihtiyacın var. Hevesle aldığın fidanı mutfak makasıyla budamaya kalkarsan dalları ezer, bitkiye gereksiz yere zarar verirsin. Niyetin bakım derdi olmadan rafa yeşil bir dekor koymaksa, o zaman seni doğrudan [yetişkin LEGO setleri](/makale/en-iyi-lego-setleri-yetiskin-bonsai-ve-speed-champions/) tarafına alalım; çünkü canlı bir ağaç düzenli sulama, doğru toprak ve sabır ister. Daha fazla detay ve farklı türler için [bonsai](/kategori/bahce-bitki/bonsai/) kategorisine de uğrayabilirsin. Aynı bonsai işinin devamı [Bonsai nasıl toprak sever](/makale/bonsai-nasil-toprak-sever/) rehberinde.
+Canlı bir bonsai bakmaya niyetlendiysen, ağaçtan bile önce iyi süzülen bir toprağa ve temiz kesen bir makasa ihtiyacın var. Hevesle aldığın fidanı mutfak makasıyla budamaya kalkarsan dalları ezer, bitkiye gereksiz yere zarar verirsin. Niyetin bakım derdi olmadan rafa yeşil bir dekor koymaksa, o zaman seni doğrudan [yetişkin LEGO setleri](/makale/en-iyi-lego-setleri-yetiskin-bonsai-ve-speed-champions/) tarafına alalım; çünkü canlı bir ağaç düzenli sulama, doğru toprak ve sabır ister. Daha fazla detay ve farklı türler için [bonsai](/kategori/bahce-bitki/bonsai/) kategorisine de uğrayabilirsin. Aynı bonsai işinin devamı [Bonsai nasıl toprak sever](/makale/bonsai-nasil-toprak-sever/) rehberinde. Aynı Ev Bitkileri işinin devamı [bitkileri ağaç](/makale/ev-bitkileri-agac-turleri-nelerdir-ic-mekanda-yetisenler/) rehberinde.
 
 Aşağıdaki listede yer alan ürünlerin doğrudan ürün sayfaları yerine pazar yeri arama sonuçları açılabilir; bu yüzden bağlantıya tıkladığında başlığı, parça sayısını ve satıcıyı kontrol etmeyi ihmal etme.
 
@@ -144,4 +144,3 @@ Bütçene ve ne kadar vakit ayırmak istediğine göre ihtiyaç duyacağın par�
 | Tam Bakım | Orta paket + [Genta sıvı besin](aff://biogold-bonsai-gubresi) | Hazır bonsai toprağına etiket dozunda sıvı bitki besini eklemek isteyenler |
 
 Canlı bonsaiye başlıyorsan aceleci olma. İlk adımda süzülen bir toprak ve taze sürgünleri ezmeyecek bir makas edinmek yeterli. Şekil verme ve tel sarma işini fidanın yeni yerine alışmasından sonraya bırakırsan ağacını çok daha uzun süre sağlıklı tutarsın.
-
