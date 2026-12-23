@@ -112,7 +112,10 @@
   "bilgi:evcil-hayvan:akvaryum:akvaryum-balik-agi",
   "bilgi:outdoor:kampcilik:kampcilik-spor-mu",
   "bilgi:el-sanatlari:deri-isleri:deri-isciligi-atolyesi",
-  "bilgi:sanat:kaligrafi-cizim:kaligrafi-kalemi-nasil-tutulur"
+  "bilgi:sanat:kaligrafi-cizim:kaligrafi-kalemi-nasil-tutulur",
+  "bilgi:spor-fitness:evde-fitness:evde-fitness-aletleri",
+  "bilgi:koleksiyon:puzzle:puzzle-alt-tablasi",
+  "bilgi:el-sanatlari:orgu-tig:orgu-tig-isi-bebek-battaniye-modelleri"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -224,7 +227,10 @@
   "IGhBpVA_qzw",
   "5LHzBpiTuzQ",
   "p2dpUK3AfCM",
-  "TKk29MxSjAA"
+  "TKk29MxSjAA",
+  "t65cRTlG9kk",
+  "WPNyo1vrdw0",
+  "pifMW-o5fQ4"
  ],
  "atlanan": [
   {
@@ -2426,6 +2432,46 @@
    "anahtar": "bilgi:outdoor:kampcilik:kampcilik-icin-gerekli-malzemeler",
    "neden": "kısa (726 kelime, güvenlik tabanı 800)",
    "tarih": "2026-12-23"
+  },
+  {
+   "anahtar": "bilgi:koleksiyon:puzzle:puzzle-halisi-nasil-kullanilir",
+   "neden": "kısa (642 kelime, güvenlik tabanı 800)",
+   "tarih": "2026-12-24"
+  },
+  {
+   "anahtar": "bilgi:koleksiyon:puzzle:puzzle-advent-calendar",
+   "neden": "konuyla eşleşen Unsplash görseli bulunamadı",
+   "tarih": "2026-12-24"
+  },
+  {
+   "anahtar": "bilgi:el-sanatlari:orgu-tig:tig-isi-duz-orgu-modelleri",
+   "neden": "kısa (682 kelime, güvenlik tabanı 800)",
+   "tarih": "2026-12-24"
+  },
+  {
+   "anahtar": "bilgi:el-sanatlari:orgu-tig:orgu-askim-tig-isi-bebek-yelegi",
+   "neden": "kısa (731 kelime, güvenlik tabanı 800)",
+   "tarih": "2026-12-24"
+  },
+  {
+   "anahtar": "bilgi:el-sanatlari:orgu-tig:tig-isi-v-orgu",
+   "neden": "kısa (796 kelime, güvenlik tabanı 800)",
+   "tarih": "2026-12-24"
+  },
+  {
+   "anahtar": "bilgi:el-sanatlari:orgu-tig:tig-isi-orgu-lale-yapilisi",
+   "neden": "kısa (670 kelime, güvenlik tabanı 800)",
+   "tarih": "2026-12-24"
+  },
+  {
+   "anahtar": "bilgi:el-sanatlari:orgu-tig:tig-isi-ajurlu-orgu-teknigi",
+   "neden": "kısa (740 kelime, güvenlik tabanı 800)",
+   "tarih": "2026-12-24"
+  },
+  {
+   "anahtar": "bilgi:muzik:dj-produksiyon:dj-produksiyon-egitimi",
+   "neden": "kısa (649 kelime, güvenlik tabanı 800)",
+   "tarih": "2026-12-24"
   }
  ],
  "makaleler": [
@@ -2978,6 +3024,21 @@
    "anahtar": "bilgi:sanat:kaligrafi-cizim:kaligrafi-kalemi-nasil-tutulur",
    "tarih": "2026-12-23",
    "slug": "kaligrafi-kalemi-nasil-tutulur-dogru-teknikler-ve-ipuclari"
+  },
+  {
+   "anahtar": "bilgi:spor-fitness:evde-fitness:evde-fitness-aletleri",
+   "tarih": "2026-12-24",
+   "slug": "evde-fitness-aletleri-secimi-hangi-ekipman-size-uygun"
+  },
+  {
+   "anahtar": "bilgi:koleksiyon:puzzle:puzzle-alt-tablasi",
+   "tarih": "2026-12-24",
+   "slug": "puzzle-alt-tablasi-nasil-secilir-dogru-model-secimi-icin-ipuclari"
+  },
+  {
+   "anahtar": "bilgi:el-sanatlari:orgu-tig:orgu-tig-isi-bebek-battaniye-modelleri",
+   "tarih": "2026-12-24",
+   "slug": "bebek-battaniye-modelleri-orgu-ve-tig-isi-fikirleri"
   }
  ],
  "talep": [

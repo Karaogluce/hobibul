@@ -4,7 +4,7 @@ slug: "evde-yapilacak-hobiler"
 category: "el-sanatlari"
 subcategory: "orgu-tig"
 date: "2026-11-04"
-updated: "2026-11-20"
+updated: "2026-12-24"
 hide_plan: "true"
 meta_title: "Evde Yapılacak Hobiler: 30 Fikir ve İlk Malzeme | Hobi Bul"
 meta_description: "Evde yapılacak otuz hobi: el işi, mutfak, hareket, oyun ve küçük alet. İlk malzeme ve kime uymadığı. Bir haftada bir kapı yeter."
@@ -20,7 +20,7 @@ El işi sekiz başlık olarak [evde yapılacak el işi hobiler](/makale/evde-el-
 
 ## Elde biten işler
 
-Örgü ve tığ, bir yumak ile bir tığla başlar. Ayrıntı [örgü başlangıç setinde](/makale/orgu-tig-isi-baslangic-seti-ilk-alinacaklar-2026/). Kalabalık alet isteyen kişiye ilk hafta ağır gelir. Amigurumi aynı ailedendir. Küçük parça, sık ilmek. Sabır yoksa yarıda kalır. Aynı örgü işinin devamı [Temel Teknikler](/makale/amigurumi-baslangic-seti/) rehberinde.
+Örgü ve tığ, bir yumak ile bir tığla başlar. Ayrıntı [örgü başlangıç setinde](/makale/orgu-tig-isi-baslangic-seti-ilk-alinacaklar-2026/). Kalabalık alet isteyen kişiye ilk hafta ağır gelir. Amigurumi aynı ailedendir. Küçük parça, sık ilmek. Sabır yoksa yarıda kalır. Aynı örgü işinin devamı [Temel Teknikler](/makale/amigurumi-baslangic-seti/) rehberinde. Aynı örgü işinin devamı [Battaniye Modelleri](/makale/bebek-battaniye-modelleri-orgu-ve-tig-isi-fikirleri/) rehberinde.
 
 Punch nakışı iğne, kasnak ve ip ister. Dikiş makinesi şart değildir. Şimdilik [dikiş ve nakış](/kategori/sanat/dikis-nakis/) kategorisine bakabilirsiniz. Diamond painting tuval, taş ve tepsiyle başlar. Nasıl yapıldığı [ayrı rehberde](/makale/diamond-painting-nedir-nasil-yapilir/).
 

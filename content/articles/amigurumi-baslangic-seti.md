@@ -3,7 +3,7 @@ title: "Amigurumi Başlangıç Seti: İlk Alınacaklar ve Temel Teknikler"
 slug: "amigurumi-baslangic-seti"
 category: "el-sanatlari"
 date: "2026-11-20"
-updated: "2026-12-23"
+updated: "2026-12-24"
 meta_title: "Amigurumi Başlangıç Seti ve Temel Teknikler | Hobi Bul"
 meta_description: "Amigurumi başlangıç seti: tığ, ip ve işaretleyici. Sihirli halka gibi temel teknik ve ilk parçada neyin şart olduğu. Numara uydurulmaz."
 excerpt: "Amigurumi başlangıç seti: tığ, ip ve işaretleyici. Sihirli halka gibi temel teknik ve ilk parçada neyin şart olduğu. Numara uydurulmaz."
@@ -21,7 +21,7 @@ Amigurumi başlangıç seti arayışındaysan, karşında duran renkli ip yumakl
 
 ## Amigurumi Nedir?
 
-Amigurumi, Japon kökenli olan ve tığ ya da şiş yardımıyla örülen sevimli oyuncak figürleri yapma sanatını tanımlar. Geleneksel örgü modelleri giysilere odaklanırken, bu alanda genellikle sık iğne tekniği kullanılarak üç boyutlu hayvanlar, bebekler ve nesneler hayat bulur. Örgü yeni başlayanlar için bazen sabır gerektiren bir uğraş gibi görünse de, küçük parçalar halinde ilerlediği için kısa sürede somut sonuçlar almanı sağlar.
+Amigurumi, Japon kökenli olan ve tığ ya da şiş yardımıyla örülen sevimli oyuncak figürleri yapma sanatını tanımlar. Geleneksel örgü modelleri giysilere odaklanırken, bu alanda genellikle sık iğne tekniği kullanılarak üç boyutlu hayvanlar, bebekler ve nesneler hayat bulur. Örgü yeni başlayanlar için bazen sabır gerektiren bir uğraş gibi görünse de, küçük parçalar halinde ilerlediği için kısa sürede somut sonuçlar almanı sağlar. Aynı örgü işinin devamı [Bebek Battaniye Modelleri](/makale/bebek-battaniye-modelleri-orgu-ve-tig-isi-fikirleri/) rehberinde.
 
 > Amigurumi, tığ işi teknikleri kullanılarak yapılan üç boyutlu sevimli oyuncak örme sanatıdır. Genellikle sık iğne örgü tekniğiyle örülen bu figürler, içlerine elyaf doldurularak şekillendirilir ve evde keyifle vakit geçirmek isteyenler için popüler bir el sanatıdır.
 

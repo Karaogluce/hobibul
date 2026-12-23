@@ -3,7 +3,7 @@ title: "Örgü & Tığ İşi Başlangıç Seti: İlk Alınacaklar (2026)"
 slug: "orgu-tig-isi-baslangic-seti-ilk-alinacaklar-2026"
 category: "el-sanatlari"
 date: "2026-10-29"
-updated: "2026-11-20"
+updated: "2026-12-24"
 meta_title: "Örgü ve Tığ: İlk Alınacaklar 2026 | Hobi Bul"
 meta_description: "Örgü ve tığ işine yeni başlayanlar için doğru şiş, tığ ve ip seçim rehberi. Gereksiz harcama yapmadan temel setinizi kurun ve örmeye hemen başlayın."
 excerpt: "Örgü ve tığ işine yeni başlayanlar için doğru şiş, tığ ve ip seçim rehberi. Gereksiz harcama yapmadan temel setinizi kurun ve örmeye hemen başlayın."
@@ -84,7 +84,7 @@ Hangi seviyede bütçe ayıracağın, bu hobiyi ne kadar sürdüreceğinle doğr
 
 Eline gereçleri aldığında doğrudan karmaşık bir kazak veya hırka örmeye çalışırsan yarım kalan projelerle canın sıkılabilir. İlk hedefin, ilmek gerginliğini eline alıştırmak olmalıdır. Bir sıra çok sıkı, diğer sıra çok gevşek olduğunda ortaya çıkan parça eğri büğrü durur. Bu yüzden ilk denemelerde düz formlar sunan modeller seçmelisin.
 
-Örgü bandana, kısa sürede tamamlanması ve az miktarda ip istemesi sebebiyle iyi bir başlangıç projesidir. Bir örgü bandana üzerinde düz ve ters ilmek alıştırması yapabilir, dikim mantığını kavrayabilirsin. Saçlarını toplamak için renkli aksesuarlar üretmek istersen, örgü saç modelleri ile uyumlu sade örgü bandana modelleri motivasyonunu yüksek tutar. Bir akşamda bitirebileceğin bu tarz küçük parçalar, başladığın işi bitirme hissi verir.
+Örgü bandana, kısa sürede tamamlanması ve az miktarda ip istemesi sebebiyle iyi bir başlangıç projesidir. Bir örgü bandana üzerinde düz ve ters ilmek alıştırması yapabilir, dikim mantığını kavrayabilirsin. Saçlarını toplamak için renkli aksesuarlar üretmek istersen, örgü saç modelleri ile uyumlu sade örgü bandana modelleri motivasyonunu yüksek tutar. Bir akşamda bitirebileceğin bu tarz küçük parçalar, başladığın işi bitirme hissi verir. Aynı örgü işinin devamı [İşi Fikirleri](/makale/bebek-battaniye-modelleri-orgu-ve-tig-isi-fikirleri/) rehberinde.
 
 Aksesuar tarafında bir diğer pratik alan ise örgü çanta yapımıdır. Basit kare veya dikdörtgen parçaları birleştirerek ortaya çıkarabileceğin örgü çanta modelleri, tığ işi sık iğne tekniğini pekiştirmeni sağlar. Taban oluşturma, yan duvarları çıkma ve sap takma gibi aşamalar elini alıştırır. Beden ölçüsü ve kol evi kesimi içeren örgü yelek modelleri gibi daha kapsamlı işleri ise sonraki projelere saklayabilirsin. Önce düz şeritler, ardından küçük bir çanta, sonra da giyim parçalarına geçmek öğrenme sürecini dengeli kılar.
 

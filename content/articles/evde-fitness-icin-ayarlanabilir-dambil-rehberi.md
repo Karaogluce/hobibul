@@ -4,7 +4,7 @@ slug: "evde-fitness-icin-ayarlanabilir-dambil-rehberi"
 category: "spor-fitness"
 subcategory: "evde-fitness"
 date: "2026-10-28"
-updated: "2026-12-20"
+updated: "2026-12-24"
 meta_title: "Ayarlanabilir Dambıl Rehberi: Evde Fitness | Hobi Bul"
 meta_description: "Evde fitness için ayarlanabilir dambıl: Bowflex 552, PowerBlock ve Yes4All. Bant ve mat ile üç paket; yerin darsa ağır sabit dambıl alma."
 excerpt: "Evde dambıl alacaksan yer kaplayan sabit set yerine ayarlanabilir bir çift düşün. Bowflex 552, 2,5 ile 25 kg arasında kilitlenir."
@@ -119,7 +119,7 @@ Aşağıdaki bağlantılar Amazon.com.tr ürün sayfası. Başlık, bu yazının
 
 Dambıl için Amazon.com.tr sayfasında [Çok Fonksiyonlu Dambıl Seti 30 KG - Ayarlanabilir Ağırlık Seti](https://www.amazon.com.tr/dp/B0HQ4394BB?tag=hobibulsite-21) duruyor.
 
-Aynı işe bakan bir diğeri [Ecgspor 20 KG Dambıl Seti ve Ağırlık Seti Vücut Geliştirme Aleti](https://www.amazon.com.tr/dp/B09G6TDLZW?tag=hobibulsite-21). Aynı Vücut Geliştirme işinin devamı [Hangi ekipman ne işe yarar](/makale/vucut-gelistirme-aletleri-rehberi-hangi-ekipman-ne-ise-yarar/) rehberinde.
+Aynı işe bakan bir diğeri [Ecgspor 20 KG Dambıl Seti ve Ağırlık Seti Vücut Geliştirme Aleti](https://www.amazon.com.tr/dp/B09G6TDLZW?tag=hobibulsite-21). Aynı Vücut Geliştirme işinin devamı [Hangi ekipman ne işe yarar](/makale/vucut-gelistirme-aletleri-rehberi-hangi-ekipman-ne-ise-yarar/) rehberinde. Aynı Evde Fitness işinin devamı [Hangi ekipman size uygun](/makale/evde-fitness-aletleri-secimi-hangi-ekipman-size-uygun/) rehberinde.
 
 Listenin devamında [Direnç Bandı Kas Geliştirme Lastiği Fitness Pilates Cross Training Bant Yoga Push Up](https://www.amazon.com.tr/dp/B0DTP7RDM2?tag=hobibulsite-21) var.
 

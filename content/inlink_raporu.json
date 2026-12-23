@@ -1,11 +1,11 @@
 {
  "tanim": "govde_gelen, başka bir makalenin gövdesinden gelen benzersiz iç linktir. Üst menü, altbilgi ve ekmek kırıntısı bu sayıda yoktur. yetim: yayındaki makale ya da içinde makalesi olan kategori sayfası, govde_gelen 0 veya 1 ise. Makalesi olmayan kategori sayfası menüden ulaşılır; alakasız gövde linki eklenmez ve makalesiz listesindedir. toplam_gelen, üretilmiş HTML içindeki diğer sayfalardan gelen benzersiz linktir. tik, ana sayfadan tıklama derinliğidir. gsc_oncelik, analytics_gsc.json içinde ortalama pozisyonu 8-20 olan sorguya denk sayfadır; dosya yoksa veya ok değilse boş kalır.",
  "ozet": {
-  "makale": 157,
+  "makale": 160,
   "kategori": 82,
   "yetim_makale": 89,
-  "yetim_kategori": 44,
-  "yetim": 133,
+  "yetim_kategori": 43,
+  "yetim": 132,
   "makalesiz_kategori": 1,
   "sitemap_linksiz": [],
   "uc_tik_disi": [],
@@ -165,7 +165,7 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 251,
+   "toplam_gelen": 254,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -237,7 +237,7 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 251,
+   "toplam_gelen": 254,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -297,7 +297,7 @@
    "kategori": "outdoor",
    "alt_kategori": "bisiklet",
    "govde_gelen": 0,
-   "toplam_gelen": 11,
+   "toplam_gelen": 12,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -405,7 +405,7 @@
    "kategori": "spor-fitness",
    "alt_kategori": "dovus-sporlari",
    "govde_gelen": 0,
-   "toplam_gelen": 6,
+   "toplam_gelen": 4,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -537,7 +537,7 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
-   "toplam_gelen": 17,
+   "toplam_gelen": 15,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -585,7 +585,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 0,
-   "toplam_gelen": 14,
+   "toplam_gelen": 15,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -909,7 +909,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "vintage-antika",
    "govde_gelen": 0,
-   "toplam_gelen": 6,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -1009,20 +1009,6 @@
    ]
   },
   {
-   "yol": "/kategori/koleksiyon/puzzle/",
-   "tur": "kategori",
-   "baslik": "Puzzle",
-   "kategori": "koleksiyon",
-   "alt_kategori": "puzzle",
-   "govde_gelen": 1,
-   "toplam_gelen": 7,
-   "tik": 2,
-   "gsc_oncelik": false,
-   "govde_kaynaklar": [
-    "/makale/puzzle-aksesuarlari-masa-yapistirici-cerceve/"
-   ]
-  },
-  {
    "yol": "/kategori/koleksiyon/vintage-antika/",
    "tur": "kategori",
    "baslik": "Vintage & Antika",
@@ -1099,7 +1085,7 @@
    "kategori": "spor-fitness",
    "alt_kategori": "evde-fitness",
    "govde_gelen": 1,
-   "toplam_gelen": 8,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1449,7 +1435,7 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "orgu-tig",
    "govde_gelen": 1,
-   "toplam_gelen": 7,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1491,7 +1477,7 @@
    "kategori": "sanat",
    "alt_kategori": "kaligrafi-cizim",
    "govde_gelen": 1,
-   "toplam_gelen": 251,
+   "toplam_gelen": 254,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1505,7 +1491,7 @@
    "kategori": "outdoor",
    "alt_kategori": "kampcilik",
    "govde_gelen": 1,
-   "toplam_gelen": 251,
+   "toplam_gelen": 10,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1519,7 +1505,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "kart-oyunlari",
    "govde_gelen": 1,
-   "toplam_gelen": 6,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1603,8 +1589,8 @@
    "kategori": "teknoloji",
    "alt_kategori": "oyun-pc-modlama",
    "govde_gelen": 1,
-   "toplam_gelen": 12,
-   "tik": 1,
+   "toplam_gelen": 11,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/oyuncu-mouse-ve-klavye-seti-redragon-ve-logitech/"
@@ -1631,7 +1617,7 @@
    "kategori": "spor-fitness",
    "alt_kategori": "raket-sporlari",
    "govde_gelen": 1,
-   "toplam_gelen": 9,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1715,8 +1701,8 @@
    "kategori": "spor-fitness",
    "alt_kategori": "yuzme",
    "govde_gelen": 1,
-   "toplam_gelen": 251,
-   "tik": 1,
+   "toplam_gelen": 12,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/yuzmede-nefes-kontrolu-baslangic-icin-ritim/"
@@ -1841,7 +1827,7 @@
    "alt_kategori": "akvaryum",
    "govde_gelen": 3,
    "icerik_gelen": 15,
-   "toplam_gelen": 251,
+   "toplam_gelen": 254,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1921,8 +1907,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "orgu-tig",
    "govde_gelen": 6,
-   "icerik_gelen": 10,
-   "toplam_gelen": 10,
+   "icerik_gelen": 11,
+   "toplam_gelen": 11,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1950,14 +1936,32 @@
    "makale_sayisi": null
   },
   {
+   "yol": "/makale/bebek-battaniye-modelleri-orgu-ve-tig-isi-fikirleri/",
+   "tur": "makale",
+   "baslik": "Bebek Battaniye Modelleri: Örgü ve Tığ İşi Fikirleri",
+   "kategori": "el-sanatlari",
+   "alt_kategori": "orgu-tig",
+   "govde_gelen": 3,
+   "icerik_gelen": 17,
+   "toplam_gelen": 254,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/amigurumi-baslangic-seti/",
+    "/makale/evde-yapilacak-hobiler/",
+    "/makale/orgu-tig-isi-baslangic-seti-ilk-alinacaklar-2026/"
+   ],
+   "makale_sayisi": null
+  },
+  {
    "yol": "/makale/bisiklet-pedali-nasil-sokulur/",
    "tur": "makale",
    "baslik": "Bisiklet Pedalı Nasıl Sökülür?",
    "kategori": "outdoor",
    "alt_kategori": "bisiklet",
    "govde_gelen": 0,
-   "icerik_gelen": 11,
-   "toplam_gelen": 11,
+   "icerik_gelen": 12,
+   "toplam_gelen": 12,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2130,7 +2134,7 @@
    "alt_kategori": "deri-isleri",
    "govde_gelen": 3,
    "icerik_gelen": 13,
-   "toplam_gelen": 251,
+   "toplam_gelen": 254,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2287,8 +2291,8 @@
    "kategori": "spor-fitness",
    "alt_kategori": "dovus-sporlari",
    "govde_gelen": 0,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 4,
+   "toplam_gelen": 4,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2528,8 +2532,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
-   "icerik_gelen": 17,
-   "toplam_gelen": 17,
+   "icerik_gelen": 15,
+   "toplam_gelen": 15,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2584,8 +2588,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 0,
-   "icerik_gelen": 14,
-   "toplam_gelen": 14,
+   "icerik_gelen": 15,
+   "toplam_gelen": 15,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2901,14 +2905,32 @@
    "makale_sayisi": null
   },
   {
+   "yol": "/makale/evde-fitness-aletleri-secimi-hangi-ekipman-size-uygun/",
+   "tur": "makale",
+   "baslik": "Evde fitness aletleri seçimi: Hangi ekipman size uygun?",
+   "kategori": "spor-fitness",
+   "alt_kategori": "evde-fitness",
+   "govde_gelen": 3,
+   "icerik_gelen": 13,
+   "toplam_gelen": 254,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/evde-fitness-icin-ayarlanabilir-dambil-rehberi/",
+    "/makale/kosu-ayakkabisi-secimi-yeni-baslayanlar-icin/",
+    "/makale/vucut-gelistirme-aletleri-rehberi-hangi-ekipman-ne-ise-yarar/"
+   ],
+   "makale_sayisi": null
+  },
+  {
    "yol": "/makale/evde-fitness-icin-ayarlanabilir-dambil-rehberi/",
    "tur": "makale",
    "baslik": "Evde Fitness İçin Ayarlanabilir Dambıl Rehberi",
    "kategori": "spor-fitness",
    "alt_kategori": "evde-fitness",
    "govde_gelen": 3,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3093,8 +3115,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "orgu-tig",
    "govde_gelen": 1,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3159,7 +3181,7 @@
    "alt_kategori": "kaligrafi-cizim",
    "govde_gelen": 1,
    "icerik_gelen": 10,
-   "toplam_gelen": 251,
+   "toplam_gelen": 254,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3207,7 +3229,7 @@
    "alt_kategori": "kampcilik",
    "govde_gelen": 1,
    "icerik_gelen": 10,
-   "toplam_gelen": 251,
+   "toplam_gelen": 10,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3236,8 +3258,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "kart-oyunlari",
    "govde_gelen": 1,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 4,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3582,8 +3604,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "mum-sabun",
    "govde_gelen": 2,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3617,8 +3639,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "orgu-tig",
    "govde_gelen": 2,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3648,9 +3670,9 @@
    "kategori": "teknoloji",
    "alt_kategori": "oyun-pc-modlama",
    "govde_gelen": 1,
-   "icerik_gelen": 12,
-   "toplam_gelen": 12,
-   "tik": 1,
+   "icerik_gelen": 11,
+   "toplam_gelen": 11,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/oyuncu-mouse-ve-klavye-seti-redragon-ve-logitech/"
@@ -3680,7 +3702,7 @@
    "govde_gelen": 2,
    "icerik_gelen": 9,
    "toplam_gelen": 9,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/lego-model-ekipmani-alirken-yapilan-7-hata-ve-nasil-kacinilir/",
@@ -3711,13 +3733,31 @@
    "kategori": "koleksiyon",
    "alt_kategori": "puzzle",
    "govde_gelen": 2,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/diamond-painting-nedir-nasil-yapilir/",
     "/makale/evde-yapilacak-hobiler/"
+   ],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/puzzle-alt-tablasi-nasil-secilir-dogru-model-secimi-icin-ipuclari/",
+   "tur": "makale",
+   "baslik": "Puzzle alt tablası nasıl seçilir? Doğru model seçimi için ipuçları",
+   "kategori": "koleksiyon",
+   "alt_kategori": "puzzle",
+   "govde_gelen": 3,
+   "icerik_gelen": 8,
+   "toplam_gelen": 254,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/kart-oyunlari-adlari/",
+    "/makale/pul-koleksiyonu-kac-para-eder/",
+    "/makale/puzzle-aksesuarlari-masa-yapistirici-cerceve/"
    ],
    "makale_sayisi": null
   },
@@ -3728,8 +3768,8 @@
    "kategori": "spor-fitness",
    "alt_kategori": "raket-sporlari",
    "govde_gelen": 1,
-   "icerik_gelen": 9,
-   "toplam_gelen": 9,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3780,7 +3820,7 @@
    "alt_kategori": "raspberry-pi-elektronik",
    "govde_gelen": 2,
    "icerik_gelen": 20,
-   "toplam_gelen": 251,
+   "toplam_gelen": 20,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3923,8 +3963,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "taki-yapimi",
    "govde_gelen": 3,
-   "icerik_gelen": 10,
-   "toplam_gelen": 10,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4064,8 +4104,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "vintage-antika",
    "govde_gelen": 0,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 4,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -4268,8 +4308,8 @@
    "alt_kategori": "yuzme",
    "govde_gelen": 1,
    "icerik_gelen": 12,
-   "toplam_gelen": 251,
-   "tik": 1,
+   "toplam_gelen": 12,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/yuzmede-nefes-kontrolu-baslangic-icin-ritim/"
@@ -4298,7 +4338,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 9,
-   "toplam_gelen": 251,
+   "toplam_gelen": 254,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4389,8 +4429,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "",
    "govde_gelen": 3,
-   "icerik_gelen": 21,
-   "toplam_gelen": 251,
+   "icerik_gelen": 22,
+   "toplam_gelen": 254,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4398,7 +4438,7 @@
     "/makale/hobi-odasi-nasil-kurulur/",
     "/makale/orgu-tig-isi-baslangic-seti-ilk-alinacaklar-2026/"
    ],
-   "makale_sayisi": 19
+   "makale_sayisi": 20
   },
   {
    "yol": "/kategori/el-sanatlari/orgu-tig/",
@@ -4407,8 +4447,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "orgu-tig",
    "govde_gelen": 4,
-   "icerik_gelen": 12,
-   "toplam_gelen": 12,
+   "icerik_gelen": 13,
+   "toplam_gelen": 13,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4417,7 +4457,7 @@
     "/makale/kadinlar-icin-evde-yapilacak-hobiler/",
     "/makale/orgu-tig-isi-baslangic-seti-ilk-alinacaklar-2026/"
    ],
-   "makale_sayisi": 4
+   "makale_sayisi": 5
   },
   {
    "yol": "/kategori/el-sanatlari/taki-yapimi/",
@@ -4529,7 +4569,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 21,
-   "toplam_gelen": 251,
+   "toplam_gelen": 254,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4622,7 +4662,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 19,
-   "toplam_gelen": 251,
+   "toplam_gelen": 254,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4723,15 +4763,15 @@
    "kategori": "koleksiyon",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 23,
-   "toplam_gelen": 251,
+   "icerik_gelen": 24,
+   "toplam_gelen": 254,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/aile-kutu-oyunlari/",
     "/makale/en-iyi-kutu-oyunlari-2026/"
    ],
-   "makale_sayisi": 21
+   "makale_sayisi": 22
   },
   {
    "yol": "/kategori/koleksiyon/pul-para/",
@@ -4803,15 +4843,16 @@
    "baslik": "Puzzle",
    "kategori": "koleksiyon",
    "alt_kategori": "puzzle",
-   "govde_gelen": 1,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "govde_gelen": 2,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
-    "/makale/puzzle-aksesuarlari-masa-yapistirici-cerceve/"
+    "/makale/puzzle-aksesuarlari-masa-yapistirici-cerceve/",
+    "/makale/puzzle-alt-tablasi-nasil-secilir-dogru-model-secimi-icin-ipuclari/"
    ],
-   "makale_sayisi": 1
+   "makale_sayisi": 2
   },
   {
    "yol": "/kategori/koleksiyon/masaustu-oyun/",
@@ -4837,15 +4878,15 @@
    "kategori": "spor-fitness",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 11,
-   "toplam_gelen": 251,
+   "icerik_gelen": 12,
+   "toplam_gelen": 254,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/evde-fitness-icin-ayarlanabilir-dambil-rehberi/",
     "/makale/kosu-ayakkabisi-secimi-yeni-baslayanlar-icin/"
    ],
-   "makale_sayisi": 9
+   "makale_sayisi": 10
   },
   {
    "yol": "/kategori/spor-fitness/kosu/",
@@ -4886,14 +4927,14 @@
    "kategori": "spor-fitness",
    "alt_kategori": "evde-fitness",
    "govde_gelen": 1,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/evde-fitness-icin-ayarlanabilir-dambil-rehberi/"
    ],
-   "makale_sayisi": 1
+   "makale_sayisi": 2
   },
   {
    "yol": "/kategori/spor-fitness/yuzme/",
@@ -4961,7 +5002,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 9,
-   "toplam_gelen": 251,
+   "toplam_gelen": 254,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5056,7 +5097,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 12,
-   "toplam_gelen": 251,
+   "toplam_gelen": 254,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5139,7 +5180,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 15,
-   "toplam_gelen": 251,
+   "toplam_gelen": 254,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5221,7 +5262,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 14,
-   "toplam_gelen": 251,
+   "toplam_gelen": 254,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5303,7 +5344,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 8,
-   "toplam_gelen": 251,
+   "toplam_gelen": 254,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5383,7 +5424,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 6,
-   "toplam_gelen": 251,
+   "toplam_gelen": 254,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -5457,7 +5498,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 6,
-   "toplam_gelen": 251,
+   "toplam_gelen": 254,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -5531,7 +5572,7 @@
    "alt_kategori": "",
    "govde_gelen": 4,
    "icerik_gelen": 11,
-   "toplam_gelen": 251,
+   "toplam_gelen": 254,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
