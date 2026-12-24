@@ -118,7 +118,9 @@
   "bilgi:el-sanatlari:orgu-tig:orgu-tig-isi-bebek-battaniye-modelleri",
   "bilgi:muzik:dj-produksiyon:dj-produksiyon-egitimi",
   "bilgi:bilim-astronomi:teleskop-astronomi:ilk-teleskopla-ay-gozlemi-baslangic-icin-rehber",
-  "bilgi:bahce-bitki:ev-bitkileri:ev-bitkileri-agac"
+  "bilgi:bahce-bitki:ev-bitkileri:ev-bitkileri-agac",
+  "bilgi:spor-fitness:yoga-pilates:yoga-pilates-blok",
+  "ticari:koleksiyon:lego-model:lego-model-arabalar"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -236,7 +238,9 @@
   "pifMW-o5fQ4",
   "Sby_GQz1-5E",
   "JUh8kYEauFs",
-  "vuovi2aRFhU"
+  "vuovi2aRFhU",
+  "Mzbe_2BJwMI",
+  "vvvnq-6e_48"
  ],
  "atlanan": [
   {
@@ -3060,6 +3064,16 @@
    "anahtar": "bilgi:bahce-bitki:ev-bitkileri:ev-bitkileri-agac",
    "tarih": "2026-12-24",
    "slug": "ev-bitkileri-agac-turleri-nelerdir-ic-mekanda-yetisenler"
+  },
+  {
+   "anahtar": "bilgi:spor-fitness:yoga-pilates:yoga-pilates-blok",
+   "tarih": "2026-12-25",
+   "slug": "yoga-ve-pilates-blogu-nasil-kullanilir-ve-ne-ise-yarar"
+  },
+  {
+   "anahtar": "ticari:koleksiyon:lego-model:lego-model-arabalar",
+   "tarih": "2026-12-25",
+   "slug": "lego-model-arabalar-ile-koleksiyona-nasil-baslanir"
   }
  ],
  "talep": [

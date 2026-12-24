@@ -1,11 +1,11 @@
 {
  "tanim": "govde_gelen, başka bir makalenin gövdesinden gelen benzersiz iç linktir. Üst menü, altbilgi ve ekmek kırıntısı bu sayıda yoktur. yetim: yayındaki makale ya da içinde makalesi olan kategori sayfası, govde_gelen 0 veya 1 ise. Makalesi olmayan kategori sayfası menüden ulaşılır; alakasız gövde linki eklenmez ve makalesiz listesindedir. toplam_gelen, üretilmiş HTML içindeki diğer sayfalardan gelen benzersiz linktir. tik, ana sayfadan tıklama derinliğidir. gsc_oncelik, analytics_gsc.json içinde ortalama pozisyonu 8-20 olan sorguya denk sayfadır; dosya yoksa veya ok değilse boş kalır.",
  "ozet": {
-  "makale": 163,
+  "makale": 165,
   "kategori": 82,
-  "yetim_makale": 91,
+  "yetim_makale": 92,
   "yetim_kategori": 43,
-  "yetim": 134,
+  "yetim": 135,
   "makalesiz_kategori": 1,
   "sitemap_linksiz": [],
   "uc_tik_disi": [],
@@ -165,7 +165,7 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 257,
+   "toplam_gelen": 259,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -237,7 +237,7 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 257,
+   "toplam_gelen": 259,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -585,7 +585,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 0,
-   "toplam_gelen": 15,
+   "toplam_gelen": 11,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -597,7 +597,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
    "govde_gelen": 0,
-   "toplam_gelen": 11,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -609,7 +609,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
    "govde_gelen": 0,
-   "toplam_gelen": 11,
+   "toplam_gelen": 12,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -621,7 +621,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
    "govde_gelen": 0,
-   "toplam_gelen": 11,
+   "toplam_gelen": 12,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -909,7 +909,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "vintage-antika",
    "govde_gelen": 0,
-   "toplam_gelen": 4,
+   "toplam_gelen": 3,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -922,6 +922,18 @@
    "alt_kategori": "vlog",
    "govde_gelen": 0,
    "toplam_gelen": 7,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
+   "yol": "/makale/yoga-ve-pilates-blogu-nasil-kullanilir-ve-ne-ise-yarar/",
+   "tur": "makale",
+   "baslik": "Yoga ve Pilates Bloğu Nasıl Kullanılır ve Ne İşe Yarar?",
+   "kategori": "spor-fitness",
+   "alt_kategori": "yoga-pilates",
+   "govde_gelen": 0,
+   "toplam_gelen": 259,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -1127,7 +1139,7 @@
    "kategori": "spor-fitness",
    "alt_kategori": "yoga-pilates",
    "govde_gelen": 1,
-   "toplam_gelen": 9,
+   "toplam_gelen": 10,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1295,7 +1307,7 @@
    "kategori": "muzik",
    "alt_kategori": "dj-produksiyon",
    "govde_gelen": 1,
-   "toplam_gelen": 257,
+   "toplam_gelen": 259,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1449,7 +1461,7 @@
    "kategori": "bilim-astronomi",
    "alt_kategori": "teleskop-astronomi",
    "govde_gelen": 1,
-   "toplam_gelen": 257,
+   "toplam_gelen": 10,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1575,7 +1587,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
    "govde_gelen": 1,
-   "toplam_gelen": 7,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1645,7 +1657,7 @@
    "kategori": "spor-fitness",
    "alt_kategori": "raket-sporlari",
    "govde_gelen": 1,
-   "toplam_gelen": 5,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1729,7 +1741,7 @@
    "kategori": "spor-fitness",
    "alt_kategori": "yuzme",
    "govde_gelen": 1,
-   "toplam_gelen": 12,
+   "toplam_gelen": 10,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1971,7 +1983,7 @@
    "alt_kategori": "orgu-tig",
    "govde_gelen": 3,
    "icerik_gelen": 17,
-   "toplam_gelen": 257,
+   "toplam_gelen": 259,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2018,8 +2030,8 @@
    "kategori": "bahce-bitki",
    "alt_kategori": "bonsai",
    "govde_gelen": 6,
-   "icerik_gelen": 18,
-   "toplam_gelen": 18,
+   "icerik_gelen": 19,
+   "toplam_gelen": 19,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2161,9 +2173,9 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "deri-isleri",
    "govde_gelen": 3,
-   "icerik_gelen": 13,
-   "toplam_gelen": 13,
-   "tik": 1,
+   "icerik_gelen": 12,
+   "toplam_gelen": 12,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/amigurumi-baslangic-seti/",
@@ -2259,7 +2271,7 @@
    "alt_kategori": "dj-produksiyon",
    "govde_gelen": 1,
    "icerik_gelen": 13,
-   "toplam_gelen": 257,
+   "toplam_gelen": 259,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2632,8 +2644,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 0,
-   "icerik_gelen": 15,
-   "toplam_gelen": 15,
+   "icerik_gelen": 11,
+   "toplam_gelen": 11,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2646,8 +2658,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
    "govde_gelen": 0,
-   "icerik_gelen": 11,
-   "toplam_gelen": 11,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2660,8 +2672,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
    "govde_gelen": 0,
-   "icerik_gelen": 11,
-   "toplam_gelen": 11,
+   "icerik_gelen": 12,
+   "toplam_gelen": 12,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2674,8 +2686,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
    "govde_gelen": 0,
-   "icerik_gelen": 11,
-   "toplam_gelen": 11,
+   "icerik_gelen": 12,
+   "toplam_gelen": 12,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2888,7 +2900,7 @@
    "alt_kategori": "ev-bitkileri",
    "govde_gelen": 3,
    "icerik_gelen": 9,
-   "toplam_gelen": 257,
+   "toplam_gelen": 259,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2973,8 +2985,8 @@
    "kategori": "spor-fitness",
    "alt_kategori": "evde-fitness",
    "govde_gelen": 3,
-   "icerik_gelen": 13,
-   "toplam_gelen": 257,
+   "icerik_gelen": 14,
+   "toplam_gelen": 259,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3178,7 +3190,7 @@
    "alt_kategori": "teleskop-astronomi",
    "govde_gelen": 1,
    "icerik_gelen": 10,
-   "toplam_gelen": 257,
+   "toplam_gelen": 10,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3565,14 +3577,31 @@
    "makale_sayisi": null
   },
   {
+   "yol": "/makale/lego-model-arabalar-ile-koleksiyona-nasil-baslanir/",
+   "tur": "makale",
+   "baslik": "LEGO Model Arabalar ile Koleksiyona Nasıl Başlanır?",
+   "kategori": "koleksiyon",
+   "alt_kategori": "lego-model",
+   "govde_gelen": 2,
+   "icerik_gelen": 18,
+   "toplam_gelen": 259,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/en-iyi-lego-setleri-yetiskin-bonsai-ve-speed-champions/",
+    "/makale/lego-model-ai/"
+   ],
+   "makale_sayisi": null
+  },
+  {
    "yol": "/makale/lego-model-baslangic-seti-ilk-alinacaklar-2026/",
    "tur": "makale",
    "baslik": "LEGO & Model Başlangıç Seti: İlk Alınacaklar (2026)",
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
    "govde_gelen": 1,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 4,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3829,7 +3858,7 @@
    "alt_kategori": "puzzle",
    "govde_gelen": 3,
    "icerik_gelen": 8,
-   "toplam_gelen": 257,
+   "toplam_gelen": 8,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3846,8 +3875,8 @@
    "kategori": "spor-fitness",
    "alt_kategori": "raket-sporlari",
    "govde_gelen": 1,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "icerik_gelen": 4,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4182,8 +4211,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "vintage-antika",
    "govde_gelen": 0,
-   "icerik_gelen": 4,
-   "toplam_gelen": 4,
+   "icerik_gelen": 3,
+   "toplam_gelen": 3,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -4210,8 +4239,8 @@
    "kategori": "spor-fitness",
    "alt_kategori": "vucut-gelistirme",
    "govde_gelen": 3,
-   "icerik_gelen": 11,
-   "toplam_gelen": 11,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4351,8 +4380,8 @@
    "kategori": "spor-fitness",
    "alt_kategori": "yoga-pilates",
    "govde_gelen": 2,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4368,8 +4397,8 @@
    "kategori": "spor-fitness",
    "alt_kategori": "yoga-pilates",
    "govde_gelen": 2,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4379,14 +4408,28 @@
    "makale_sayisi": null
   },
   {
+   "yol": "/makale/yoga-ve-pilates-blogu-nasil-kullanilir-ve-ne-ise-yarar/",
+   "tur": "makale",
+   "baslik": "Yoga ve Pilates Bloğu Nasıl Kullanılır ve Ne İşe Yarar?",
+   "kategori": "spor-fitness",
+   "alt_kategori": "yoga-pilates",
+   "govde_gelen": 0,
+   "icerik_gelen": 14,
+   "toplam_gelen": 259,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [],
+   "makale_sayisi": null
+  },
+  {
    "yol": "/makale/yuzme-nasil-ogrenilir-sifirdan-baslayanlar-icin-temel-rehber/",
    "tur": "makale",
    "baslik": "Yüzme Nasıl Öğrenilir? Sıfırdan Başlayanlar İçin Temel Rehber",
    "kategori": "spor-fitness",
    "alt_kategori": "yuzme",
    "govde_gelen": 1,
-   "icerik_gelen": 12,
-   "toplam_gelen": 12,
+   "icerik_gelen": 10,
+   "toplam_gelen": 10,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4416,7 +4459,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 9,
-   "toplam_gelen": 257,
+   "toplam_gelen": 259,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4508,7 +4551,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 22,
-   "toplam_gelen": 257,
+   "toplam_gelen": 259,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4647,7 +4690,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 22,
-   "toplam_gelen": 257,
+   "toplam_gelen": 259,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4741,7 +4784,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 19,
-   "toplam_gelen": 257,
+   "toplam_gelen": 259,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4842,15 +4885,15 @@
    "kategori": "koleksiyon",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 24,
-   "toplam_gelen": 257,
+   "icerik_gelen": 25,
+   "toplam_gelen": 259,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/aile-kutu-oyunlari/",
     "/makale/en-iyi-kutu-oyunlari-2026/"
    ],
-   "makale_sayisi": 22
+   "makale_sayisi": 23
   },
   {
    "yol": "/kategori/koleksiyon/pul-para/",
@@ -4872,17 +4915,18 @@
    "baslik": "LEGO & Model",
    "kategori": "koleksiyon",
    "alt_kategori": "lego-model",
-   "govde_gelen": 3,
-   "icerik_gelen": 15,
-   "toplam_gelen": 15,
+   "govde_gelen": 4,
+   "icerik_gelen": 16,
+   "toplam_gelen": 16,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/en-iyi-lego-setleri-yetiskin-bonsai-ve-speed-champions/",
     "/makale/lego-model-ai/",
+    "/makale/lego-model-arabalar-ile-koleksiyona-nasil-baslanir/",
     "/makale/lego-model-baslangic-seti-ilk-alinacaklar-2026/"
    ],
-   "makale_sayisi": 9
+   "makale_sayisi": 10
   },
   {
    "yol": "/kategori/koleksiyon/kart-oyunlari/",
@@ -4957,15 +5001,15 @@
    "kategori": "spor-fitness",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 12,
-   "toplam_gelen": 257,
+   "icerik_gelen": 13,
+   "toplam_gelen": 259,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/evde-fitness-icin-ayarlanabilir-dambil-rehberi/",
     "/makale/kosu-ayakkabisi-secimi-yeni-baslayanlar-icin/"
    ],
-   "makale_sayisi": 10
+   "makale_sayisi": 11
   },
   {
    "yol": "/kategori/spor-fitness/kosu/",
@@ -4990,14 +5034,14 @@
    "kategori": "spor-fitness",
    "alt_kategori": "yoga-pilates",
    "govde_gelen": 1,
-   "icerik_gelen": 9,
-   "toplam_gelen": 9,
+   "icerik_gelen": 10,
+   "toplam_gelen": 10,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/yoga-mati-secimi-yeni-baslayanlar-icin/"
    ],
-   "makale_sayisi": 2
+   "makale_sayisi": 3
   },
   {
    "yol": "/kategori/spor-fitness/evde-fitness/",
@@ -5081,7 +5125,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 9,
-   "toplam_gelen": 257,
+   "toplam_gelen": 259,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5176,7 +5220,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 12,
-   "toplam_gelen": 257,
+   "toplam_gelen": 259,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5259,7 +5303,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 16,
-   "toplam_gelen": 257,
+   "toplam_gelen": 259,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5342,7 +5386,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 14,
-   "toplam_gelen": 257,
+   "toplam_gelen": 259,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5424,7 +5468,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 9,
-   "toplam_gelen": 257,
+   "toplam_gelen": 259,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5504,7 +5548,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 6,
-   "toplam_gelen": 257,
+   "toplam_gelen": 259,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -5578,7 +5622,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 6,
-   "toplam_gelen": 257,
+   "toplam_gelen": 259,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -5652,7 +5696,7 @@
    "alt_kategori": "",
    "govde_gelen": 4,
    "icerik_gelen": 11,
-   "toplam_gelen": 257,
+   "toplam_gelen": 259,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [

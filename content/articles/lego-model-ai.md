@@ -3,7 +3,7 @@ title: "LEGO Mini Bonsai, Sukulent ve Supra: Üç Masa Üstü Set"
 slug: "lego-model-ai"
 category: "koleksiyon"
 date: "2026-11-03"
-updated: "2026-11-04"
+updated: "2026-12-25"
 meta_title: "LEGO Mini Bonsai, Sukulent ve Supra | Hobi Bul"
 meta_description: "LEGO mini bonsai 10373, sukulent 10309 ve Supra 77260: masa üstü üç setin standı, yapım temposu ve kime uymadığı bu sayfada."
 excerpt: "Mini bonsai, sukulent ve Supra: üç masa üstü LEGO seti. Stand kutuda mı, araç oyuncak mı, kime uymaz."
@@ -15,8 +15,7 @@ image_credit_url: "https://unsplash.com/@joseadd?utm_source=hobibul&utm_medium=r
 subcategory: "lego-model"
 draft: "false"
 ---
-
-Yeni bir [LEGO & Model](/kategori/koleksiyon/lego-model/) projesine başlarken hangi seti seçeceğinizi merak ediyorsanız, aradığınız parça sayısına ve sergileme alanınıza göre karar vermelisiniz. Örneğin masanızda çok yer kaplamayan ama detaylı bir bitki modeli arıyorsanız [Satın Al: LEGO Botanicals Mini Bonsai Ağaçları 10373](aff://lego-mini-bonsai-10373) modelini inceleyebilirsiniz.
+Yeni bir [LEGO & Model](/kategori/koleksiyon/lego-model/) projesine başlarken hangi seti seçeceğinizi merak ediyorsanız, aradığınız parça sayısına ve sergileme alanınıza göre karar vermelisiniz. Örneğin masanızda çok yer kaplamayan ama detaylı bir bitki modeli arıyorsanız [Satın Al: LEGO Botanicals Mini Bonsai Ağaçları 10373](aff://lego-mini-bonsai-10373) modelini inceleyebilirsiniz. Aynı LEGO işinin devamı [model arabalar](/makale/lego-model-arabalar-ile-koleksiyona-nasil-baslanir/) rehberinde.
 
 ## Satın Almadan Önce Nelere Bakmalı?
 

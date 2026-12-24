@@ -4,7 +4,7 @@ slug: "en-iyi-lego-setleri-yetiskin-bonsai-ve-speed-champions"
 category: "koleksiyon"
 subcategory: "lego-model"
 date: "2026-10-28"
-updated: "2026-11-16"
+updated: "2026-12-25"
 meta_title: "En İyi LEGO Setleri: Bonsai ve Speed Champions | Hobi Bul"
 meta_description: "Yetişkin LEGO setleri: Bonsai 10281, Mini Bonsai 10373, Sukulent 10309, Supra 77260 ve Zaman Makinesi 77256. Vitrin için seç."
 excerpt: "İlk yetişkin setini parçası dağılmayan bir vitrine göre seç. Canlı bonsai ile LEGO bonsai aynı raf değildir."
@@ -29,7 +29,7 @@ Gerçek bir sergi parçası arıyorsan 10281 Bonsai Ağacı daha mantıklı bir 
 
 Birden fazla ağaçla uğraşmayı seviyorsan 10373 kodlu mini bonsai setine bakabilirsin. İçinde mabet ağacı, karaçam ve mor salkım olmak üzere üç farklı ağaç var. İki ayrı standı olduğu için rafına farklı şekillerde dizebilirsin. Tek bir büyük gövde yerine küçük bir bahçe kurmak isteyenler için birebir. Ama unutma, parçalar küçük olduğu için bittiğinde rafın biraz kalabalık görünebilir.
 
-Kategoriye genel bir bakış atmak istersen [LEGO ve model](/kategori/koleksiyon/lego-model/) sayfasına da uğrayabilirsin.
+Kategoriye genel bir bakış atmak istersen [LEGO ve model](/kategori/koleksiyon/lego-model/) sayfasına da uğrayabilirsin. Aynı LEGO işinin devamı [LEGO Model Arabalar](/makale/lego-model-arabalar-ile-koleksiyona-nasil-baslanir/) rehberinde.
 
 ## Bonsai 10281: İki Farklı Görünüm Tek Kutu
 
