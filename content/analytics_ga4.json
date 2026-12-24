@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23",
+ "generated_at": "2026-12-24",
  "period_days": 30,
  "visitors_daily": [
   {
@@ -69,12 +69,20 @@
   {
    "date": "2026-12-22",
    "users": 1
+  },
+  {
+   "date": "2026-12-23",
+   "users": 2
+  },
+  {
+   "date": "2026-12-24",
+   "users": 1
   }
  ],
  "channels": [
   {
    "name": "Organic Search",
-   "sessions": 25
+   "sessions": 28
   },
   {
    "name": "Direct",
@@ -95,9 +103,27 @@
    "views": 2
   },
   {
+   "path": "/makale/evde-el-sanatlari-hobileri/",
+   "slug": "evde-el-sanatlari-hobileri",
+   "title": "Evde Başlayabileceğin 8 Yaratıcı El Sanatı Hobisi ve Gerekli Malzemeler",
+   "views": 2
+  },
+  {
+   "path": "/makale/yetiskin-hobi-setleri/",
+   "slug": "yetiskin-hobi-setleri",
+   "title": "Yetişkin Hobi Setleri: Hangisi Alınır? (Boyama, Maket, Diamond Painting)",
+   "views": 2
+  },
+  {
    "path": "/makale/3d-yazici-anahtarlik-nasil-basilir-tasarim-ve-uretim-rehberi/",
    "slug": "3d-yazici-anahtarlik-nasil-basilir-tasarim-ve-uretim-rehberi",
    "title": "3D Yazıcı Anahtarlık Nasıl Basılır? Tasarım ve Üretim Rehberi",
+   "views": 1
+  },
+  {
+   "path": "/makale/bebek-battaniye-modelleri-orgu-ve-tig-isi-fikirleri/",
+   "slug": "bebek-battaniye-modelleri-orgu-ve-tig-isi-fikirleri",
+   "title": "Bebek Battaniye Modelleri: Örgü ve Tığ İşi Fikirleri",
    "views": 1
   },
   {
@@ -122,24 +148,6 @@
    "path": "/makale/ekmek-arasi-pasta/",
    "slug": "ekmek-arasi-pasta",
    "title": "Ekmek Arası Pasta",
-   "views": 1
-  },
-  {
-   "path": "/makale/en-cok-satan-lego-2026-w48/",
-   "slug": "en-cok-satan-lego-2026-w48",
-   "title": "Bu Haftanın En Çok Satan 3 LEGO ve model Ürünü (23 Kasım 2026)",
-   "views": 1
-  },
-  {
-   "path": "/makale/en-cok-satan-lego-2026-w50/",
-   "slug": "en-cok-satan-lego-2026-w50",
-   "title": "Bu Haftanın En Çok Satan 3 LEGO ve model Ürünü (7 Aralık 2026)",
-   "views": 1
-  },
-  {
-   "path": "/makale/en-cok-satan-muzik-2026-w48/",
-   "slug": "en-cok-satan-muzik-2026-w48",
-   "title": "Bu Haftanın En Çok Satan 3 Müzik aleti Ürünü (23 Kasım 2026)",
    "views": 1
   }
  ]
