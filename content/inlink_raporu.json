@@ -1,11 +1,11 @@
 {
  "tanim": "govde_gelen, başka bir makalenin gövdesinden gelen benzersiz iç linktir. Üst menü, altbilgi ve ekmek kırıntısı bu sayıda yoktur. yetim: yayındaki makale ya da içinde makalesi olan kategori sayfası, govde_gelen 0 veya 1 ise. Makalesi olmayan kategori sayfası menüden ulaşılır; alakasız gövde linki eklenmez ve makalesiz listesindedir. toplam_gelen, üretilmiş HTML içindeki diğer sayfalardan gelen benzersiz linktir. tik, ana sayfadan tıklama derinliğidir. gsc_oncelik, analytics_gsc.json içinde ortalama pozisyonu 8-20 olan sorguya denk sayfadır; dosya yoksa veya ok değilse boş kalır.",
  "ozet": {
-  "makale": 163,
+  "makale": 169,
   "kategori": 82,
-  "yetim_makale": 91,
-  "yetim_kategori": 43,
-  "yetim": 134,
+  "yetim_makale": 96,
+  "yetim_kategori": 42,
+  "yetim": 138,
   "makalesiz_kategori": 1,
   "sitemap_linksiz": [],
   "uc_tik_disi": [],
@@ -165,7 +165,7 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 257,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -237,7 +237,7 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 257,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -279,13 +279,25 @@
    "govde_kaynaklar": []
   },
   {
+   "yol": "/makale/analog-fotografciliga-baslamak-ilk-filmli-makine-secimi/",
+   "tur": "makale",
+   "baslik": "Analog Fotoğrafçılığa Başlamak: İlk Filmli Makine Nasıl Seçilir?",
+   "kategori": "sanat",
+   "alt_kategori": "fotografcilik",
+   "govde_gelen": 0,
+   "toplam_gelen": 263,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
    "yol": "/makale/balikcilik-av-yasagi/",
    "tur": "makale",
    "baslik": "Balıkçılık Av Yasağı",
    "kategori": "outdoor",
    "alt_kategori": "balikcilik",
    "govde_gelen": 0,
-   "toplam_gelen": 7,
+   "toplam_gelen": 5,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -297,7 +309,7 @@
    "kategori": "outdoor",
    "alt_kategori": "bisiklet",
    "govde_gelen": 0,
-   "toplam_gelen": 12,
+   "toplam_gelen": 10,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -359,6 +371,18 @@
    "govde_gelen": 0,
    "toplam_gelen": 11,
    "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
+   "yol": "/makale/cok-renkli-3d-baski-nasil-yapilir-filament-yazici-secimi/",
+   "tur": "makale",
+   "baslik": "Çok Renkli 3D Baskı Nasıl Yapılır? Filament ve Yazıcı Seçimi",
+   "kategori": "teknoloji",
+   "alt_kategori": "3d-yazici",
+   "govde_gelen": 0,
+   "toplam_gelen": 263,
+   "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -465,7 +489,7 @@
    "kategori": "bahce-bitki",
    "alt_kategori": "bahcecilik",
    "govde_gelen": 0,
-   "toplam_gelen": 12,
+   "toplam_gelen": 13,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -537,7 +561,7 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
-   "toplam_gelen": 15,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -549,7 +573,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 0,
-   "toplam_gelen": 6,
+   "toplam_gelen": 3,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -561,7 +585,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 0,
-   "toplam_gelen": 10,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -573,7 +597,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 0,
-   "toplam_gelen": 10,
+   "toplam_gelen": 11,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -585,7 +609,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 0,
-   "toplam_gelen": 15,
+   "toplam_gelen": 12,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -675,18 +699,6 @@
    "govde_kaynaklar": []
   },
   {
-   "yol": "/makale/ev-bitkileri-nasil-bakilir/",
-   "tur": "makale",
-   "baslik": "Ev Bitkileri Nasıl Bakılır?",
-   "kategori": "bahce-bitki",
-   "alt_kategori": "ev-bitkileri",
-   "govde_gelen": 0,
-   "toplam_gelen": 4,
-   "tik": 2,
-   "gsc_oncelik": false,
-   "govde_kaynaklar": []
-  },
-  {
    "yol": "/makale/evde-espresso-icin-ogutum-ayari-nasil-tuturulur/",
    "tur": "makale",
    "baslik": "Evde Espresso İçin Öğütüm Ayarı Nasıl Tuturulur?",
@@ -747,6 +759,30 @@
    "govde_kaynaklar": []
   },
   {
+   "yol": "/makale/kis-kampinda-usumemek-icin-uyku-tulumu-ve-mat-secimi/",
+   "tur": "makale",
+   "baslik": "Kış Kampında Üşümemek İçin Uyku Tulumu ve Mat Nasıl Seçilir?",
+   "kategori": "outdoor",
+   "alt_kategori": "kampcilik",
+   "govde_gelen": 0,
+   "toplam_gelen": 11,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
+   "yol": "/makale/kisin-ev-bitkisi-bakimi-sulama-isik-kalorifer/",
+   "tur": "makale",
+   "baslik": "Kışın Ev Bitkisi Bakımı: Sulama, Işık ve Kalorifer Düzeni",
+   "kategori": "bahce-bitki",
+   "alt_kategori": "ev-bitkileri",
+   "govde_gelen": 0,
+   "toplam_gelen": 7,
+   "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
    "yol": "/makale/kus-konmaz-cicegi-bakimi/",
    "tur": "makale",
    "baslik": "Kuş Konmaz Cicegi Bakimi",
@@ -755,6 +791,18 @@
    "govde_gelen": 0,
    "toplam_gelen": 3,
    "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
+   "yol": "/makale/kutu-oyunu-gecesi-nasil-duzenlenir-grup-icin-oyun-secimi/",
+   "tur": "makale",
+   "baslik": "Kutu Oyunu Gecesi Nasıl Düzenlenir? Grup İçin Oyun Seçimi Rehberi",
+   "kategori": "koleksiyon",
+   "alt_kategori": "masaustu-oyun",
+   "govde_gelen": 0,
+   "toplam_gelen": 18,
+   "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -903,13 +951,25 @@
    "govde_kaynaklar": []
   },
   {
+   "yol": "/makale/tig-isi-motif-nasil-orulur-granny-square/",
+   "tur": "makale",
+   "baslik": "Tığ İşi Motif Nasıl Örülür? Yeni Başlayanlar İçin Granny Square",
+   "kategori": "el-sanatlari",
+   "alt_kategori": "orgu-tig",
+   "govde_gelen": 0,
+   "toplam_gelen": 17,
+   "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
    "yol": "/makale/vintage-ve-antika-arasindaki-farklar-nelerdir-nasil-anlasilir/",
    "tur": "makale",
    "baslik": "Vintage ve Antika Arasındaki Farklar Nelerdir? Nasıl Anlaşılır?",
    "kategori": "koleksiyon",
    "alt_kategori": "vintage-antika",
    "govde_gelen": 0,
-   "toplam_gelen": 4,
+   "toplam_gelen": 3,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -1034,20 +1094,6 @@
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/trekking-bot-secimi-gore-tex-baslangic-botlari/"
-   ]
-  },
-  {
-   "yol": "/kategori/sanat/fotografcilik/",
-   "tur": "kategori",
-   "baslik": "Fotoğrafçılık",
-   "kategori": "sanat",
-   "alt_kategori": "fotografcilik",
-   "govde_gelen": 1,
-   "toplam_gelen": 7,
-   "tik": 2,
-   "gsc_oncelik": false,
-   "govde_kaynaklar": [
-    "/makale/fotograf-makinesi-secimi-canon-eos-r100-ile-baslangic/"
    ]
   },
   {
@@ -1295,7 +1341,7 @@
    "kategori": "muzik",
    "alt_kategori": "dj-produksiyon",
    "govde_gelen": 1,
-   "toplam_gelen": 257,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1387,17 +1433,17 @@
    ]
   },
   {
-   "yol": "/makale/fotografcilikta-altin-oran-nasil-uygulanir-kompozisyon-rehberi/",
+   "yol": "/makale/ev-bitkileri-nasil-bakilir/",
    "tur": "makale",
-   "baslik": "Fotoğrafçılıkta Altın Oran Nasıl Uygulanır? Kompozisyon Rehberi",
-   "kategori": "sanat",
-   "alt_kategori": "fotografcilik",
+   "baslik": "Ev Bitkileri Nasıl Bakılır?",
+   "kategori": "bahce-bitki",
+   "alt_kategori": "ev-bitkileri",
    "govde_gelen": 1,
-   "toplam_gelen": 9,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
-    "/makale/fotograf-makinesi-secimi-canon-eos-r100-ile-baslangic/"
+    "/makale/kisin-ev-bitkisi-bakimi-sulama-isik-kalorifer/"
    ]
   },
   {
@@ -1449,7 +1495,7 @@
    "kategori": "bilim-astronomi",
    "alt_kategori": "teleskop-astronomi",
    "govde_gelen": 1,
-   "toplam_gelen": 257,
+   "toplam_gelen": 10,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1463,7 +1509,7 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "orgu-tig",
    "govde_gelen": 1,
-   "toplam_gelen": 8,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1506,7 +1552,7 @@
    "alt_kategori": "kaligrafi-cizim",
    "govde_gelen": 1,
    "toplam_gelen": 10,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/kaligrafiye-baslarken-kalem-acisi-ve-cizgi-alistirmalari/"
@@ -1520,7 +1566,7 @@
    "alt_kategori": "kampcilik",
    "govde_gelen": 1,
    "toplam_gelen": 10,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/kampcilik-baslangic-rehberi/"
@@ -1547,7 +1593,7 @@
    "kategori": "outdoor",
    "alt_kategori": "kaya-tirmanis",
    "govde_gelen": 1,
-   "toplam_gelen": 9,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1617,7 +1663,7 @@
    "kategori": "teknoloji",
    "alt_kategori": "oyun-pc-modlama",
    "govde_gelen": 1,
-   "toplam_gelen": 11,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1753,9 +1799,9 @@
    "baslik": "2 Kişilik Kutu Oyunları: Türkiye'de Satılan Kutular",
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
-   "govde_gelen": 9,
-   "icerik_gelen": 14,
-   "toplam_gelen": 14,
+   "govde_gelen": 10,
+   "icerik_gelen": 15,
+   "toplam_gelen": 15,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1767,7 +1813,8 @@
     "/makale/en-cok-satan-lego-2026-w49/",
     "/makale/en-cok-satan-lego-2026-w50/",
     "/makale/en-iyi-kutu-oyunlari-2026/",
-    "/makale/evde-yapilacak-hobiler/"
+    "/makale/evde-yapilacak-hobiler/",
+    "/makale/kutu-oyunu-gecesi-nasil-duzenlenir-grup-icin-oyun-secimi/"
    ],
    "makale_sayisi": null
   },
@@ -1777,12 +1824,13 @@
    "baslik": "3D Yazıcı Alırken Nelere Bakmalı: Ender 3 V3 vs Bambu Lab A1 Mini",
    "kategori": "teknoloji",
    "alt_kategori": "3d-yazici",
-   "govde_gelen": 2,
-   "icerik_gelen": 10,
-   "toplam_gelen": 10,
+   "govde_gelen": 3,
+   "icerik_gelen": 11,
+   "toplam_gelen": 11,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
+    "/makale/cok-renkli-3d-baski-nasil-yapilir-filament-yazici-secimi/",
     "/makale/evde-yapilacak-hobiler/",
     "/makale/raspberry-pi-5-baslangic-kiti/"
    ],
@@ -1794,13 +1842,14 @@
    "baslik": "3D Yazıcı Anahtarlık Nasıl Basılır? Tasarım ve Üretim Rehberi",
    "kategori": "teknoloji",
    "alt_kategori": "3d-yazici",
-   "govde_gelen": 3,
-   "icerik_gelen": 11,
-   "toplam_gelen": 11,
+   "govde_gelen": 4,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/3d-yazici-alirken-nelere-bakmali-ender-3-v3-vs-bambu-lab-a1-mini/",
+    "/makale/cok-renkli-3d-baski-nasil-yapilir-filament-yazici-secimi/",
     "/makale/en-iyi-teknoloji-ekipmanlari-2026-alim-rehberi/",
     "/makale/teknoloji-icin-yeni-baslayanlar-rehberi-ilk-alinacak-ekipmanlar/"
    ],
@@ -1813,8 +1862,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "ahsap-isleri",
    "govde_gelen": 4,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1831,9 +1880,9 @@
    "baslik": "Aile Kutu Oyunları: Türkiye'de Çocuklu Masaya Uyanlar",
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
-   "govde_gelen": 7,
-   "icerik_gelen": 11,
-   "toplam_gelen": 11,
+   "govde_gelen": 8,
+   "icerik_gelen": 12,
+   "toplam_gelen": 12,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1843,6 +1892,7 @@
     "/makale/en-cok-satan-kutu-oyun-2026-w52/",
     "/makale/en-iyi-kutu-oyunlari-2026/",
     "/makale/evde-yapilacak-hobiler/",
+    "/makale/kutu-oyunu-gecesi-nasil-duzenlenir-grup-icin-oyun-secimi/",
     "/makale/yilbasi-hediyesi-kutu-oyunlari/"
    ],
    "makale_sayisi": null
@@ -1934,9 +1984,9 @@
    "baslik": "Amigurumi Başlangıç Seti: İlk Alınacaklar ve Temel Teknikler",
    "kategori": "el-sanatlari",
    "alt_kategori": "orgu-tig",
-   "govde_gelen": 6,
-   "icerik_gelen": 11,
-   "toplam_gelen": 11,
+   "govde_gelen": 7,
+   "icerik_gelen": 12,
+   "toplam_gelen": 12,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1945,8 +1995,23 @@
     "/makale/en-cok-satan-el-isi-2026-w50/",
     "/makale/en-cok-satan-el-isi-2026-w52/",
     "/makale/evde-yapilacak-hobiler/",
-    "/makale/orgu-tig-isi-baslangic-seti-ilk-alinacaklar-2026/"
+    "/makale/orgu-tig-isi-baslangic-seti-ilk-alinacaklar-2026/",
+    "/makale/tig-isi-motif-nasil-orulur-granny-square/"
    ],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/analog-fotografciliga-baslamak-ilk-filmli-makine-secimi/",
+   "tur": "makale",
+   "baslik": "Analog Fotoğrafçılığa Başlamak: İlk Filmli Makine Nasıl Seçilir?",
+   "kategori": "sanat",
+   "alt_kategori": "fotografcilik",
+   "govde_gelen": 0,
+   "icerik_gelen": 12,
+   "toplam_gelen": 263,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [],
    "makale_sayisi": null
   },
   {
@@ -1956,8 +2021,8 @@
    "kategori": "outdoor",
    "alt_kategori": "balikcilik",
    "govde_gelen": 0,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -1969,15 +2034,16 @@
    "baslik": "Bebek Battaniye Modelleri: Örgü ve Tığ İşi Fikirleri",
    "kategori": "el-sanatlari",
    "alt_kategori": "orgu-tig",
-   "govde_gelen": 3,
-   "icerik_gelen": 17,
-   "toplam_gelen": 257,
+   "govde_gelen": 4,
+   "icerik_gelen": 18,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/amigurumi-baslangic-seti/",
     "/makale/evde-yapilacak-hobiler/",
-    "/makale/orgu-tig-isi-baslangic-seti-ilk-alinacaklar-2026/"
+    "/makale/orgu-tig-isi-baslangic-seti-ilk-alinacaklar-2026/",
+    "/makale/tig-isi-motif-nasil-orulur-granny-square/"
    ],
    "makale_sayisi": null
   },
@@ -1988,8 +2054,8 @@
    "kategori": "outdoor",
    "alt_kategori": "bisiklet",
    "govde_gelen": 0,
-   "icerik_gelen": 12,
-   "toplam_gelen": 12,
+   "icerik_gelen": 10,
+   "toplam_gelen": 10,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2141,6 +2207,20 @@
    "makale_sayisi": null
   },
   {
+   "yol": "/makale/cok-renkli-3d-baski-nasil-yapilir-filament-yazici-secimi/",
+   "tur": "makale",
+   "baslik": "Çok Renkli 3D Baskı Nasıl Yapılır? Filament ve Yazıcı Seçimi",
+   "kategori": "teknoloji",
+   "alt_kategori": "3d-yazici",
+   "govde_gelen": 0,
+   "icerik_gelen": 19,
+   "toplam_gelen": 263,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [],
+   "makale_sayisi": null
+  },
+  {
    "yol": "/makale/davul-ipi-nasil-baglanir/",
    "tur": "makale",
    "baslik": "Davul İpi Nasıl Bağlanır?",
@@ -2161,9 +2241,9 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "deri-isleri",
    "govde_gelen": 3,
-   "icerik_gelen": 13,
-   "toplam_gelen": 13,
-   "tik": 1,
+   "icerik_gelen": 11,
+   "toplam_gelen": 11,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/amigurumi-baslangic-seti/",
@@ -2223,9 +2303,9 @@
    "kategori": "sanat",
    "alt_kategori": "dikis-nakis",
    "govde_gelen": 2,
-   "icerik_gelen": 10,
-   "toplam_gelen": 10,
-   "tik": 1,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/punch-nakisi-nasil-yapilir-baslangic-seti/",
@@ -2259,7 +2339,7 @@
    "alt_kategori": "dj-produksiyon",
    "govde_gelen": 1,
    "icerik_gelen": 13,
-   "toplam_gelen": 257,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2415,8 +2495,8 @@
    "kategori": "muzik",
    "alt_kategori": "gitar",
    "govde_gelen": 6,
-   "icerik_gelen": 14,
-   "toplam_gelen": 14,
+   "icerik_gelen": 13,
+   "toplam_gelen": 13,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2492,8 +2572,8 @@
    "kategori": "bahce-bitki",
    "alt_kategori": "bahcecilik",
    "govde_gelen": 0,
-   "icerik_gelen": 12,
-   "toplam_gelen": 12,
+   "icerik_gelen": 13,
+   "toplam_gelen": 13,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2576,8 +2656,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
-   "icerik_gelen": 15,
-   "toplam_gelen": 15,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2590,8 +2670,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 0,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 3,
+   "toplam_gelen": 3,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2604,8 +2684,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 0,
-   "icerik_gelen": 10,
-   "toplam_gelen": 10,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2618,8 +2698,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 0,
-   "icerik_gelen": 10,
-   "toplam_gelen": 10,
+   "icerik_gelen": 11,
+   "toplam_gelen": 11,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2632,8 +2712,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 0,
-   "icerik_gelen": 15,
-   "toplam_gelen": 15,
+   "icerik_gelen": 12,
+   "toplam_gelen": 12,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2792,13 +2872,14 @@
    "baslik": "En İyi Kamp Çadırı Seçimi 2026: 2 ve 4 Kişilik Karşılaştırma",
    "kategori": "outdoor",
    "alt_kategori": "kampcilik",
-   "govde_gelen": 2,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "govde_gelen": 3,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/kampcilik-baslangic-rehberi/",
+    "/makale/kis-kampinda-usumemek-icin-uyku-tulumu-ve-mat-secimi/",
     "/makale/trekking-bot-secimi-gore-tex-baslangic-botlari/"
    ],
    "makale_sayisi": null
@@ -2809,9 +2890,9 @@
    "baslik": "En İyi Kutu Oyunları 2026: Türkiye'de Satılanlar",
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
-   "govde_gelen": 8,
-   "icerik_gelen": 14,
-   "toplam_gelen": 14,
+   "govde_gelen": 9,
+   "icerik_gelen": 13,
+   "toplam_gelen": 13,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2821,6 +2902,7 @@
     "/makale/en-cok-satan-kutu-oyun-2026-w51/",
     "/makale/en-cok-satan-kutu-oyun-2026-w52/",
     "/makale/evde-yapilacak-hobiler/",
+    "/makale/kutu-oyunu-gecesi-nasil-duzenlenir-grup-icin-oyun-secimi/",
     "/makale/puzzle-aksesuarlari-masa-yapistirici-cerceve/",
     "/makale/yilbasi-hediyesi-kutu-oyunlari/"
    ],
@@ -2886,15 +2968,16 @@
    "baslik": "Ev Bitkileri Ağaç Türleri Nelerdir? İç Mekanda Yetişenler",
    "kategori": "bahce-bitki",
    "alt_kategori": "ev-bitkileri",
-   "govde_gelen": 3,
-   "icerik_gelen": 9,
-   "toplam_gelen": 257,
+   "govde_gelen": 4,
+   "icerik_gelen": 10,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/bonsai-baslangic-seti-makas-tel-ve-toprak/",
     "/makale/bonsai-nasil-toprak-sever/",
-    "/makale/ev-bitkileri-nasil-bakilir/"
+    "/makale/ev-bitkileri-nasil-bakilir/",
+    "/makale/kisin-ev-bitkisi-bakimi-sulama-isik-kalorifer/"
    ],
    "makale_sayisi": null
   },
@@ -2904,12 +2987,14 @@
    "baslik": "Ev Bitkileri Nasıl Bakılır?",
    "kategori": "bahce-bitki",
    "alt_kategori": "ev-bitkileri",
-   "govde_gelen": 0,
-   "icerik_gelen": 4,
-   "toplam_gelen": 4,
+   "govde_gelen": 1,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
-   "govde_kaynaklar": [],
+   "govde_kaynaklar": [
+    "/makale/kisin-ev-bitkisi-bakimi-sulama-isik-kalorifer/"
+   ],
    "makale_sayisi": null
   },
   {
@@ -2974,7 +3059,7 @@
    "alt_kategori": "evde-fitness",
    "govde_gelen": 3,
    "icerik_gelen": 13,
-   "toplam_gelen": 257,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3027,8 +3112,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "orgu-tig",
    "govde_gelen": 2,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3043,12 +3128,13 @@
    "baslik": "Fotoğraf Makinesi Seçimi: Yeni Başlayanlar İçin Canon EOS R100",
    "kategori": "sanat",
    "alt_kategori": "fotografcilik",
-   "govde_gelen": 2,
+   "govde_gelen": 3,
    "icerik_gelen": 8,
    "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
+    "/makale/analog-fotografciliga-baslamak-ilk-filmli-makine-secimi/",
     "/makale/drone-secimi-yeni-baslayanlar-icin/",
     "/makale/evde-yapilacak-hobiler/"
    ],
@@ -3060,12 +3146,13 @@
    "baslik": "Fotoğrafçılıkta Altın Oran Nasıl Uygulanır? Kompozisyon Rehberi",
    "kategori": "sanat",
    "alt_kategori": "fotografcilik",
-   "govde_gelen": 1,
-   "icerik_gelen": 9,
-   "toplam_gelen": 9,
+   "govde_gelen": 2,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
+    "/makale/analog-fotografciliga-baslamak-ilk-filmli-makine-secimi/",
     "/makale/fotograf-makinesi-secimi-canon-eos-r100-ile-baslangic/"
    ],
    "makale_sayisi": null
@@ -3178,7 +3265,7 @@
    "alt_kategori": "teleskop-astronomi",
    "govde_gelen": 1,
    "icerik_gelen": 10,
-   "toplam_gelen": 257,
+   "toplam_gelen": 10,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3193,8 +3280,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "orgu-tig",
    "govde_gelen": 1,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3260,7 +3347,7 @@
    "govde_gelen": 1,
    "icerik_gelen": 10,
    "toplam_gelen": 10,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/kaligrafiye-baslarken-kalem-acisi-ve-cizgi-alistirmalari/"
@@ -3287,14 +3374,15 @@
    "baslik": "Yeni Başlayanlar İçin Kampçılık Rehberi: İhtiyacın Olan Tüm Ekipmanlar (2026)",
    "kategori": "outdoor",
    "alt_kategori": "kampcilik",
-   "govde_gelen": 3,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "govde_gelen": 4,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/en-iyi-kamp-cadiri-secimi-2026-2-ve-4-kisilik-karsilastirma/",
     "/makale/evde-yapilacak-hobiler/",
+    "/makale/kis-kampinda-usumemek-icin-uyku-tulumu-ve-mat-secimi/",
     "/makale/trekking-bot-secimi-gore-tex-baslangic-botlari/"
    ],
    "makale_sayisi": null
@@ -3308,7 +3396,7 @@
    "govde_gelen": 1,
    "icerik_gelen": 10,
    "toplam_gelen": 10,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/kampcilik-baslangic-rehberi/"
@@ -3352,8 +3440,8 @@
    "kategori": "outdoor",
    "alt_kategori": "kaya-tirmanis",
    "govde_gelen": 1,
-   "icerik_gelen": 9,
-   "toplam_gelen": 9,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3439,6 +3527,34 @@
    "govde_gelen": 0,
    "icerik_gelen": 4,
    "toplam_gelen": 4,
+   "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/kis-kampinda-usumemek-icin-uyku-tulumu-ve-mat-secimi/",
+   "tur": "makale",
+   "baslik": "Kış Kampında Üşümemek İçin Uyku Tulumu ve Mat Nasıl Seçilir?",
+   "kategori": "outdoor",
+   "alt_kategori": "kampcilik",
+   "govde_gelen": 0,
+   "icerik_gelen": 11,
+   "toplam_gelen": 11,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/kisin-ev-bitkisi-bakimi-sulama-isik-kalorifer/",
+   "tur": "makale",
+   "baslik": "Kışın Ev Bitkisi Bakımı: Sulama, Işık ve Kalorifer Düzeni",
+   "kategori": "bahce-bitki",
+   "alt_kategori": "ev-bitkileri",
+   "govde_gelen": 0,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -3540,6 +3656,20 @@
    "icerik_gelen": 3,
    "toplam_gelen": 3,
    "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/kutu-oyunu-gecesi-nasil-duzenlenir-grup-icin-oyun-secimi/",
+   "tur": "makale",
+   "baslik": "Kutu Oyunu Gecesi Nasıl Düzenlenir? Grup İçin Oyun Seçimi Rehberi",
+   "kategori": "koleksiyon",
+   "alt_kategori": "masaustu-oyun",
+   "govde_gelen": 0,
+   "icerik_gelen": 18,
+   "toplam_gelen": 18,
+   "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
    "makale_sayisi": null
@@ -3716,14 +3846,15 @@
    "baslik": "Örgü & Tığ İşi Başlangıç Seti: İlk Alınacaklar (2026)",
    "kategori": "el-sanatlari",
    "alt_kategori": "orgu-tig",
-   "govde_gelen": 2,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "govde_gelen": 3,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/evde-yapilacak-hobiler/",
-    "/makale/kadinlar-icin-evde-yapilacak-hobiler/"
+    "/makale/kadinlar-icin-evde-yapilacak-hobiler/",
+    "/makale/tig-isi-motif-nasil-orulur-granny-square/"
    ],
    "makale_sayisi": null
   },
@@ -3748,8 +3879,8 @@
    "kategori": "teknoloji",
    "alt_kategori": "oyun-pc-modlama",
    "govde_gelen": 1,
-   "icerik_gelen": 11,
-   "toplam_gelen": 11,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3828,9 +3959,9 @@
    "kategori": "koleksiyon",
    "alt_kategori": "puzzle",
    "govde_gelen": 3,
-   "icerik_gelen": 8,
-   "toplam_gelen": 257,
-   "tik": 1,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/kart-oyunlari-adlari/",
@@ -3897,9 +4028,9 @@
    "kategori": "teknoloji",
    "alt_kategori": "raspberry-pi-elektronik",
    "govde_gelen": 2,
-   "icerik_gelen": 20,
-   "toplam_gelen": 20,
-   "tik": 1,
+   "icerik_gelen": 17,
+   "toplam_gelen": 17,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/en-iyi-raspberry-pi-elektronik-ekipmanlari-2026-alim-rehberi/",
@@ -4126,14 +4257,28 @@
    "makale_sayisi": null
   },
   {
+   "yol": "/makale/tig-isi-motif-nasil-orulur-granny-square/",
+   "tur": "makale",
+   "baslik": "Tığ İşi Motif Nasıl Örülür? Yeni Başlayanlar İçin Granny Square",
+   "kategori": "el-sanatlari",
+   "alt_kategori": "orgu-tig",
+   "govde_gelen": 0,
+   "icerik_gelen": 17,
+   "toplam_gelen": 17,
+   "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [],
+   "makale_sayisi": null
+  },
+  {
    "yol": "/makale/toprak-analizi-yaptirmadan-bahce-topragini-anlamanin-yollari/",
    "tur": "makale",
    "baslik": "Toprak Analizi Yaptırmadan Bahçe Toprağını Anlamanın Yolları",
    "kategori": "bahce-bitki",
    "alt_kategori": "bahcecilik",
    "govde_gelen": 2,
-   "icerik_gelen": 12,
-   "toplam_gelen": 12,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4182,8 +4327,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "vintage-antika",
    "govde_gelen": 0,
-   "icerik_gelen": 4,
-   "toplam_gelen": 4,
+   "icerik_gelen": 3,
+   "toplam_gelen": 3,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -4333,14 +4478,15 @@
    "baslik": "Yılbaşı Hediyesi Kutu Oyunları: Kime Hangi Oyun? (2026)",
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
-   "govde_gelen": 2,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "govde_gelen": 3,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/aile-kutu-oyunlari/",
-    "/makale/en-iyi-kutu-oyunlari-2026/"
+    "/makale/en-iyi-kutu-oyunlari-2026/",
+    "/makale/kutu-oyunu-gecesi-nasil-duzenlenir-grup-icin-oyun-secimi/"
    ],
    "makale_sayisi": null
   },
@@ -4415,15 +4561,15 @@
    "kategori": "outdoor",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 9,
-   "toplam_gelen": 257,
+   "icerik_gelen": 10,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/en-iyi-kamp-cadiri-secimi-2026-2-ve-4-kisilik-karsilastirma/",
     "/makale/kampcilik-baslangic-rehberi/"
    ],
-   "makale_sayisi": 7
+   "makale_sayisi": 8
   },
   {
    "yol": "/kategori/outdoor/kampcilik/",
@@ -4431,16 +4577,17 @@
    "baslik": "Kampçılık",
    "kategori": "outdoor",
    "alt_kategori": "kampcilik",
-   "govde_gelen": 2,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "govde_gelen": 3,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/en-iyi-kamp-cadiri-secimi-2026-2-ve-4-kisilik-karsilastirma/",
-    "/makale/kampcilik-baslangic-rehberi/"
+    "/makale/kampcilik-baslangic-rehberi/",
+    "/makale/kis-kampinda-usumemek-icin-uyku-tulumu-ve-mat-secimi/"
    ],
-   "makale_sayisi": 3
+   "makale_sayisi": 4
   },
   {
    "yol": "/kategori/outdoor/dagcilik-trekking/",
@@ -4507,8 +4654,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "",
    "govde_gelen": 3,
-   "icerik_gelen": 22,
-   "toplam_gelen": 257,
+   "icerik_gelen": 23,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4516,7 +4663,7 @@
     "/makale/hobi-odasi-nasil-kurulur/",
     "/makale/orgu-tig-isi-baslangic-seti-ilk-alinacaklar-2026/"
    ],
-   "makale_sayisi": 20
+   "makale_sayisi": 21
   },
   {
    "yol": "/kategori/el-sanatlari/orgu-tig/",
@@ -4524,18 +4671,19 @@
    "baslik": "Örgü & Tığ İşi",
    "kategori": "el-sanatlari",
    "alt_kategori": "orgu-tig",
-   "govde_gelen": 4,
-   "icerik_gelen": 13,
-   "toplam_gelen": 13,
+   "govde_gelen": 5,
+   "icerik_gelen": 14,
+   "toplam_gelen": 14,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/amigurumi-baslangic-seti/",
     "/makale/evde-el-sanatlari-hobileri/",
     "/makale/kadinlar-icin-evde-yapilacak-hobiler/",
-    "/makale/orgu-tig-isi-baslangic-seti-ilk-alinacaklar-2026/"
+    "/makale/orgu-tig-isi-baslangic-seti-ilk-alinacaklar-2026/",
+    "/makale/tig-isi-motif-nasil-orulur-granny-square/"
    ],
-   "makale_sayisi": 5
+   "makale_sayisi": 6
   },
   {
    "yol": "/kategori/el-sanatlari/taki-yapimi/",
@@ -4647,7 +4795,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 22,
-   "toplam_gelen": 257,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4740,8 +4888,8 @@
    "kategori": "teknoloji",
    "alt_kategori": "",
    "govde_gelen": 3,
-   "icerik_gelen": 19,
-   "toplam_gelen": 257,
+   "icerik_gelen": 20,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4749,7 +4897,7 @@
     "/makale/oyuncu-mouse-ve-klavye-seti-redragon-ve-logitech/",
     "/makale/raspberry-pi-5-baslangic-kiti/"
    ],
-   "makale_sayisi": 17
+   "makale_sayisi": 18
   },
   {
    "yol": "/kategori/teknoloji/raspberry-pi-elektronik/",
@@ -4774,16 +4922,17 @@
    "baslik": "3D Yazıcı",
    "kategori": "teknoloji",
    "alt_kategori": "3d-yazici",
-   "govde_gelen": 2,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "govde_gelen": 3,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/3d-yazici-alirken-nelere-bakmali-ender-3-v3-vs-bambu-lab-a1-mini/",
-    "/makale/3d-yazici-anahtarlik-nasil-basilir-tasarim-ve-uretim-rehberi/"
+    "/makale/3d-yazici-anahtarlik-nasil-basilir-tasarim-ve-uretim-rehberi/",
+    "/makale/cok-renkli-3d-baski-nasil-yapilir-filament-yazici-secimi/"
    ],
-   "makale_sayisi": 2
+   "makale_sayisi": 3
   },
   {
    "yol": "/kategori/teknoloji/drone/",
@@ -4842,15 +4991,15 @@
    "kategori": "koleksiyon",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 24,
-   "toplam_gelen": 257,
+   "icerik_gelen": 25,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/aile-kutu-oyunlari/",
     "/makale/en-iyi-kutu-oyunlari-2026/"
    ],
-   "makale_sayisi": 22
+   "makale_sayisi": 23
   },
   {
    "yol": "/kategori/koleksiyon/pul-para/",
@@ -4939,16 +5088,17 @@
    "baslik": "Masaüstü & Minyatür Oyunlar",
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
-   "govde_gelen": 2,
-   "icerik_gelen": 14,
-   "toplam_gelen": 14,
+   "govde_gelen": 3,
+   "icerik_gelen": 15,
+   "toplam_gelen": 15,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/aile-kutu-oyunlari/",
-    "/makale/en-iyi-kutu-oyunlari-2026/"
+    "/makale/en-iyi-kutu-oyunlari-2026/",
+    "/makale/kutu-oyunu-gecesi-nasil-duzenlenir-grup-icin-oyun-secimi/"
    ],
-   "makale_sayisi": 8
+   "makale_sayisi": 9
   },
   {
    "yol": "/kategori/spor-fitness/",
@@ -4958,7 +5108,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 12,
-   "toplam_gelen": 257,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5080,15 +5230,15 @@
    "kategori": "sanat",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 9,
-   "toplam_gelen": 257,
+   "icerik_gelen": 10,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/fotograf-makinesi-secimi-canon-eos-r100-ile-baslangic/",
     "/makale/punch-nakisi-nasil-yapilir-baslangic-seti/"
    ],
-   "makale_sayisi": 7
+   "makale_sayisi": 8
   },
   {
    "yol": "/kategori/sanat/fotografcilik/",
@@ -5096,15 +5246,16 @@
    "baslik": "Fotoğrafçılık",
    "kategori": "sanat",
    "alt_kategori": "fotografcilik",
-   "govde_gelen": 1,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "govde_gelen": 2,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
+    "/makale/analog-fotografciliga-baslamak-ilk-filmli-makine-secimi/",
     "/makale/fotograf-makinesi-secimi-canon-eos-r100-ile-baslangic/"
    ],
-   "makale_sayisi": 2
+   "makale_sayisi": 3
   },
   {
    "yol": "/kategori/sanat/kaligrafi-cizim/",
@@ -5176,7 +5327,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 12,
-   "toplam_gelen": 257,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5258,8 +5409,8 @@
    "kategori": "bahce-bitki",
    "alt_kategori": "",
    "govde_gelen": 3,
-   "icerik_gelen": 16,
-   "toplam_gelen": 257,
+   "icerik_gelen": 17,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5267,7 +5418,7 @@
     "/makale/bonsai-nasil-toprak-sever/",
     "/makale/emekliler-icin-hobiler/"
    ],
-   "makale_sayisi": 14
+   "makale_sayisi": 15
   },
   {
    "yol": "/kategori/bahce-bitki/bahcecilik/",
@@ -5291,17 +5442,18 @@
    "baslik": "Ev Bitkileri",
    "kategori": "bahce-bitki",
    "alt_kategori": "ev-bitkileri",
-   "govde_gelen": 3,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "govde_gelen": 4,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/ev-bitkileri-agac-turleri-nelerdir-ic-mekanda-yetisenler/",
     "/makale/ev-bitkileri-nasil-bakilir/",
-    "/makale/evde-yapilacak-hobiler/"
+    "/makale/evde-yapilacak-hobiler/",
+    "/makale/kisin-ev-bitkisi-bakimi-sulama-isik-kalorifer/"
    ],
-   "makale_sayisi": 2
+   "makale_sayisi": 3
   },
   {
    "yol": "/kategori/bahce-bitki/bonsai/",
@@ -5342,7 +5494,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 14,
-   "toplam_gelen": 257,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5424,7 +5576,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 9,
-   "toplam_gelen": 257,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5504,7 +5656,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 6,
-   "toplam_gelen": 257,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -5578,7 +5730,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 6,
-   "toplam_gelen": 257,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -5652,7 +5804,7 @@
    "alt_kategori": "",
    "govde_gelen": 4,
    "icerik_gelen": 11,
-   "toplam_gelen": 257,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
