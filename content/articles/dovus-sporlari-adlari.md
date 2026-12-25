@@ -3,7 +3,7 @@ title: "Dövüş Sporları Adları"
 slug: "dovus-sporlari-adlari"
 category: "spor-fitness"
 date: "2026-12-16"
-updated: "2026-12-16"
+updated: "2026-12-26"
 meta_title: "Dövüş Sporları Adları | Hobi Bul"
 meta_description: "En popüler dövüş sporları adları, vuruş ve tutuş disiplinlerinin farkları, kurs seçimi ve ekipman rehberi hakkında aradığın tüm bilgiler burada."
 excerpt: "En popüler dövüş sporları adları, vuruş ve tutuş disiplinlerinin farkları, kurs seçimi ve ekipman rehberi hakkında aradığın tüm bilgiler burada."
@@ -15,8 +15,7 @@ image_credit_url: "https://unsplash.com/@ahmadakiin?utm_source=hobibul&utm_mediu
 subcategory: "dovus-sporlari"
 draft: "false"
 ---
-
-Dövüş sporları denince akla boks, kick boks, muay thai, judo, karate, taekwondo, Brezilya jiu-jitsusu ve karma dövüş sanatları gelir. Bu disiplinler sadece yumruk ve tekmelerden ibaret değildir; fırlatma, eklem kilidi ve yer kontrolü gibi çok farklı teknik yaklaşımları barındırır. Minderde ya da ringde yer almayı düşünüyorsan, hangi branşın hedeflerine ve vücut yapına hitap ettiğini bilmen gerekir. Her stilin kendine has felsefesi, antrenman temposu ve vücuda yüklediği dinamikler farklıdır.
+Dövüş sporları denince akla boks, kick boks, muay thai, judo, karate, taekwondo, Brezilya jiu-jitsusu ve karma dövüş sanatları gelir. Bu disiplinler sadece yumruk ve tekmelerden ibaret değildir; fırlatma, eklem kilidi ve yer kontrolü gibi çok farklı teknik yaklaşımları barındırır. Minderde ya da ringde yer almayı düşünüyorsan, hangi branşın hedeflerine ve vücut yapına hitap ettiğini bilmen gerekir. Her stilin kendine has felsefesi, antrenman temposu ve vücuda yüklediği dinamikler farklıdır. Aynı Dövüş Sporları işinin devamı [Dövüş Sporları Arasındaki Farklar Nelerdir](/makale/dovus-sporlari-arasindaki-farklar-nelerdir-hangisi-sana-uygun/) rehberinde.
 
 ## Temel Bilgiler
 

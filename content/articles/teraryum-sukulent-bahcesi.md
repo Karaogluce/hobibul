@@ -3,7 +3,7 @@ title: "Teraryum Sukulent Bahçesi"
 slug: "teraryum-sukulent-bahcesi"
 category: "bahce-bitki"
 date: "2026-12-17"
-updated: "2026-12-17"
+updated: "2026-12-26"
 meta_title: "Teraryum Sukulent Bahçesi | Hobi Bul"
 meta_description: "Teraryum sukulent bahçesi kurarken bilmen gereken katman dizilimi, sulama yöntemleri ve bitki bakımı hakkında pratik rehber."
 excerpt: "Teraryum sukulent bahçesi kurarken bilmen gereken katman dizilimi, sulama yöntemleri ve bitki bakımı hakkında pratik rehber."
@@ -15,14 +15,13 @@ image_credit_url: "https://unsplash.com/@lejo?utm_source=hobibul&utm_medium=refe
 subcategory: "teraryum"
 draft: "false"
 ---
-
 Cam bir kaba sukulent yerleştirmek, kurak iklim bitkileriyle masa üstünde minyatür bir çöl köşesi kurmanın en derli toplu yoludur. İlk bakışta altı delik olmayan bir cam fanusta sukulent yaşatmak kulağa imkansız gibi gelebilir; çünkü bu bitkiler köklerinin ıslak kalmasından nefret eder. Yine de tabandaki taş dizilimini doğru kurup kabın hava almasını sağladığında, bu küçük düzenek çalışma alanında ya da salonunda formunu uzun süre korur. İşin sırrı, bitkiyi saksıda olduğu gibi rastgele sulamak yerine, camın içindeki su hareketini dışarıdan izleyerek dengede tutmaktan geçer.
 
 Sukulentler kendi gövde ve yaprak dokularında su biriktirdikleri için doğada haftalarca kuraklığa direnir. Cam bir kapta ise fazla suyun akıp gideceği bir tahliye deliği bulunmaz. Eğer suyu kontrolsüzce boca edersen kökler kısa sürede havasız kalıp çürür. Doğru drenaj katmanı, havadar bir toprak harcı ve doğrudan köke verilen ölçülü su bir araya geldiğinde kapalı görünen cam kaplar bile sukulentler için dengeli bir yaşam alanına dönüşür.
 
 ## Cam Kapta Sukulent Yaşatmanın Temel Mantığı
 
-Latince toprak anlamına gelen kelimeden türeyen teraryum kavramı, dilimizde kara ekosisteminin veya toprağın cam arkasında sergilenmesi şeklinde karşılık bulur. Klasik bir akvaryum su altı canlılarını odana getirirken, bu düzenek kara bitkilerini camın şeffaflığıyla buluşturur. Klasik teraryum denince akla genellikle eğrelti otları, fittonia gibi neme doymayan tropikal türler ve kapağı sıkıca kapalı buğulu kavanozlar gelir. Oysa sukulent söz konusu olduğunda bu nemli orman mantığını tamamen tersine çevirmen, ortamı kurak bir dağ yamacı gibi kurgulaman gerekir.
+Latince toprak anlamına gelen kelimeden türeyen teraryum kavramı, dilimizde kara ekosisteminin veya toprağın cam arkasında sergilenmesi şeklinde karşılık bulur. Klasik bir akvaryum su altı canlılarını odana getirirken, bu düzenek kara bitkilerini camın şeffaflığıyla buluşturur. Klasik teraryum denince akla genellikle eğrelti otları, fittonia gibi neme doymayan tropikal türler ve kapağı sıkıca kapalı buğulu kavanozlar gelir. Oysa sukulent söz konusu olduğunda bu nemli orman mantığını tamamen tersine çevirmen, ortamı kurak bir dağ yamacı gibi kurgulaman gerekir. Aynı teraryum işinin devamı [Teraryum Sukulent Bakımı Nasıl Yapılır](/makale/teraryum-sukulent-bakimi-nasil-yapilir-puf-noktalari/) rehberinde.
 
 Nem tutan kapalı fanuslar sukulentler için kısa sürede mantar ve çürüme felaketine yol açar. Bu yüzden sukulent aranjmanlarında kapağı kapalı şişeler yerine ağzı geniş açık kaseler, yayvan fanuslar veya hava sirkülasyonu sağlayan geometrik prizmalar kullanılır. Drenaj deliği olmayan cam kapta en büyük güvencen tabana sereceğin malzemelerdir. En alta fazla suyun köklerden uzak durmasını sağlayan gözenekli lav kırığı veya ponza serilir. Bu taşların hemen üzerine serpilecek aktif kömür ise tabanda bekleyen durgun suyun bakteri üretmesini, koku yapmasını ve küfe dönüşmesini engeller.
 

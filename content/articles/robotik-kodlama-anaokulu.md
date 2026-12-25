@@ -3,7 +3,7 @@ title: "Robotik Kodlama Anaokulu"
 slug: "robotik-kodlama-anaokulu"
 category: "teknoloji"
 date: "2026-12-16"
-updated: "2026-12-16"
+updated: "2026-12-26"
 meta_title: "Robotik Kodlama Anaokulu | Hobi Bul"
 meta_description: "Robotik kodlama anaokulu süreciyle miniklerin erken yaşta teknoloji ve temel mantık becerileriyle tanışma rehberi. Yeni başlayan için artı ve eksi notu da var."
 excerpt: "Robotik kodlama anaokulu süreciyle miniklerin erken yaşta teknoloji ve temel mantık becerileriyle tanışma rehberi. Yeni başlayan için artı ve eksi notu da var."
@@ -15,8 +15,7 @@ image_credit_url: "https://unsplash.com/@awcreativeut?utm_source=hobibul&utm_med
 subcategory: "robotik"
 draft: "false"
 ---
-
-Robotik kodlama anaokulu kavramı, erken çocukluk döneminde miniklerin temel algoritmik düşünce becerileriyle tanışmasını sağlayan özel eğitim yaklaşımlarını kapsar. Çocuğun eline ekran vermek yerine, fiziksel parçaları birleştirerek bir komut zinciri oluşturmasını hedefleyen bu sistem, soyut kavramları somutlaştırır. Okul öncesi çağdaki bir zihin için kodlama, klavye karşısında satırlarca yazı yazmak değil; renkli blokları mantıksal bir sıraya dizerek oyuncak bir aracı hareket ettirmekten ibarettir. Bu süreçte [Robotik & Kodlama](/kategori/teknoloji/robotik/) kategorisindeki temel yaklaşımlar, çocukların problem çözme kaslarını henüz oyun çağındayken çalıştırır.
+Robotik kodlama anaokulu kavramı, erken çocukluk döneminde miniklerin temel algoritmik düşünce becerileriyle tanışmasını sağlayan özel eğitim yaklaşımlarını kapsar. Çocuğun eline ekran vermek yerine, fiziksel parçaları birleştirerek bir komut zinciri oluşturmasını hedefleyen bu sistem, soyut kavramları somutlaştırır. Okul öncesi çağdaki bir zihin için kodlama, klavye karşısında satırlarca yazı yazmak değil; renkli blokları mantıksal bir sıraya dizerek oyuncak bir aracı hareket ettirmekten ibarettir. Bu süreçte [Robotik & Kodlama](/kategori/teknoloji/robotik/) kategorisindeki temel yaklaşımlar, çocukların problem çözme kaslarını henüz oyun çağındayken çalıştırır. Aynı robotik işinin devamı [robotik kodlama atölyesi](/makale/robotik-kodlama-atolyesi-ile-gelecege-adim-atin-nasil-baslanir/) rehberinde.
 
 Ebeveynler genellikle bu tür eğitimlerin çocukları çok erkenden ekran bağımlısı yapacağından endişelenir ancak anaokulu seviyesindeki robotik etkinliklerinin büyük kısmı ekransız kodlama temellerine dayanır. Halı üzerine serilen yön matları, oklar ve renkli kartlar yardımıyla çocuklar, birbirine komut vermeyi ve bir hedefe en kısa yoldan ulaşmayı öğrenir. Robotik kodlama eğitimi alırken minikler, hata yapmanın öğrenme sürecinin doğal bir parçası olduğunu deneyimler; çünkü yanlış bir hamle yaptığında robotun gitmek istediği yere varamadığını kendi gözleriyle görürler.
 

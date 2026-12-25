@@ -3,7 +3,7 @@ title: "Oyun Geliştirme Aşamaları"
 slug: "oyun-gelistirme-asamalari"
 category: "yazilim-kodlama"
 date: "2026-12-17"
-updated: "2026-12-22"
+updated: "2026-12-26"
 meta_title: "Oyun Geliştirme Aşamaları | Hobi Bul"
 meta_description: "Oyun geliştirme aşamaları hakkında bilmeniz gerekenler, programlama süreçleri ve proje yönetiminin temel adımları bu rehberde."
 excerpt: "Oyun geliştirme aşamaları hakkında bilmeniz gerekenler, programlama süreçleri ve proje yönetiminin temel adımları bu rehberde."
@@ -15,7 +15,7 @@ image_credit_url: "https://unsplash.com/@holumuyiwa?utm_source=hobibul&utm_mediu
 subcategory: "oyun-gelistirme"
 draft: "false"
 ---
-Oyun geliştirme, sıfırdan dijital bir evren inşa ederken izlenen yaratıcı ve teknik adımların tamamını kapsar. Ekran karşısına geçtiğin o ilk gün, aklındaki fikrin kağıda dökülmesiyle başlar ve kodların derlenip test edilmesine kadar uzanan uzun bir sürece dönüşür. Ekip ister tek başına bir bağımsız geliştirici olsun ister geniş bir stüdyo, her projenin içinden geçmesi gereken bazı dönüm noktaları bulunur. Bu süreç sadece kod yazmaktan ibaret değildir; hikaye anlatımı, görsel tasarım, ses tasarımı ve proje yönetimi gibi pek çok disiplinin bir arada çalışmasını gerektirir.
+Oyun geliştirme, sıfırdan dijital bir evren inşa ederken izlenen yaratıcı ve teknik adımların tamamını kapsar. Ekran karşısına geçtiğin o ilk gün, aklındaki fikrin kağıda dökülmesiyle başlar ve kodların derlenip test edilmesine kadar uzanan uzun bir sürece dönüşür. Ekip ister tek başına bir bağımsız geliştirici olsun ister geniş bir stüdyo, her projenin içinden geçmesi gereken bazı dönüm noktaları bulunur. Bu süreç sadece kod yazmaktan ibaret değildir; hikaye anlatımı, görsel tasarım, ses tasarımı ve proje yönetimi gibi pek çok disiplinin bir arada çalışmasını gerektirir. Aynı Oyun Geliştirme işinin devamı [Oyun Geliştirme Akademisi](/makale/oyun-gelistirme-akademisi-ile-kodlamadan-sifirdan-oyun-tasarla/) rehberinde.
 
 Ön hazırlık ve konsept aşaması, projenin temellerini atan en kritik adımdır. Ekranın karşısına geçip rastgele kod yazmaya başlamadan önce, mekaniklerin ve oyun döngüsünün kağıt üzerinde netleşmesi gerekir. Tasarım belgesi adı verilen bu kılavuz, projenin ana hatlarını çizer ve geliştirme sırasında nereye odaklanacağını gösterir. Karakterin hareket kabiliyetinden yapay zekaya, oyunun geçeceği evrenden ana hedeflere kadar her detay bu aşamada şekillenir. Eğer bu temel eksik kalırsa, ilerleyen haftalarda yazılan kodlar birbirine uyum sağlamaz ve projeyi baştan ele almak zorunda kalabilirsin.
 

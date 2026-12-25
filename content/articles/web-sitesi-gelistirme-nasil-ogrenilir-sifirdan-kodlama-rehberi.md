@@ -3,7 +3,7 @@ title: "Web Sitesi Geliştirme Nasıl Öğrenilir? Sıfırdan Kodlama Rehberi"
 slug: "web-sitesi-gelistirme-nasil-ogrenilir-sifirdan-kodlama-rehberi"
 category: "yazilim-kodlama"
 date: "2026-12-22"
-updated: "2026-12-22"
+updated: "2026-12-26"
 meta_title: "Sıfırdan Web Sitesi Geliştirme Rehberi | Hobi Bul"
 meta_description: "Web sitesi geliştirme sürecini sıfırdan öğrenmek isteyenler için kodlama dilleri, eğitim kaynakları ve pratik ipuçları içeren rehber."
 excerpt: "Web sitesi geliştirme sürecini sıfırdan öğrenmek isteyenler için kodlama dilleri, eğitim kaynakları ve pratik ipuçları içeren rehber."
@@ -15,8 +15,7 @@ image_credit_url: "https://unsplash.com/@nuff?utm_source=hobibul&utm_medium=refe
 subcategory: "web-gelistirme"
 draft: "false"
 ---
-
-Web sitesi geliştirme süreci, mantığını kavradıktan sonra dışarıdan göründüğü kadar karmaşık gelmemeye başlar ve sıfırdan bir altyapı kurmak birkaç temel adımı takip etmenle hızlanır. Bilgisayar ekranında boş bir metin belgesi açıp ilk satırı yazdığın an, aslında internetin çalışan mekanizmasına ilk müdahale edişindir. Tarayıcıların arkasında dönen çarkların nasıl işlediğini anlamak için önce temel yapı taşlarını oturtmak gerekir. Tasarımla işlevselliği birleştiren bu süreç sabır gerektirir, çünkü etiketlerin ve süslü parantezlerin arasında kaybolmak ilk haftalarda oldukça doğaldır.
+Web sitesi geliştirme süreci, mantığını kavradıktan sonra dışarıdan göründüğü kadar karmaşık gelmemeye başlar ve sıfırdan bir altyapı kurmak birkaç temel adımı takip etmenle hızlanır. Bilgisayar ekranında boş bir metin belgesi açıp ilk satırı yazdığın an, aslında internetin çalışan mekanizmasına ilk müdahale edişindir. Tarayıcıların arkasında dönen çarkların nasıl işlediğini anlamak için önce temel yapı taşlarını oturtmak gerekir. Tasarımla işlevselliği birleştiren bu süreç sabır gerektirir, çünkü etiketlerin ve süslü parantezlerin arasında kaybolmak ilk haftalarda oldukça doğaldır. Aynı Oyun Geliştirme işinin devamı [geliştirme akademisi](/makale/oyun-gelistirme-akademisi-ile-kodlamadan-sifirdan-oyun-tasarla/) rehberinde.
 
 ## Temel Bilgiler
 

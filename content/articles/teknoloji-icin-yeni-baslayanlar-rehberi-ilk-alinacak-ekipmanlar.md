@@ -3,7 +3,7 @@ title: "Teknolojiye Başlangıç Sırası: Arduino, Raspberry Pi, 3D Yazıcı ve
 slug: "teknoloji-icin-yeni-baslayanlar-rehberi-ilk-alinacak-ekipmanlar"
 category: "teknoloji"
 date: "2026-11-01"
-updated: "2026-12-19"
+updated: "2026-12-26"
 meta_title: "Başlangıç Sırası: Arduino, Pi 5, Drone | Hobi Bul"
 meta_description: "İlk alışveriş sırası Arduino Uno, Raspberry Pi 5, Ender 3 V3 ve DJI Mini 4K. Her adım bir sonrakini neden beklettiğini söyler."
 excerpt: "Önce kontrol kartı, sonra Pi 5, ardından 3D yazıcı ve drone. Sıra, hepsini aynı gün alma diye kuruldu."
@@ -28,7 +28,7 @@ Alışveriş sepetini doldururken mantıklı bir sıra takip etmek hem paranı k
 
 ### Temel Kontrol Kartı
 
-Elektronik ve kodlama temellerini öğrenmek istiyorsan işe küçük ve güvenilir bir kartla başlamalısın. tam da bu aşamada devreye girer; çünkü çok sayıda uyumlu sensör barındırır ve topluluk desteği devasa boyutlardadır. Kod yazmayı ve sensörlerin dış dünyayla nasıl iletişim kurduğunu bu kart üzerinde rahatça görebilirsin. Tabii ki işlem gücü sınırlı olduğu için büyük yazılımları veya yapay zeka modellerini burada çalıştıramazsın.
+Elektronik ve kodlama temellerini öğrenmek istiyorsan işe küçük ve güvenilir bir kartla başlamalısın. tam da bu aşamada devreye girer; çünkü çok sayıda uyumlu sensör barındırır ve topluluk desteği devasa boyutlardadır. Kod yazmayı ve sensörlerin dış dünyayla nasıl iletişim kurduğunu bu kart üzerinde rahatça görebilirsin. Tabii ki işlem gücü sınırlı olduğu için büyük yazılımları veya yapay zeka modellerini burada çalıştıramazsın. Aynı robotik işinin devamı [kodlama atölyesi](/makale/robotik-kodlama-atolyesi-ile-gelecege-adim-atin-nasil-baslanir/) rehberinde.
 
 ### Hesaplı Hesaplama Gücü ve Sunucu Projeleri
 

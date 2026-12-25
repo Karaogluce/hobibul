@@ -124,7 +124,13 @@
   "bilgi:el-sanatlari:diamond-painting:diamond-painting-ataturk",
   "bilgi:outdoor:balikcilik:balikcilik-atis-eldiveni",
   "bilgi:seyahat-gezi:backpacking:sirt-cantasi-askisi",
-  "bilgi:evcil-hayvan:kus-bakimi:evde-kus-bakimi"
+  "bilgi:evcil-hayvan:kus-bakimi:evde-kus-bakimi",
+  "bilgi:teknoloji:robotik:robotik-kodlama-atolyesi",
+  "bilgi:spor-fitness:dovus-sporlari:dovus-sporlari-arasindaki-farklar",
+  "bilgi:el-sanatlari:ahsap-isleri:ahsap-isleri-yapan-firmalar",
+  "bilgi:sanat:seramik-comlek:seramik-ve-comlek-ayni-sey-mi",
+  "bilgi:yazilim-kodlama:oyun-gelistirme:oyun-gelistirme-akademisi",
+  "bilgi:bahce-bitki:teraryum:teraryum-sukulent-bakimi"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -248,7 +254,13 @@
   "Kv16ITzhRKk",
   "fi09xYqmhpY",
   "hnRXKAWAPeg",
-  "d_WUckuuPso"
+  "d_WUckuuPso",
+  "l2FK3uwujlE",
+  "t98o0ycfmc4",
+  "IQbC4VU4YPQ",
+  "5fO9grtkVYo",
+  "u_JVHBXrseA",
+  "4PG6wLlVag4"
  ],
  "atlanan": [
   {
@@ -2495,6 +2507,36 @@
    "anahtar": "bilgi:seyahat-gezi:backpacking:sirt-cantasi-aski-aparati",
    "neden": "kısa (779 kelime, güvenlik tabanı 800)",
    "tarih": "2026-12-25"
+  },
+  {
+   "anahtar": "bilgi:el-sanatlari:ahsap-isleri:ahsap-cnc-isleri",
+   "neden": "kısa (698 kelime, güvenlik tabanı 800)",
+   "tarih": "2026-12-26"
+  },
+  {
+   "anahtar": "bilgi:el-sanatlari:ahsap-isleri:ahsap-el-isleri",
+   "neden": "kısa (759 kelime, güvenlik tabanı 800)",
+   "tarih": "2026-12-26"
+  },
+  {
+   "anahtar": "bilgi:el-sanatlari:ahsap-isleri:evde-ahsap-isleri",
+   "neden": "abartılı/kanıtsız ifade çok",
+   "tarih": "2026-12-26"
+  },
+  {
+   "anahtar": "bilgi:el-sanatlari:ahsap-isleri:evde-ahsap-isleri-icin-gerekli-aletler",
+   "neden": "kısa (785 kelime, güvenlik tabanı 800)",
+   "tarih": "2026-12-26"
+  },
+  {
+   "anahtar": "bilgi:yemek-mutfak:ekmek-pasta:ekmek-pasta-tarifi",
+   "neden": "kısa (608 kelime, güvenlik tabanı 800)",
+   "tarih": "2026-12-26"
+  },
+  {
+   "anahtar": "bilgi:yazilim-kodlama:oyun-gelistirme:oyun-fikrini-prototipe-cevirmenin-en-hizli-yolu",
+   "neden": "abartılı/kanıtsız ifade çok",
+   "tarih": "2026-12-26"
   }
  ],
  "makaleler": [
@@ -3107,6 +3149,36 @@
    "anahtar": "bilgi:evcil-hayvan:kus-bakimi:evde-kus-bakimi",
    "tarih": "2026-12-25",
    "slug": "evde-kus-bakimi-mutlu-ve-saglikli-bir-dost-icin-ipuclari"
+  },
+  {
+   "anahtar": "bilgi:teknoloji:robotik:robotik-kodlama-atolyesi",
+   "tarih": "2026-12-26",
+   "slug": "robotik-kodlama-atolyesi-ile-gelecege-adim-atin-nasil-baslanir"
+  },
+  {
+   "anahtar": "bilgi:spor-fitness:dovus-sporlari:dovus-sporlari-arasindaki-farklar",
+   "tarih": "2026-12-26",
+   "slug": "dovus-sporlari-arasindaki-farklar-nelerdir-hangisi-sana-uygun"
+  },
+  {
+   "anahtar": "bilgi:el-sanatlari:ahsap-isleri:ahsap-isleri-yapan-firmalar",
+   "tarih": "2026-12-26",
+   "slug": "ahsap-isleri-yapan-firmalarla-hayalinizdeki-mobilyayi-tasarlayin"
+  },
+  {
+   "anahtar": "bilgi:sanat:seramik-comlek:seramik-ve-comlek-ayni-sey-mi",
+   "tarih": "2026-12-26",
+   "slug": "seramik-ve-comlek-ayni-sey-mi-aralarindaki-farklar"
+  },
+  {
+   "anahtar": "bilgi:yazilim-kodlama:oyun-gelistirme:oyun-gelistirme-akademisi",
+   "tarih": "2026-12-26",
+   "slug": "oyun-gelistirme-akademisi-ile-kodlamadan-sifirdan-oyun-tasarla"
+  },
+  {
+   "anahtar": "bilgi:bahce-bitki:teraryum:teraryum-sukulent-bakimi",
+   "tarih": "2026-12-26",
+   "slug": "teraryum-sukulent-bakimi-nasil-yapilir-puf-noktalari"
   }
  ],
  "talep": [
