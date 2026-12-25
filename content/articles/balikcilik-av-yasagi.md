@@ -3,7 +3,7 @@ title: "Balıkçılık Av Yasağı"
 slug: "balikcilik-av-yasagi"
 category: "outdoor"
 date: "2026-12-16"
-updated: "2026-12-16"
+updated: "2026-12-25"
 meta_title: "Balıkçılık Av Yasağı | Hobi Bul"
 meta_description: "Balıkçılık av yasağı tarihleri, amatör olta kuralları, yasal sınırlamalar ve sezon dışı yapılması gereken pratik hazırlıklar rehberde."
 excerpt: "Balıkçılık av yasağı tarihleri, amatör olta kuralları, yasal sınırlamalar ve sezon dışı yapılması gereken pratik hazırlıklar rehberde."
@@ -15,14 +15,13 @@ image_credit_url: "https://unsplash.com/@gustavphoto?utm_source=hobibul&utm_medi
 subcategory: "balikcilik"
 draft: "false"
 ---
-
 Hafta sonu oltanı kapıp su kenarına gitmeyi düşünüyorsan, karşına çıkacak ilk ve en kritik kural dönemsel av yasaklarıdır. Balıkların havyar döküp neslini devam ettirebilmesi için Tarım ve Orman Bakanlığı her yıl belirli dönemleri avcılığa kapatır; çünkü suyun altındaki dengenin korunması, doğrudan bu üreme döngülerinin bölünmemesine bağlıdır. Kıyıdan ya da tekneden fark etmeksizin suya iğne bırakan herkes bu takvime uymakla yükümlüdür. Kısıtlamaların arkasındaki asıl mantık kafana göre balık tutmanı engellemek değil, su sıcaklığı ve biyolojik gelişim evrelerine saygı duyarak gelecek mevsimlerde de kıyıların balık yapmasını güvence altına almaktır.
 
 Plan yaparken sırf rüzgara ve hava durumuna bakıp yola çıkarsan göl kenarında tatsız sürprizlerle karşılaşabilirsin. Türkiye genelinde denizler ve iç sular birbirinden tamamen ayrı rejimlere tabidir ve yasak tarihleri de buna göre ayrışır. Denizlerde genelde büyük teknelerin, trollerin ve gırgırların operasyonları belirli aylarda durdurulur; tatlı sularda ise türün yumurtlama biyolojisine göre belirlenen özel takvimler işletilir. Örneğin turna balığı için kışın son günlerinde başlayan kısıtlama dönemi, sazan ya da yayın gibi daha ılık su arayan türlerde ilkbaharın ortasından yazın başına kadar sarkabilir.
 
 ## Balık boyları, üreme takvimi ve tebliğ kuralları nasıl işliyor?
 
-Sabahın ilk ışıklarında oltaları kurarken jandarma veya orman muhafaza görevlileriyle karşılaştığında neyin yasal olduğunu bilirsen kafan rahat eder. Ülkemizdeki amatör ve ticari balıkçılık faaliyetleri, Balıkçılık ve Su Ürünleri Genel Müdürlüğü tarafından yayımlanan su ürünleri avcılığı tebliğleriyle idare edilir. Bu metinler dört yıllık döngüler için hazırlanır, fakat değişen iklim şartları ve sucul popülasyonların durumuna göre zaman zaman ara kararlarla güncellenir. Düzenlemeler rastgele kararlarla değil, üniversitelerin su ürünleri fakültelerindeki araştırmacıların sahadan topladığı su sıcaklığı, yumurtlama periyotları ve popülasyon yoğunluğu verileriyle şekillenir. Bilimsel raporlar hangi su kaynağında hangi balığın dinlendirilmesi gerektiğini net biçimde ortaya koyar.
+Sabahın ilk ışıklarında oltaları kurarken jandarma veya orman muhafaza görevlileriyle karşılaştığında neyin yasal olduğunu bilirsen kafan rahat eder. Ülkemizdeki amatör ve ticari balıkçılık faaliyetleri, Balıkçılık ve Su Ürünleri Genel Müdürlüğü tarafından yayımlanan su ürünleri avcılığı tebliğleriyle idare edilir. Bu metinler dört yıllık döngüler için hazırlanır, fakat değişen iklim şartları ve sucul popülasyonların durumuna göre zaman zaman ara kararlarla güncellenir. Düzenlemeler rastgele kararlarla değil, üniversitelerin su ürünleri fakültelerindeki araştırmacıların sahadan topladığı su sıcaklığı, yumurtlama periyotları ve popülasyon yoğunluğu verileriyle şekillenir. Bilimsel raporlar hangi su kaynağında hangi balığın dinlendirilmesi gerektiğini net biçimde ortaya koyar. Aynı balıkçılık işinin devamı [Balıkçılık Atış Eldiveni Seçimi](/makale/balikcilik-atis-eldiveni-secimi-atislarda-performansi-artirin/) rehberinde.
 
 Denizlerde uygulanan genel yasak dönemi çoğunlukla ilkbaharın ortasından sonbaharın başlangıcına kadar devam eder. Bu kısıtlamanın temel hedefi deniz tabanını tarayan trollerle devasa gırgır ağlarını durdurmak, dip yapısını koruyarak anaç sürülerin rahatça yumurta bırakmasına imkan vermektir. İç sularda ise coğrafi bölgelerin iklimi bir olmadığı için takvim daha esnektir. Akdeniz havzasındaki bir baraj gölünün ısınma hızıyla Doğu Anadolu'daki yüksek rakımlı bir gölün su sıcaklığı denk düşmez. Bu yüzden sazan yasağı güney bölgelerinde erken haftalarda devreye girerken, doğu illerinde havaların geç ısınması sebebiyle daha ileri aylara kayar. Tatlı su avına meraklıysan tebliğdeki bölge haritalarını ve hedeflediğin türün asgari boy limitlerini bilmen gerekir; böylece hem istemeden yasak bir balığı alıkoymazsın hem de gereksiz idari yaptırımlardan uzak durursun.
 

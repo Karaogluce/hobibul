@@ -1,11 +1,11 @@
 {
  "tanim": "govde_gelen, başka bir makalenin gövdesinden gelen benzersiz iç linktir. Üst menü, altbilgi ve ekmek kırıntısı bu sayıda yoktur. yetim: yayındaki makale ya da içinde makalesi olan kategori sayfası, govde_gelen 0 veya 1 ise. Makalesi olmayan kategori sayfası menüden ulaşılır; alakasız gövde linki eklenmez ve makalesiz listesindedir. toplam_gelen, üretilmiş HTML içindeki diğer sayfalardan gelen benzersiz linktir. tik, ana sayfadan tıklama derinliğidir. gsc_oncelik, analytics_gsc.json içinde ortalama pozisyonu 8-20 olan sorguya denk sayfadır; dosya yoksa veya ok değilse boş kalır.",
  "ozet": {
-  "makale": 165,
+  "makale": 169,
   "kategori": 82,
-  "yetim_makale": 92,
+  "yetim_makale": 94,
   "yetim_kategori": 43,
-  "yetim": 135,
+  "yetim": 137,
   "makalesiz_kategori": 1,
   "sitemap_linksiz": [],
   "uc_tik_disi": [],
@@ -46,18 +46,6 @@
    "alt_kategori": "ahsap-isleri",
    "govde_gelen": 0,
    "toplam_gelen": 8,
-   "tik": 2,
-   "gsc_oncelik": false,
-   "govde_kaynaklar": []
-  },
-  {
-   "yol": "/kategori/evcil-hayvan/kus-bakimi/",
-   "tur": "kategori",
-   "baslik": "Kuş Bakımı",
-   "kategori": "evcil-hayvan",
-   "alt_kategori": "kus-bakimi",
-   "govde_gelen": 0,
-   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -117,7 +105,7 @@
    "kategori": "outdoor",
    "alt_kategori": "balikcilik",
    "govde_gelen": 0,
-   "toplam_gelen": 6,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -165,7 +153,7 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 259,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -237,7 +225,7 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 259,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -285,8 +273,8 @@
    "kategori": "outdoor",
    "alt_kategori": "balikcilik",
    "govde_gelen": 0,
-   "toplam_gelen": 7,
-   "tik": 1,
+   "toplam_gelen": 4,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -297,7 +285,7 @@
    "kategori": "outdoor",
    "alt_kategori": "bisiklet",
    "govde_gelen": 0,
-   "toplam_gelen": 12,
+   "toplam_gelen": 10,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -537,7 +525,7 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
-   "toplam_gelen": 15,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -699,6 +687,18 @@
    "govde_kaynaklar": []
   },
   {
+   "yol": "/makale/evde-kus-bakimi-mutlu-ve-saglikli-bir-dost-icin-ipuclari/",
+   "tur": "makale",
+   "baslik": "Evde Kuş Bakımı: Mutlu ve Sağlıklı Bir Dost İçin İpuçları",
+   "kategori": "evcil-hayvan",
+   "alt_kategori": "kus-bakimi",
+   "govde_gelen": 0,
+   "toplam_gelen": 263,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": []
+  },
+  {
    "yol": "/makale/hava-meteoroloji-baslangic-seti-ilk-alinacaklar-2026/",
    "tur": "makale",
    "baslik": "Hava & Meteoroloji Başlangıç Seti: İlk Alınacaklar (2026)",
@@ -729,7 +729,7 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "karavan",
    "govde_gelen": 0,
-   "toplam_gelen": 7,
+   "toplam_gelen": 6,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -753,7 +753,7 @@
    "kategori": "evcil-hayvan",
    "alt_kategori": "kus-bakimi",
    "govde_gelen": 0,
-   "toplam_gelen": 3,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -922,7 +922,7 @@
    "alt_kategori": "vlog",
    "govde_gelen": 0,
    "toplam_gelen": 7,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -933,7 +933,7 @@
    "kategori": "spor-fitness",
    "alt_kategori": "yoga-pilates",
    "govde_gelen": 0,
-   "toplam_gelen": 259,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -1007,6 +1007,20 @@
    ]
   },
   {
+   "yol": "/kategori/evcil-hayvan/kus-bakimi/",
+   "tur": "kategori",
+   "baslik": "Kuş Bakımı",
+   "kategori": "evcil-hayvan",
+   "alt_kategori": "kus-bakimi",
+   "govde_gelen": 1,
+   "toplam_gelen": 6,
+   "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/evde-kus-bakimi-mutlu-ve-saglikli-bir-dost-icin-ipuclari/"
+   ]
+  },
+  {
    "yol": "/kategori/koleksiyon/kart-oyunlari/",
    "tur": "kategori",
    "baslik": "Kart Oyunları",
@@ -1069,7 +1083,7 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "backpacking",
    "govde_gelen": 1,
-   "toplam_gelen": 5,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1287,6 +1301,20 @@
    ]
   },
   {
+   "yol": "/makale/balikcilik-atis-eldiveni-secimi-atislarda-performansi-artirin/",
+   "tur": "makale",
+   "baslik": "Balıkçılık Atış Eldiveni Seçimi: Atışlarda Performansı Artırın",
+   "kategori": "outdoor",
+   "alt_kategori": "balikcilik",
+   "govde_gelen": 1,
+   "toplam_gelen": 263,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/balikcilik-av-yasagi/"
+   ]
+  },
+  {
    "yol": "/makale/blog-yazarligi-egitimi-nereden-ve-nasil-baslamalisin/",
    "tur": "makale",
    "baslik": "Blog Yazarlığı Eğitimi: Nereden ve Nasıl Başlamalısın?",
@@ -1307,7 +1335,7 @@
    "kategori": "muzik",
    "alt_kategori": "dj-produksiyon",
    "govde_gelen": 1,
-   "toplam_gelen": 259,
+   "toplam_gelen": 13,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1532,7 +1560,7 @@
    "alt_kategori": "kampcilik",
    "govde_gelen": 1,
    "toplam_gelen": 10,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/kampcilik-baslangic-rehberi/"
@@ -1559,7 +1587,7 @@
    "kategori": "outdoor",
    "alt_kategori": "kaya-tirmanis",
    "govde_gelen": 1,
-   "toplam_gelen": 9,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1699,7 +1727,7 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "seyahat-fotograf",
    "govde_gelen": 1,
-   "toplam_gelen": 6,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1866,8 +1894,8 @@
    "kategori": "evcil-hayvan",
    "alt_kategori": "akvaryum",
    "govde_gelen": 3,
-   "icerik_gelen": 15,
-   "toplam_gelen": 15,
+   "icerik_gelen": 13,
+   "toplam_gelen": 13,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1962,15 +1990,31 @@
    "makale_sayisi": null
   },
   {
+   "yol": "/makale/balikcilik-atis-eldiveni-secimi-atislarda-performansi-artirin/",
+   "tur": "makale",
+   "baslik": "Balıkçılık Atış Eldiveni Seçimi: Atışlarda Performansı Artırın",
+   "kategori": "outdoor",
+   "alt_kategori": "balikcilik",
+   "govde_gelen": 1,
+   "icerik_gelen": 11,
+   "toplam_gelen": 263,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/balikcilik-av-yasagi/"
+   ],
+   "makale_sayisi": null
+  },
+  {
    "yol": "/makale/balikcilik-av-yasagi/",
    "tur": "makale",
    "baslik": "Balıkçılık Av Yasağı",
    "kategori": "outdoor",
    "alt_kategori": "balikcilik",
    "govde_gelen": 0,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
-   "tik": 1,
+   "icerik_gelen": 4,
+   "toplam_gelen": 4,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
    "makale_sayisi": null
@@ -1982,8 +2026,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "orgu-tig",
    "govde_gelen": 3,
-   "icerik_gelen": 17,
-   "toplam_gelen": 259,
+   "icerik_gelen": 18,
+   "toplam_gelen": 18,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2000,8 +2044,8 @@
    "kategori": "outdoor",
    "alt_kategori": "bisiklet",
    "govde_gelen": 0,
-   "icerik_gelen": 12,
-   "toplam_gelen": 12,
+   "icerik_gelen": 10,
+   "toplam_gelen": 10,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2173,8 +2217,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "deri-isleri",
    "govde_gelen": 3,
-   "icerik_gelen": 12,
-   "toplam_gelen": 12,
+   "icerik_gelen": 11,
+   "toplam_gelen": 11,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2213,8 +2257,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "diamond-painting",
    "govde_gelen": 7,
-   "icerik_gelen": 13,
-   "toplam_gelen": 13,
+   "icerik_gelen": 14,
+   "toplam_gelen": 14,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2225,6 +2269,24 @@
     "/makale/en-cok-satan-el-isi-2026-w50/",
     "/makale/evde-yapilacak-hobiler/",
     "/makale/puzzle-aksesuarlari-masa-yapistirici-cerceve/"
+   ],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/diamond-painting-yapimi-ataturk-portresi-nasil-islenir/",
+   "tur": "makale",
+   "baslik": "Diamond Painting Yapımı: Atatürk Portresi Nasıl İşlenir?",
+   "kategori": "el-sanatlari",
+   "alt_kategori": "diamond-painting",
+   "govde_gelen": 3,
+   "icerik_gelen": 13,
+   "toplam_gelen": 263,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/diamond-painting-nedir-nasil-yapilir/",
+    "/makale/evde-el-sanatlari-hobileri/",
+    "/makale/yetiskin-hobi-setleri/"
    ],
    "makale_sayisi": null
   },
@@ -2271,7 +2333,7 @@
    "alt_kategori": "dj-produksiyon",
    "govde_gelen": 1,
    "icerik_gelen": 13,
-   "toplam_gelen": 259,
+   "toplam_gelen": 13,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2588,8 +2650,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
-   "icerik_gelen": 15,
-   "toplam_gelen": 15,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2900,7 +2962,7 @@
    "alt_kategori": "ev-bitkileri",
    "govde_gelen": 3,
    "icerik_gelen": 9,
-   "toplam_gelen": 259,
+   "toplam_gelen": 9,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2985,9 +3047,9 @@
    "kategori": "spor-fitness",
    "alt_kategori": "evde-fitness",
    "govde_gelen": 3,
-   "icerik_gelen": 14,
-   "toplam_gelen": 259,
-   "tik": 1,
+   "icerik_gelen": 13,
+   "toplam_gelen": 13,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/evde-fitness-icin-ayarlanabilir-dambil-rehberi/",
@@ -3012,6 +3074,20 @@
     "/makale/kosu-ayakkabisi-secimi-yeni-baslayanlar-icin/",
     "/makale/yoga-mati-secimi-yeni-baslayanlar-icin/"
    ],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/evde-kus-bakimi-mutlu-ve-saglikli-bir-dost-icin-ipuclari/",
+   "tur": "makale",
+   "baslik": "Evde Kuş Bakımı: Mutlu ve Sağlıklı Bir Dost İçin İpuçları",
+   "kategori": "evcil-hayvan",
+   "alt_kategori": "kus-bakimi",
+   "govde_gelen": 0,
+   "icerik_gelen": 10,
+   "toplam_gelen": 263,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [],
    "makale_sayisi": null
   },
   {
@@ -3320,7 +3396,7 @@
    "govde_gelen": 1,
    "icerik_gelen": 10,
    "toplam_gelen": 10,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/kampcilik-baslangic-rehberi/"
@@ -3334,8 +3410,8 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "karavan",
    "govde_gelen": 0,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -3364,8 +3440,8 @@
    "kategori": "outdoor",
    "alt_kategori": "kaya-tirmanis",
    "govde_gelen": 1,
-   "icerik_gelen": 9,
-   "toplam_gelen": 9,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3397,8 +3473,8 @@
    "kategori": "evcil-hayvan",
    "alt_kategori": "kedi-bakimi",
    "govde_gelen": 3,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3549,8 +3625,8 @@
    "kategori": "evcil-hayvan",
    "alt_kategori": "kus-bakimi",
    "govde_gelen": 0,
-   "icerik_gelen": 3,
-   "toplam_gelen": 3,
+   "icerik_gelen": 4,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -3584,7 +3660,7 @@
    "alt_kategori": "lego-model",
    "govde_gelen": 2,
    "icerik_gelen": 18,
-   "toplam_gelen": 259,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3857,9 +3933,9 @@
    "kategori": "koleksiyon",
    "alt_kategori": "puzzle",
    "govde_gelen": 3,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
-   "tik": 1,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/kart-oyunlari-adlari/",
@@ -3987,8 +4063,8 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "seyahat-fotograf",
    "govde_gelen": 1,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4043,6 +4119,24 @@
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/sirt-cantasi-askisi-nasil-secilir-konforlu-seyahat-ipuclari/",
+   "tur": "makale",
+   "baslik": "Sırt Çantası Askısı Nasıl Seçilir? Konforlu Seyahat İpuçları",
+   "kategori": "seyahat-gezi",
+   "alt_kategori": "backpacking",
+   "govde_gelen": 3,
+   "icerik_gelen": 8,
+   "toplam_gelen": 263,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/seyahat-fotograf-albumu-nasil-hazirlanir-yaratici-fikirler/",
+    "/makale/sirt-cantasi-adidas/",
+    "/makale/vlog-kamerasi-nasil-kullanilir-baslangic-rehberi-ve-ipuclari/"
+   ],
    "makale_sayisi": null
   },
   {
@@ -4227,7 +4321,7 @@
    "govde_gelen": 0,
    "icerik_gelen": 7,
    "toplam_gelen": 7,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
    "makale_sayisi": null
@@ -4343,8 +4437,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "diamond-painting",
    "govde_gelen": 5,
-   "icerik_gelen": 9,
-   "toplam_gelen": 9,
+   "icerik_gelen": 10,
+   "toplam_gelen": 10,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4415,7 +4509,7 @@
    "alt_kategori": "yoga-pilates",
    "govde_gelen": 0,
    "icerik_gelen": 14,
-   "toplam_gelen": 259,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -4458,15 +4552,15 @@
    "kategori": "outdoor",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 9,
-   "toplam_gelen": 259,
+   "icerik_gelen": 10,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/en-iyi-kamp-cadiri-secimi-2026-2-ve-4-kisilik-karsilastirma/",
     "/makale/kampcilik-baslangic-rehberi/"
    ],
-   "makale_sayisi": 7
+   "makale_sayisi": 8
   },
   {
    "yol": "/kategori/outdoor/kampcilik/",
@@ -4508,12 +4602,12 @@
    "kategori": "outdoor",
    "alt_kategori": "balikcilik",
    "govde_gelen": 0,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
-   "makale_sayisi": 1
+   "makale_sayisi": 2
   },
   {
    "yol": "/kategori/outdoor/bisiklet/",
@@ -4550,8 +4644,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "",
    "govde_gelen": 3,
-   "icerik_gelen": 22,
-   "toplam_gelen": 259,
+   "icerik_gelen": 23,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4559,7 +4653,7 @@
     "/makale/hobi-odasi-nasil-kurulur/",
     "/makale/orgu-tig-isi-baslangic-seti-ilk-alinacaklar-2026/"
    ],
-   "makale_sayisi": 20
+   "makale_sayisi": 21
   },
   {
    "yol": "/kategori/el-sanatlari/orgu-tig/",
@@ -4654,16 +4748,17 @@
    "baslik": "Diamond Painting",
    "kategori": "el-sanatlari",
    "alt_kategori": "diamond-painting",
-   "govde_gelen": 2,
-   "icerik_gelen": 9,
-   "toplam_gelen": 9,
+   "govde_gelen": 3,
+   "icerik_gelen": 10,
+   "toplam_gelen": 10,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/diamond-painting-nedir-nasil-yapilir/",
+    "/makale/diamond-painting-yapimi-ataturk-portresi-nasil-islenir/",
     "/makale/yetiskin-hobi-setleri/"
    ],
-   "makale_sayisi": 2
+   "makale_sayisi": 3
   },
   {
    "yol": "/kategori/el-sanatlari/deri-isleri/",
@@ -4690,7 +4785,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 22,
-   "toplam_gelen": 259,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4784,7 +4879,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 19,
-   "toplam_gelen": 259,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4886,7 +4981,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 25,
-   "toplam_gelen": 259,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5002,7 +5097,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 13,
-   "toplam_gelen": 259,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5125,7 +5220,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 9,
-   "toplam_gelen": 259,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5220,7 +5315,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 12,
-   "toplam_gelen": 259,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5303,7 +5398,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 16,
-   "toplam_gelen": 259,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5385,8 +5480,8 @@
    "kategori": "evcil-hayvan",
    "alt_kategori": "",
    "govde_gelen": 3,
-   "icerik_gelen": 14,
-   "toplam_gelen": 259,
+   "icerik_gelen": 15,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5394,7 +5489,7 @@
     "/makale/kedi-bakim-seti-tirmalama-firca-ve-oyuncak/",
     "/makale/kopek-yuruyus-ve-egitim-seti/"
    ],
-   "makale_sayisi": 12
+   "makale_sayisi": 13
   },
   {
    "yol": "/kategori/evcil-hayvan/kopek-bakimi/",
@@ -5452,13 +5547,15 @@
    "baslik": "Kuş Bakımı",
    "kategori": "evcil-hayvan",
    "alt_kategori": "kus-bakimi",
-   "govde_gelen": 0,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "govde_gelen": 1,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
-   "govde_kaynaklar": [],
-   "makale_sayisi": 1
+   "govde_kaynaklar": [
+    "/makale/evde-kus-bakimi-mutlu-ve-saglikli-bir-dost-icin-ipuclari/"
+   ],
+   "makale_sayisi": 2
   },
   {
    "yol": "/kategori/bilim-astronomi/",
@@ -5468,7 +5565,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 9,
-   "toplam_gelen": 259,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5547,12 +5644,12 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "icerik_gelen": 6,
-   "toplam_gelen": 259,
+   "icerik_gelen": 7,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
-   "makale_sayisi": 4
+   "makale_sayisi": 5
   },
   {
    "yol": "/kategori/seyahat-gezi/backpacking/",
@@ -5561,14 +5658,14 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "backpacking",
    "govde_gelen": 1,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/sirt-cantasi-adidas/"
    ],
-   "makale_sayisi": 1
+   "makale_sayisi": 2
   },
   {
    "yol": "/kategori/seyahat-gezi/seyahat-fotograf/",
@@ -5622,7 +5719,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 6,
-   "toplam_gelen": 259,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -5696,7 +5793,7 @@
    "alt_kategori": "",
    "govde_gelen": 4,
    "icerik_gelen": 11,
-   "toplam_gelen": 259,
+   "toplam_gelen": 263,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [

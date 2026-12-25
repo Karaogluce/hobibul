@@ -120,7 +120,11 @@
   "bilgi:bilim-astronomi:teleskop-astronomi:ilk-teleskopla-ay-gozlemi-baslangic-icin-rehber",
   "bilgi:bahce-bitki:ev-bitkileri:ev-bitkileri-agac",
   "bilgi:spor-fitness:yoga-pilates:yoga-pilates-blok",
-  "ticari:koleksiyon:lego-model:lego-model-arabalar"
+  "ticari:koleksiyon:lego-model:lego-model-arabalar",
+  "bilgi:el-sanatlari:diamond-painting:diamond-painting-ataturk",
+  "bilgi:outdoor:balikcilik:balikcilik-atis-eldiveni",
+  "bilgi:seyahat-gezi:backpacking:sirt-cantasi-askisi",
+  "bilgi:evcil-hayvan:kus-bakimi:evde-kus-bakimi"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -240,7 +244,11 @@
   "JUh8kYEauFs",
   "vuovi2aRFhU",
   "Mzbe_2BJwMI",
-  "vvvnq-6e_48"
+  "vvvnq-6e_48",
+  "Kv16ITzhRKk",
+  "fi09xYqmhpY",
+  "hnRXKAWAPeg",
+  "d_WUckuuPso"
  ],
  "atlanan": [
   {
@@ -2482,6 +2490,11 @@
    "anahtar": "bilgi:muzik:dj-produksiyon:dj-produksiyon-egitimi",
    "neden": "kısa (649 kelime, güvenlik tabanı 800)",
    "tarih": "2026-12-24"
+  },
+  {
+   "anahtar": "bilgi:seyahat-gezi:backpacking:sirt-cantasi-aski-aparati",
+   "neden": "kısa (779 kelime, güvenlik tabanı 800)",
+   "tarih": "2026-12-25"
   }
  ],
  "makaleler": [
@@ -3074,6 +3087,26 @@
    "anahtar": "ticari:koleksiyon:lego-model:lego-model-arabalar",
    "tarih": "2026-12-25",
    "slug": "lego-model-arabalar-ile-koleksiyona-nasil-baslanir"
+  },
+  {
+   "anahtar": "bilgi:el-sanatlari:diamond-painting:diamond-painting-ataturk",
+   "tarih": "2026-12-25",
+   "slug": "diamond-painting-yapimi-ataturk-portresi-nasil-islenir"
+  },
+  {
+   "anahtar": "bilgi:outdoor:balikcilik:balikcilik-atis-eldiveni",
+   "tarih": "2026-12-25",
+   "slug": "balikcilik-atis-eldiveni-secimi-atislarda-performansi-artirin"
+  },
+  {
+   "anahtar": "bilgi:seyahat-gezi:backpacking:sirt-cantasi-askisi",
+   "tarih": "2026-12-25",
+   "slug": "sirt-cantasi-askisi-nasil-secilir-konforlu-seyahat-ipuclari"
+  },
+  {
+   "anahtar": "bilgi:evcil-hayvan:kus-bakimi:evde-kus-bakimi",
+   "tarih": "2026-12-25",
+   "slug": "evde-kus-bakimi-mutlu-ve-saglikli-bir-dost-icin-ipuclari"
   }
  ],
  "talep": [

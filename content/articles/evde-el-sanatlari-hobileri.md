@@ -6,7 +6,7 @@ meta_title: "Evde El Sanatları: 8 Hobi Fikri | Hobi Bul"
 meta_description: "Evde başlayabileceğin 8 el sanatı hobisi ve gerekli malzemeler: örgü, takı, ahşap ve resim için ürün önerileri ve satın alma bağlantıları."
 excerpt: "Örgüden sulu boyaya, ahşap oymacılığından takı tasarımına evde başlayabileceğin 8 el sanatı hobisini ve her biri için ihtiyacın olan malzemeleri keşfet."
 date: "2026-10-27"
-updated: "2026-12-19"
+updated: "2026-12-25"
 image: "/img/makale/el-sanatlari.webp"
 image_alt: "El sanatları için fırça, ip ve yapıştırıcılar"
 image_credit: "Unsplash"
@@ -187,7 +187,7 @@ Aynı işe bakan bir diğeri [Rich 12'Li 60 Cc Master-Mix Akrilik Set](https://w
 
 Listenin devamında [Kargaburun Yuvarlak-Düz-Yan Keski Takı Pense Seti MX-14](https://www.amazon.com.tr/dp/B0GHJ94TXF?tag=hobibulsite-21) var.
 
-Diamond painting için Amazon.com.tr sayfasında [Bardak Temalı Elmas Boyama Seti Bardak Altlığı](https://www.amazon.com.tr/dp/B0H778QSD5?tag=hobibulsite-21) duruyor.
+Diamond painting için Amazon.com.tr sayfasında [Bardak Temalı Elmas Boyama Seti Bardak Altlığı](https://www.amazon.com.tr/dp/B0H778QSD5?tag=hobibulsite-21) duruyor. Aynı Diamond Painting işinin devamı [Painting Yapımı](/makale/diamond-painting-yapimi-ataturk-portresi-nasil-islenir/) rehberinde.
 
 Aynı işe bakan bir diğeri [Hannah 12 parça Boya Fırçası Seti, Çocuklar, Yetişkinler, Yeni Başlayanlar ve](https://www.amazon.com.tr/dp/B0D2P99WMN?tag=hobibulsite-21).
 
