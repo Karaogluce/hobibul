@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24",
+ "generated_at": "2026-12-25",
  "period_days": 30,
  "visitors_daily": [
   {
@@ -82,7 +82,7 @@
  "channels": [
   {
    "name": "Organic Search",
-   "sessions": 28
+   "sessions": 30
   },
   {
    "name": "Direct",
