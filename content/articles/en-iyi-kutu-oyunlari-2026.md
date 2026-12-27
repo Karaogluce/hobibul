@@ -4,14 +4,14 @@ slug: "en-iyi-kutu-oyunlari-2026"
 category: "koleksiyon"
 subcategory: "masaustu-oyun"
 date: "2026-11-04"
-updated: "2026-11-16"
+updated: "2026-12-27"
 meta_title: "En İyi Kutu Oyunları 2026: Türkiye'de Satılanlar | Hobi Bul"
 meta_description: "Amazon.com.tr başlığı tutan kutu oyunları: ASMODEE DiXit Yeni! Hayalini Anlat, Çok Renkli, Ticket to Ride Europe, Z-Man Games Pandemic."
 excerpt: "Amazon.com.tr başlığı tutan kutu oyunları: ASMODEE DiXit Yeni! Hayalini Anlat, Çok Renkli, Ticket to Ride Europe, Z-Man Games Pandemic."
 focus_keyword: "en iyi kutu oyunları"
 draft: "false"
 ---
-Bu listedeki her kutu Amazon.com.tr'de açılıyor ve sayfa başlığı oyunun adını taşıyor. Dar listeler ayrı: [2 kişilik](/makale/2-kisilik-kutu-oyunlari/) ve [aile](/makale/aile-kutu-oyunlari/). Hepsi [masaüstü oyunlar](/kategori/koleksiyon/masaustu-oyun/) kategorisinde. Aynı masaüstü işinin devamı [Yılbaşı Hediyesi Kutu Oyunları](/makale/yilbasi-hediyesi-kutu-oyunlari/) rehberinde.
+Bu listedeki her kutu Amazon.com.tr'de açılıyor ve sayfa başlığı oyunun adını taşıyor. Dar listeler ayrı: [2 kişilik](/makale/2-kisilik-kutu-oyunlari/) ve [aile](/makale/aile-kutu-oyunlari/). Hepsi [masaüstü oyunlar](/kategori/koleksiyon/masaustu-oyun/) kategorisinde. Aynı masaüstü işinin devamı [Yılbaşı Hediyesi Kutu Oyunları](/makale/yilbasi-hediyesi-kutu-oyunlari/) rehberinde. Aynı Kart Oyunları işinin devamı [kart oyunları alışveriş](/makale/kart-oyunlari-alisveris-rehberi-koleksiyon-icin-en-dogru-secimler/) rehberinde.
 
 ## Kutular
 

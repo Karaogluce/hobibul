@@ -1,11 +1,11 @@
 {
  "tanim": "govde_gelen, başka bir makalenin gövdesinden gelen benzersiz iç linktir. Üst menü, altbilgi ve ekmek kırıntısı bu sayıda yoktur. yetim: yayındaki makale ya da içinde makalesi olan kategori sayfası, govde_gelen 0 veya 1 ise. Makalesi olmayan kategori sayfası menüden ulaşılır; alakasız gövde linki eklenmez ve makalesiz listesindedir. toplam_gelen, üretilmiş HTML içindeki diğer sayfalardan gelen benzersiz linktir. tik, ana sayfadan tıklama derinliğidir. gsc_oncelik, analytics_gsc.json içinde ortalama pozisyonu 8-20 olan sorguya denk sayfadır; dosya yoksa veya ok değilse boş kalır.",
  "ozet": {
-  "makale": 175,
+  "makale": 176,
   "kategori": 82,
   "yetim_makale": 97,
-  "yetim_kategori": 42,
-  "yetim": 139,
+  "yetim_kategori": 41,
+  "yetim": 138,
   "makalesiz_kategori": 1,
   "sitemap_linksiz": [],
   "uc_tik_disi": [],
@@ -141,7 +141,7 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 269,
+   "toplam_gelen": 270,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -201,7 +201,7 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 269,
+   "toplam_gelen": 270,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -225,7 +225,7 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "ahsap-isleri",
    "govde_gelen": 0,
-   "toplam_gelen": 269,
+   "toplam_gelen": 270,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -549,7 +549,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 0,
-   "toplam_gelen": 11,
+   "toplam_gelen": 10,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -994,20 +994,6 @@
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/evde-kus-bakimi-mutlu-ve-saglikli-bir-dost-icin-ipuclari/"
-   ]
-  },
-  {
-   "yol": "/kategori/koleksiyon/kart-oyunlari/",
-   "tur": "kategori",
-   "baslik": "Kart Oyunları",
-   "kategori": "koleksiyon",
-   "alt_kategori": "kart-oyunlari",
-   "govde_gelen": 1,
-   "toplam_gelen": 7,
-   "tik": 2,
-   "gsc_oncelik": false,
-   "govde_kaynaklar": [
-    "/makale/kart-oyunlari-adlari/"
    ]
   },
   {
@@ -1577,7 +1563,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "kart-oyunlari",
    "govde_gelen": 1,
-   "toplam_gelen": 4,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1731,7 +1717,7 @@
    "kategori": "sanat",
    "alt_kategori": "seramik-comlek",
    "govde_gelen": 1,
-   "toplam_gelen": 269,
+   "toplam_gelen": 270,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1759,7 +1745,7 @@
    "kategori": "bahce-bitki",
    "alt_kategori": "teraryum",
    "govde_gelen": 1,
-   "toplam_gelen": 269,
+   "toplam_gelen": 8,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1905,7 +1891,7 @@
    "alt_kategori": "ahsap-isleri",
    "govde_gelen": 0,
    "icerik_gelen": 14,
-   "toplam_gelen": 269,
+   "toplam_gelen": 270,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2325,9 +2311,9 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "diamond-painting",
    "govde_gelen": 3,
-   "icerik_gelen": 14,
-   "toplam_gelen": 14,
-   "tik": 1,
+   "icerik_gelen": 13,
+   "toplam_gelen": 13,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/diamond-painting-nedir-nasil-yapilir/",
@@ -2470,7 +2456,7 @@
    "alt_kategori": "dovus-sporlari",
    "govde_gelen": 3,
    "icerik_gelen": 15,
-   "toplam_gelen": 269,
+   "toplam_gelen": 270,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2770,8 +2756,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 0,
-   "icerik_gelen": 11,
-   "toplam_gelen": 11,
+   "icerik_gelen": 10,
+   "toplam_gelen": 10,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -3488,12 +3474,30 @@
    "kategori": "koleksiyon",
    "alt_kategori": "kart-oyunlari",
    "govde_gelen": 1,
-   "icerik_gelen": 4,
-   "toplam_gelen": 4,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/en-cok-satan-kutu-oyun-2026-w51/"
+   ],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/kart-oyunlari-alisveris-rehberi-koleksiyon-icin-en-dogru-secimler/",
+   "tur": "makale",
+   "baslik": "Kart Oyunları Alışveriş Rehberi: Koleksiyon İçin En Doğru Seçimler",
+   "kategori": "koleksiyon",
+   "alt_kategori": "kart-oyunlari",
+   "govde_gelen": 3,
+   "icerik_gelen": 11,
+   "toplam_gelen": 270,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/aile-kutu-oyunlari/",
+    "/makale/en-iyi-kutu-oyunlari-2026/",
+    "/makale/kart-oyunlari-adlari/"
    ],
    "makale_sayisi": null
   },
@@ -3725,7 +3729,7 @@
    "govde_gelen": 2,
    "icerik_gelen": 18,
    "toplam_gelen": 18,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/en-iyi-lego-setleri-yetiskin-bonsai-ve-speed-champions/",
@@ -3904,7 +3908,7 @@
    "alt_kategori": "oyun-gelistirme",
    "govde_gelen": 2,
    "icerik_gelen": 8,
-   "toplam_gelen": 269,
+   "toplam_gelen": 270,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3964,8 +3968,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "pul-para",
    "govde_gelen": 2,
-   "icerik_gelen": 9,
-   "toplam_gelen": 9,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4014,8 +4018,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "puzzle",
    "govde_gelen": 3,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4131,7 +4135,7 @@
    "alt_kategori": "robotik",
    "govde_gelen": 2,
    "icerik_gelen": 16,
-   "toplam_gelen": 269,
+   "toplam_gelen": 270,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4162,7 +4166,7 @@
    "alt_kategori": "seramik-comlek",
    "govde_gelen": 1,
    "icerik_gelen": 12,
-   "toplam_gelen": 269,
+   "toplam_gelen": 270,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4370,7 +4374,7 @@
    "alt_kategori": "teraryum",
    "govde_gelen": 1,
    "icerik_gelen": 8,
-   "toplam_gelen": 269,
+   "toplam_gelen": 8,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4683,7 +4687,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 10,
-   "toplam_gelen": 269,
+   "toplam_gelen": 270,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4775,7 +4779,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 24,
-   "toplam_gelen": 269,
+   "toplam_gelen": 270,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4915,7 +4919,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 22,
-   "toplam_gelen": 269,
+   "toplam_gelen": 270,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5009,7 +5013,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 20,
-   "toplam_gelen": 269,
+   "toplam_gelen": 270,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5111,15 +5115,15 @@
    "kategori": "koleksiyon",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 25,
-   "toplam_gelen": 269,
+   "icerik_gelen": 26,
+   "toplam_gelen": 270,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/aile-kutu-oyunlari/",
     "/makale/en-iyi-kutu-oyunlari-2026/"
    ],
-   "makale_sayisi": 23
+   "makale_sayisi": 24
   },
   {
    "yol": "/kategori/koleksiyon/pul-para/",
@@ -5160,15 +5164,16 @@
    "baslik": "Kart Oyunları",
    "kategori": "koleksiyon",
    "alt_kategori": "kart-oyunlari",
-   "govde_gelen": 1,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "govde_gelen": 2,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
-    "/makale/kart-oyunlari-adlari/"
+    "/makale/kart-oyunlari-adlari/",
+    "/makale/kart-oyunlari-alisveris-rehberi-koleksiyon-icin-en-dogru-secimler/"
    ],
-   "makale_sayisi": 1
+   "makale_sayisi": 2
   },
   {
    "yol": "/kategori/koleksiyon/vintage-antika/",
@@ -5228,7 +5233,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 14,
-   "toplam_gelen": 269,
+   "toplam_gelen": 270,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5353,7 +5358,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 10,
-   "toplam_gelen": 269,
+   "toplam_gelen": 270,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5450,7 +5455,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 12,
-   "toplam_gelen": 269,
+   "toplam_gelen": 270,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5533,7 +5538,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 17,
-   "toplam_gelen": 269,
+   "toplam_gelen": 270,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5616,7 +5621,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 15,
-   "toplam_gelen": 269,
+   "toplam_gelen": 270,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5700,7 +5705,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 9,
-   "toplam_gelen": 269,
+   "toplam_gelen": 270,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5780,7 +5785,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 7,
-   "toplam_gelen": 269,
+   "toplam_gelen": 270,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -5854,7 +5859,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 7,
-   "toplam_gelen": 269,
+   "toplam_gelen": 270,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -5930,7 +5935,7 @@
    "alt_kategori": "",
    "govde_gelen": 4,
    "icerik_gelen": 11,
-   "toplam_gelen": 269,
+   "toplam_gelen": 270,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [

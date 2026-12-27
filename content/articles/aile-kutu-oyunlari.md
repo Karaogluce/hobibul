@@ -4,7 +4,7 @@ slug: "aile-kutu-oyunlari"
 category: "koleksiyon"
 subcategory: "masaustu-oyun"
 date: "2026-11-04"
-updated: "2026-11-16"
+updated: "2026-12-27"
 meta_title: "Aile Kutu Oyunları: Türkiye'deki Seçim | Hobi Bul"
 meta_description: "Amazon.com.tr başlığı tutan kutu oyunları: Monopoly Türkiye Sürümü Kutu Oyunu, Cluedo Kutu Oyunu, 2-6 Oyuncu İçin Yeniden Tasarlanmış Cluedo Oyunu."
 excerpt: "Amazon.com.tr başlığı tutan kutu oyunları: Monopoly Türkiye Sürümü Kutu Oyunu, Cluedo Kutu Oyunu, 2-6 Oyuncu İçin Yeniden Tasarlanmış Cluedo Oyunu."
@@ -33,7 +33,7 @@ Aile masasında kutu, yaş ve kişi sayısı başlıkta yazıyorsa ona göre dur
 
 ### Hasbro Gaming Tabu XL Kutu Oyunu, 4 Farklı Oyun Alternatifi, Klasik Oyunun Yanı Sıra
 
-[Hasbro Gaming Tabu XL Kutu Oyunu, 4 Farklı Oyun Alternatifi, Klasik Oyunun Yanı Sıra](https://www.amazon.com.tr/dp/B002E2LUM4?tag=hobibulsite-21) Amazon.com.tr üzerinde duruyor. Aynı masaüstü işinin devamı [Kime Hangi Oyun](/makale/yilbasi-hediyesi-kutu-oyunlari/) rehberinde. [Masaüstü & Minyatür Oyunlar](/kategori/koleksiyon/masaustu-oyun/) bu parçanın yanındaki seçimleri topluyor.
+[Hasbro Gaming Tabu XL Kutu Oyunu, 4 Farklı Oyun Alternatifi, Klasik Oyunun Yanı Sıra](https://www.amazon.com.tr/dp/B002E2LUM4?tag=hobibulsite-21) Amazon.com.tr üzerinde duruyor. Aynı masaüstü işinin devamı [Kime Hangi Oyun](/makale/yilbasi-hediyesi-kutu-oyunlari/) rehberinde. [Masaüstü & Minyatür Oyunlar](/kategori/koleksiyon/masaustu-oyun/) bu parçanın yanındaki seçimleri topluyor. Aynı Kart Oyunları işinin devamı [Doğru Seçimler](/makale/kart-oyunlari-alisveris-rehberi-koleksiyon-icin-en-dogru-secimler/) rehberinde.
 
 ### Ticket to Ride Europe
 
