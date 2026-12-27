@@ -131,7 +131,12 @@
   "bilgi:sanat:seramik-comlek:seramik-ve-comlek-ayni-sey-mi",
   "bilgi:yazilim-kodlama:oyun-gelistirme:oyun-gelistirme-akademisi",
   "bilgi:bahce-bitki:teraryum:teraryum-sukulent-bakimi",
-  "bilgi:koleksiyon:kart-oyunlari:kart-oyunlari-alisveris"
+  "bilgi:koleksiyon:kart-oyunlari:kart-oyunlari-alisveris",
+  "bilgi:el-sanatlari:mum-sabun:mum-yapimi-atolye",
+  "bilgi:muzik:davul-perkusyon:davul-nasil-calinir",
+  "bilgi:outdoor:bisiklet:bisiklet-nasil-ogrenilir",
+  "bilgi:seyahat-gezi:karavan:karavan-nasil-baglanir",
+  "bilgi:yazilim-kodlama:siber-guvenlik:siber-guvenlik-bolumu"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -262,7 +267,12 @@
   "5fO9grtkVYo",
   "u_JVHBXrseA",
   "4PG6wLlVag4",
-  "0n7_eiAQZwA"
+  "0n7_eiAQZwA",
+  "Ch40touehNY",
+  "OVv6YuN5_QE",
+  "v633jpx5O9U",
+  "24DipyQRQJQ",
+  "M1yPeeHZ08w"
  ],
  "atlanan": [
   {
@@ -2554,6 +2564,16 @@
    "anahtar": "bilgi:koleksiyon:kart-oyunlari:kart-oyunlari-anime",
    "neden": "kısa (707 kelime, güvenlik tabanı 800)",
    "tarih": "2026-12-27"
+  },
+  {
+   "anahtar": "bilgi:el-sanatlari:mum-sabun:mum-yapimi-atolyesi",
+   "neden": "kısa (669 kelime, güvenlik tabanı 800)",
+   "tarih": "2026-12-27"
+  },
+  {
+   "anahtar": "bilgi:seyahat-gezi:karavan:karavan-nasil-kullanilir",
+   "neden": "kısa (795 kelime, güvenlik tabanı 800)",
+   "tarih": "2026-12-27"
   }
  ],
  "makaleler": [
@@ -3201,6 +3221,31 @@
    "anahtar": "bilgi:koleksiyon:kart-oyunlari:kart-oyunlari-alisveris",
    "tarih": "2026-12-27",
    "slug": "kart-oyunlari-alisveris-rehberi-koleksiyon-icin-en-dogru-secimler"
+  },
+  {
+   "anahtar": "bilgi:el-sanatlari:mum-sabun:mum-yapimi-atolye",
+   "tarih": "2026-12-27",
+   "slug": "mum-yapimi-atolyesi-ile-kendi-kokulu-mumunu-tasarla"
+  },
+  {
+   "anahtar": "bilgi:muzik:davul-perkusyon:davul-nasil-calinir",
+   "tarih": "2026-12-27",
+   "slug": "davul-nasil-calinir-ritim-ve-temel-vurus-teknikleri-rehberi"
+  },
+  {
+   "anahtar": "bilgi:outdoor:bisiklet:bisiklet-nasil-ogrenilir",
+   "tarih": "2026-12-27",
+   "slug": "bisiklet-nasil-ogrenilir-adim-adim-kolay-ogrenme-rehberi"
+  },
+  {
+   "anahtar": "bilgi:seyahat-gezi:karavan:karavan-nasil-baglanir",
+   "tarih": "2026-12-27",
+   "slug": "karavan-nasil-baglanir-adim-adim-guvenli-cekici-montaji"
+  },
+  {
+   "anahtar": "bilgi:yazilim-kodlama:siber-guvenlik:siber-guvenlik-bolumu",
+   "tarih": "2026-12-27",
+   "slug": "siber-guvenlik-bolumu-nedir-gelecegin-meslegini-kesfet"
   }
  ],
  "talep": [

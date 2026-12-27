@@ -3,7 +3,7 @@ title: "Karavan Zemini Nasıl Olmalı?"
 slug: "karavan-zemini-nasil-olmali"
 category: "seyahat-gezi"
 date: "2026-12-18"
-updated: "2026-12-18"
+updated: "2026-12-27"
 meta_title: "Karavan Zemini Nasıl Olmalı? | Hobi Bul"
 meta_description: "Karavan zemini nasıl olmalı sorusunun yanıtı; yalıtım, hafiflik, neme dayanıklılık ve doğru katman sıralamasında gizlidir. Detaylı rehber burada."
 excerpt: "Karavan zemini nasıl olmalı sorusunun yanıtı; yalıtım, hafiflik, neme dayanıklılık ve doğru katman sıralamasında gizlidir. Detaylı rehber burada."
@@ -15,8 +15,7 @@ image_credit_url: "https://unsplash.com/@brydoncreative?utm_source=hobibul&utm_m
 subcategory: "karavan"
 draft: "false"
 ---
-
-Karavan zemini yaparken dikkat etmen gereken temel denge, taban sacını pas ve yoğuşmadan korurken aracı gereksiz ağırlıktan uzak tutmaktır. Yola çıktığında taban yalnızca üstünde yürüdüğün bir zemin olmaktan çıkar; alt kısımdan gelen soğuk havayı kesen bir kalkan ve üzerine kuracağın mobilyaların tutunduğu ana taşıyıcı haline gelir. Panelvanın çıplak sacı ile yaşam alanındaki sıcak hava karşılaştığında kaçınılmaz olarak terleme oluşur. Doğru katmanları sırasıyla kurmazsan, biriken nem metal gövdeyi zamanla çürütür ve fark ettiğinde iş işten geçmiş olur. Bu yüzden zemini evdeki gibi ağır kaplamalarla değil, hareket halindeki bir taşıtın esneme payını ve hafiflik ihtiyacını karşılayan malzemelerle inşa etmelisin.
+Karavan zemini yaparken dikkat etmen gereken temel denge, taban sacını pas ve yoğuşmadan korurken aracı gereksiz ağırlıktan uzak tutmaktır. Yola çıktığında taban yalnızca üstünde yürüdüğün bir zemin olmaktan çıkar; alt kısımdan gelen soğuk havayı kesen bir kalkan ve üzerine kuracağın mobilyaların tutunduğu ana taşıyıcı haline gelir. Panelvanın çıplak sacı ile yaşam alanındaki sıcak hava karşılaştığında kaçınılmaz olarak terleme oluşur. Doğru katmanları sırasıyla kurmazsan, biriken nem metal gövdeyi zamanla çürütür ve fark ettiğinde iş işten geçmiş olur. Bu yüzden zemini evdeki gibi ağır kaplamalarla değil, hareket halindeki bir taşıtın esneme payını ve hafiflik ihtiyacını karşılayan malzemelerle inşa etmelisin. Aynı karavan işinin devamı [Adım Adım Güvenli Çekici Montajı](/makale/karavan-nasil-baglanir-adim-adim-guvenli-cekici-montaji/) rehberinde.
 
 Tabandaki dalgalı metal yüzey düz bir hat sunmadığı için doğrudan sert kaplama malzemeleriyle örtülemez. Yürüdüğün alanın esneme yapmaması, ayakkabıyla taşınan çamurun ve suyun kolayca silinmesi ve eklenen malzemenin aracı hantallaştırmaması gerekir.
 

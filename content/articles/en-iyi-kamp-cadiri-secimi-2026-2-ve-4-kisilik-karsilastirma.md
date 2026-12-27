@@ -4,7 +4,7 @@ slug: "en-iyi-kamp-cadiri-secimi-2026-2-ve-4-kisilik-karsilastirma"
 category: "outdoor"
 subcategory: "kampcilik"
 date: "2026-10-28"
-updated: "2026-11-14"
+updated: "2026-12-27"
 meta_title: "En İyi Kamp Çadırı 2026: 2 ve 4 Kişilik | Hobi Bul"
 meta_description: "2 ve 4 kişilik kamp çadırı seçimi: Andoutdoor Monodome A ile Coleman Sundome 4, kime uyar, kime uymaz ve bütçe paketleri."
 excerpt: "İki kişiysen ve eşyan içeride kalacaksa 4 kişilik daha rahat eder. Yalnızca yatmak için çıkıyorsan 2 kişilik kubbe yeter."
@@ -31,7 +31,7 @@ Daha detaylı bir liste için [kampçılık ekipmanları](/kategori/outdoor/kamp
 
 ## Araç kampı mı yoksa sırt çantalı yürüyüş mü?
 
-Arabayla kamp alanına kadar gidiyorsan çadırın ağırlığı pek derdin olmaz. Bu durumda geniş zemin ve kolay kurulum senin için daha öncelikli. Ama çadırı sırtına alıp kilometrelerce yürüyeceksen, dört kişilik bir çadır bir süre sonra yük gelmeye başlar. Bahsettiğimiz modeller daha çok araç yanına veya kısa mesafeli taşıma için uygun; profesyonel birer yürüyüş çadırı değiller.
+Arabayla kamp alanına kadar gidiyorsan çadırın ağırlığı pek derdin olmaz. Bu durumda geniş zemin ve kolay kurulum senin için daha öncelikli. Ama çadırı sırtına alıp kilometrelerce yürüyeceksen, dört kişilik bir çadır bir süre sonra yük gelmeye başlar. Bahsettiğimiz modeller daha çok araç yanına veya kısa mesafeli taşıma için uygun; profesyonel birer yürüyüş çadırı değiller. Aynı bisiklet işinin devamı [Bisiklet Nasıl Öğrenilir](/makale/bisiklet-nasil-ogrenilir-adim-adim-kolay-ogrenme-rehberi/) rehberinde.
 
 Mevsim şartlarını da hesaba katman lazım. Ilık bir ilkbahar akşamında basit bir kubbe çadır seni idare eder ama rüzgarlı veya yağmurlu bir gecede daha dayanıklı, dikişleri sağlam bir model ararsın. Bu arada, her iki modelin de kış kampı için üretilmediğini bilmende fayda var.
 

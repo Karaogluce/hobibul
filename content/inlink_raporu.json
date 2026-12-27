@@ -1,11 +1,11 @@
 {
  "tanim": "govde_gelen, başka bir makalenin gövdesinden gelen benzersiz iç linktir. Üst menü, altbilgi ve ekmek kırıntısı bu sayıda yoktur. yetim: yayındaki makale ya da içinde makalesi olan kategori sayfası, govde_gelen 0 veya 1 ise. Makalesi olmayan kategori sayfası menüden ulaşılır; alakasız gövde linki eklenmez ve makalesiz listesindedir. toplam_gelen, üretilmiş HTML içindeki diğer sayfalardan gelen benzersiz linktir. tik, ana sayfadan tıklama derinliğidir. gsc_oncelik, analytics_gsc.json içinde ortalama pozisyonu 8-20 olan sorguya denk sayfadır; dosya yoksa veya ok değilse boş kalır.",
  "ozet": {
-  "makale": 176,
+  "makale": 181,
   "kategori": 82,
-  "yetim_makale": 97,
+  "yetim_makale": 100,
   "yetim_kategori": 41,
-  "yetim": 138,
+  "yetim": 141,
   "makalesiz_kategori": 1,
   "sitemap_linksiz": [],
   "uc_tik_disi": [],
@@ -69,7 +69,7 @@
    "kategori": "muzik",
    "alt_kategori": "davul-perkusyon",
    "govde_gelen": 0,
-   "toplam_gelen": 6,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -117,7 +117,7 @@
    "kategori": "outdoor",
    "alt_kategori": "bisiklet",
    "govde_gelen": 0,
-   "toplam_gelen": 6,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -141,7 +141,7 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 270,
+   "toplam_gelen": 275,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -153,7 +153,7 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "karavan",
    "govde_gelen": 0,
-   "toplam_gelen": 5,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -201,7 +201,7 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 270,
+   "toplam_gelen": 275,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -225,7 +225,7 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "ahsap-isleri",
    "govde_gelen": 0,
-   "toplam_gelen": 270,
+   "toplam_gelen": 12,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -261,7 +261,7 @@
    "kategori": "outdoor",
    "alt_kategori": "bisiklet",
    "govde_gelen": 0,
-   "toplam_gelen": 10,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -333,7 +333,7 @@
    "kategori": "muzik",
    "alt_kategori": "davul-perkusyon",
    "govde_gelen": 0,
-   "toplam_gelen": 6,
+   "toplam_gelen": 5,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -705,8 +705,8 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "karavan",
    "govde_gelen": 0,
-   "toplam_gelen": 6,
-   "tik": 1,
+   "toplam_gelen": 4,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -813,7 +813,7 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "siber-guvenlik",
    "govde_gelen": 0,
-   "toplam_gelen": 5,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -897,7 +897,7 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "vlog",
    "govde_gelen": 0,
-   "toplam_gelen": 7,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -1213,7 +1213,7 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "siber-guvenlik",
    "govde_gelen": 1,
-   "toplam_gelen": 5,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1297,7 +1297,7 @@
    "kategori": "outdoor",
    "alt_kategori": "balikcilik",
    "govde_gelen": 1,
-   "toplam_gelen": 11,
+   "toplam_gelen": 10,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1319,6 +1319,20 @@
    ]
   },
   {
+   "yol": "/makale/davul-nasil-calinir-ritim-ve-temel-vurus-teknikleri-rehberi/",
+   "tur": "makale",
+   "baslik": "Davul Nasıl Çalınır? Ritim ve Temel Vuruş Teknikleri Rehberi",
+   "kategori": "muzik",
+   "alt_kategori": "davul-perkusyon",
+   "govde_gelen": 1,
+   "toplam_gelen": 275,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/davul-ipi-nasil-baglanir/"
+   ]
+  },
+  {
    "yol": "/makale/dj-produksiyon-egitimi-ile-kendi-muziklerini-nasil-uretirsin/",
    "tur": "makale",
    "baslik": "DJ Prodüksiyon Eğitimi ile Kendi Müziklerini Nasıl Üretirsin?",
@@ -1326,7 +1340,7 @@
    "alt_kategori": "dj-produksiyon",
    "govde_gelen": 1,
    "toplam_gelen": 13,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/dj-kontrol-cihazi-secimi-yeni-baslayanlar/"
@@ -1549,11 +1563,25 @@
    "kategori": "outdoor",
    "alt_kategori": "kampcilik",
    "govde_gelen": 1,
-   "toplam_gelen": 10,
+   "toplam_gelen": 11,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/kampcilik-baslangic-rehberi/"
+   ]
+  },
+  {
+   "yol": "/makale/karavan-nasil-baglanir-adim-adim-guvenli-cekici-montaji/",
+   "tur": "makale",
+   "baslik": "Karavan Nasıl Bağlanır? Adım Adım Güvenli Çekici Montajı",
+   "kategori": "seyahat-gezi",
+   "alt_kategori": "karavan",
+   "govde_gelen": 1,
+   "toplam_gelen": 275,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/karavan-zemini-nasil-olmali/"
    ]
   },
   {
@@ -1577,7 +1605,7 @@
    "kategori": "outdoor",
    "alt_kategori": "kaya-tirmanis",
    "govde_gelen": 1,
-   "toplam_gelen": 8,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1717,7 +1745,7 @@
    "kategori": "sanat",
    "alt_kategori": "seramik-comlek",
    "govde_gelen": 1,
-   "toplam_gelen": 270,
+   "toplam_gelen": 12,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1731,11 +1759,25 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "seyahat-fotograf",
    "govde_gelen": 1,
-   "toplam_gelen": 7,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/sirt-cantasi-adidas/"
+   ]
+  },
+  {
+   "yol": "/makale/siber-guvenlik-bolumu-nedir-gelecegin-meslegini-kesfet/",
+   "tur": "makale",
+   "baslik": "Siber Güvenlik Bölümü Nedir? Geleceğin Mesleğini Keşfet",
+   "kategori": "yazilim-kodlama",
+   "alt_kategori": "siber-guvenlik",
+   "govde_gelen": 1,
+   "toplam_gelen": 275,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/siber-guvenlik-baskanligi-nedir-ve-nasil-calisir/"
    ]
   },
   {
@@ -1759,7 +1801,7 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "veri-bilimi",
    "govde_gelen": 1,
-   "toplam_gelen": 7,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1773,7 +1815,7 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "web-gelistirme",
    "govde_gelen": 1,
-   "toplam_gelen": 7,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1890,8 +1932,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "ahsap-isleri",
    "govde_gelen": 0,
-   "icerik_gelen": 14,
-   "toplam_gelen": 270,
+   "icerik_gelen": 12,
+   "toplam_gelen": 12,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2028,8 +2070,8 @@
    "kategori": "outdoor",
    "alt_kategori": "balikcilik",
    "govde_gelen": 1,
-   "icerik_gelen": 11,
-   "toplam_gelen": 11,
+   "icerik_gelen": 10,
+   "toplam_gelen": 10,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2058,8 +2100,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "orgu-tig",
    "govde_gelen": 3,
-   "icerik_gelen": 13,
-   "toplam_gelen": 13,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2070,14 +2112,31 @@
    "makale_sayisi": null
   },
   {
+   "yol": "/makale/bisiklet-nasil-ogrenilir-adim-adim-kolay-ogrenme-rehberi/",
+   "tur": "makale",
+   "baslik": "Bisiklet Nasıl Öğrenilir? Adım Adım Kolay Öğrenme Rehberi",
+   "kategori": "outdoor",
+   "alt_kategori": "bisiklet",
+   "govde_gelen": 2,
+   "icerik_gelen": 17,
+   "toplam_gelen": 275,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/bisiklet-pedali-nasil-sokulur/",
+    "/makale/en-iyi-kamp-cadiri-secimi-2026-2-ve-4-kisilik-karsilastirma/"
+   ],
+   "makale_sayisi": null
+  },
+  {
    "yol": "/makale/bisiklet-pedali-nasil-sokulur/",
    "tur": "makale",
    "baslik": "Bisiklet Pedalı Nasıl Sökülür?",
    "kategori": "outdoor",
    "alt_kategori": "bisiklet",
    "govde_gelen": 0,
-   "icerik_gelen": 10,
-   "toplam_gelen": 10,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2235,11 +2294,27 @@
    "kategori": "muzik",
    "alt_kategori": "davul-perkusyon",
    "govde_gelen": 0,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/davul-nasil-calinir-ritim-ve-temel-vurus-teknikleri-rehberi/",
+   "tur": "makale",
+   "baslik": "Davul Nasıl Çalınır? Ritim ve Temel Vuruş Teknikleri Rehberi",
+   "kategori": "muzik",
+   "alt_kategori": "davul-perkusyon",
+   "govde_gelen": 1,
+   "icerik_gelen": 7,
+   "toplam_gelen": 275,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/davul-ipi-nasil-baglanir/"
+   ],
    "makale_sayisi": null
   },
   {
@@ -2311,8 +2386,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "diamond-painting",
    "govde_gelen": 3,
-   "icerik_gelen": 13,
-   "toplam_gelen": 13,
+   "icerik_gelen": 12,
+   "toplam_gelen": 12,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2366,7 +2441,7 @@
    "govde_gelen": 1,
    "icerik_gelen": 13,
    "toplam_gelen": 13,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/dj-kontrol-cihazi-secimi-yeni-baslayanlar/"
@@ -2456,7 +2531,7 @@
    "alt_kategori": "dovus-sporlari",
    "govde_gelen": 3,
    "icerik_gelen": 15,
-   "toplam_gelen": 270,
+   "toplam_gelen": 15,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3444,12 +3519,28 @@
    "kategori": "outdoor",
    "alt_kategori": "kampcilik",
    "govde_gelen": 1,
-   "icerik_gelen": 10,
-   "toplam_gelen": 10,
+   "icerik_gelen": 11,
+   "toplam_gelen": 11,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/kampcilik-baslangic-rehberi/"
+   ],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/karavan-nasil-baglanir-adim-adim-guvenli-cekici-montaji/",
+   "tur": "makale",
+   "baslik": "Karavan Nasıl Bağlanır? Adım Adım Güvenli Çekici Montajı",
+   "kategori": "seyahat-gezi",
+   "alt_kategori": "karavan",
+   "govde_gelen": 1,
+   "icerik_gelen": 9,
+   "toplam_gelen": 275,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/karavan-zemini-nasil-olmali/"
    ],
    "makale_sayisi": null
   },
@@ -3460,9 +3551,9 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "karavan",
    "govde_gelen": 0,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
-   "tik": 1,
+   "icerik_gelen": 4,
+   "toplam_gelen": 4,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
    "makale_sayisi": null
@@ -3491,7 +3582,7 @@
    "alt_kategori": "kart-oyunlari",
    "govde_gelen": 3,
    "icerik_gelen": 11,
-   "toplam_gelen": 270,
+   "toplam_gelen": 275,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3508,8 +3599,8 @@
    "kategori": "outdoor",
    "alt_kategori": "kaya-tirmanis",
    "govde_gelen": 1,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 4,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3559,8 +3650,8 @@
    "kategori": "muzik",
    "alt_kategori": "keman-yayli",
    "govde_gelen": 2,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3607,8 +3698,8 @@
    "kategori": "muzik",
    "alt_kategori": "klavye-piyano",
    "govde_gelen": 3,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3855,13 +3946,31 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "mum-sabun",
    "govde_gelen": 2,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/kadinlar-icin-evde-yapilacak-hobiler/",
     "/makale/yetiskin-hobi-setleri/"
+   ],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/mum-yapimi-atolyesi-ile-kendi-kokulu-mumunu-tasarla/",
+   "tur": "makale",
+   "baslik": "Mum Yapımı Atölyesi ile Kendi Kokulu Mumunu Tasarla",
+   "kategori": "el-sanatlari",
+   "alt_kategori": "mum-sabun",
+   "govde_gelen": 3,
+   "icerik_gelen": 16,
+   "toplam_gelen": 275,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/deri-isciligi-baslangic-seti-ilk-alinacaklar-2026/",
+    "/makale/evde-el-sanatlari-hobileri/",
+    "/makale/mum-sabun-yapimi/"
    ],
    "makale_sayisi": null
   },
@@ -3907,8 +4016,8 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "oyun-gelistirme",
    "govde_gelen": 2,
-   "icerik_gelen": 8,
-   "toplam_gelen": 270,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4135,7 +4244,7 @@
    "alt_kategori": "robotik",
    "govde_gelen": 2,
    "icerik_gelen": 16,
-   "toplam_gelen": 270,
+   "toplam_gelen": 16,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4166,7 +4275,7 @@
    "alt_kategori": "seramik-comlek",
    "govde_gelen": 1,
    "icerik_gelen": 12,
-   "toplam_gelen": 270,
+   "toplam_gelen": 12,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4181,8 +4290,8 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "seyahat-fotograf",
    "govde_gelen": 1,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4197,11 +4306,27 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "siber-guvenlik",
    "govde_gelen": 0,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "icerik_gelen": 4,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/siber-guvenlik-bolumu-nedir-gelecegin-meslegini-kesfet/",
+   "tur": "makale",
+   "baslik": "Siber Güvenlik Bölümü Nedir? Geleceğin Mesleğini Keşfet",
+   "kategori": "yazilim-kodlama",
+   "alt_kategori": "siber-guvenlik",
+   "govde_gelen": 1,
+   "icerik_gelen": 9,
+   "toplam_gelen": 275,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/siber-guvenlik-baskanligi-nedir-ve-nasil-calisir/"
+   ],
    "makale_sayisi": null
   },
   {
@@ -4248,7 +4373,7 @@
    "govde_gelen": 3,
    "icerik_gelen": 8,
    "toplam_gelen": 8,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/seyahat-fotograf-albumu-nasil-hazirlanir-yaratici-fikirler/",
@@ -4423,8 +4548,8 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "veri-bilimi",
    "govde_gelen": 1,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4453,8 +4578,8 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "vlog",
    "govde_gelen": 0,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -4485,8 +4610,8 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "web-gelistirme",
    "govde_gelen": 1,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4686,15 +4811,15 @@
    "kategori": "outdoor",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 10,
-   "toplam_gelen": 270,
+   "icerik_gelen": 11,
+   "toplam_gelen": 275,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/en-iyi-kamp-cadiri-secimi-2026-2-ve-4-kisilik-karsilastirma/",
     "/makale/kampcilik-baslangic-rehberi/"
    ],
-   "makale_sayisi": 8
+   "makale_sayisi": 9
   },
   {
    "yol": "/kategori/outdoor/kampcilik/",
@@ -4750,12 +4875,12 @@
    "kategori": "outdoor",
    "alt_kategori": "bisiklet",
    "govde_gelen": 0,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
-   "makale_sayisi": 1
+   "makale_sayisi": 2
   },
   {
    "yol": "/kategori/outdoor/kaya-tirmanis/",
@@ -4778,8 +4903,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "",
    "govde_gelen": 3,
-   "icerik_gelen": 24,
-   "toplam_gelen": 270,
+   "icerik_gelen": 25,
+   "toplam_gelen": 275,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4787,7 +4912,7 @@
     "/makale/hobi-odasi-nasil-kurulur/",
     "/makale/orgu-tig-isi-baslangic-seti-ilk-alinacaklar-2026/"
    ],
-   "makale_sayisi": 22
+   "makale_sayisi": 23
   },
   {
    "yol": "/kategori/el-sanatlari/orgu-tig/",
@@ -4866,15 +4991,15 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "mum-sabun",
    "govde_gelen": 2,
-   "icerik_gelen": 10,
-   "toplam_gelen": 10,
+   "icerik_gelen": 11,
+   "toplam_gelen": 11,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/evde-yapilacak-hobiler/",
     "/makale/kadinlar-icin-evde-yapilacak-hobiler/"
    ],
-   "makale_sayisi": 1
+   "makale_sayisi": 2
   },
   {
    "yol": "/kategori/el-sanatlari/diamond-painting/",
@@ -4918,15 +5043,15 @@
    "kategori": "muzik",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 22,
-   "toplam_gelen": 270,
+   "icerik_gelen": 23,
+   "toplam_gelen": 275,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/gitar-nasil-calinir/",
     "/makale/sifirdan-gitar-ogrenmek/"
    ],
-   "makale_sayisi": 20
+   "makale_sayisi": 21
   },
   {
    "yol": "/kategori/muzik/gitar/",
@@ -4966,12 +5091,12 @@
    "kategori": "muzik",
    "alt_kategori": "davul-perkusyon",
    "govde_gelen": 0,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
-   "makale_sayisi": 1
+   "makale_sayisi": 2
   },
   {
    "yol": "/kategori/muzik/dj-produksiyon/",
@@ -5013,7 +5138,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 20,
-   "toplam_gelen": 270,
+   "toplam_gelen": 275,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5116,7 +5241,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 26,
-   "toplam_gelen": 270,
+   "toplam_gelen": 275,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5233,7 +5358,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 14,
-   "toplam_gelen": 270,
+   "toplam_gelen": 275,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5358,7 +5483,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 10,
-   "toplam_gelen": 270,
+   "toplam_gelen": 275,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5455,7 +5580,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 12,
-   "toplam_gelen": 270,
+   "toplam_gelen": 275,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5538,7 +5663,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 17,
-   "toplam_gelen": 270,
+   "toplam_gelen": 275,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5621,7 +5746,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 15,
-   "toplam_gelen": 270,
+   "toplam_gelen": 275,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5705,7 +5830,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 9,
-   "toplam_gelen": 270,
+   "toplam_gelen": 275,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5784,12 +5909,12 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "icerik_gelen": 7,
-   "toplam_gelen": 270,
+   "icerik_gelen": 8,
+   "toplam_gelen": 275,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
-   "makale_sayisi": 5
+   "makale_sayisi": 6
   },
   {
    "yol": "/kategori/seyahat-gezi/backpacking/",
@@ -5830,12 +5955,12 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "karavan",
    "govde_gelen": 0,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
-   "makale_sayisi": 1
+   "makale_sayisi": 2
   },
   {
    "yol": "/kategori/seyahat-gezi/vlog/",
@@ -5858,12 +5983,12 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "icerik_gelen": 7,
-   "toplam_gelen": 270,
+   "icerik_gelen": 8,
+   "toplam_gelen": 275,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
-   "makale_sayisi": 5
+   "makale_sayisi": 6
   },
   {
    "yol": "/kategori/yazilim-kodlama/web-gelistirme/",
@@ -5918,14 +6043,14 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "siber-guvenlik",
    "govde_gelen": 1,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/siber-guvenlik-baskanligi-nedir-ve-nasil-calisir/"
    ],
-   "makale_sayisi": 1
+   "makale_sayisi": 2
   },
   {
    "yol": "/kategori/yazi-edebiyat/",
@@ -5935,7 +6060,7 @@
    "alt_kategori": "",
    "govde_gelen": 4,
    "icerik_gelen": 11,
-   "toplam_gelen": 270,
+   "toplam_gelen": 275,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [

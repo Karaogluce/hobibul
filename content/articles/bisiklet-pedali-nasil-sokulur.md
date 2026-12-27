@@ -3,7 +3,7 @@ title: "Bisiklet Pedalı Nasıl Sökülür?"
 slug: "bisiklet-pedali-nasil-sokulur"
 category: "outdoor"
 date: "2026-12-18"
-updated: "2026-12-18"
+updated: "2026-12-27"
 meta_title: "Bisiklet Pedalı Nasıl Sökülür? | Hobi Bul"
 meta_description: "Bisiklet pedalı nasıl sökülür adım adım öğrenin. Sağ ve sol pedalın farklı vida yönleri, sıkışan vidaları açma teknikleri ve pratik montaj ipuçları bu rehberde."
 excerpt: "Bisiklet pedalı nasıl sökülür adım adım öğrenin. Sağ ve sol pedalın farklı vida yönleri, sıkışan vidaları açma teknikleri ve pratik montaj ipuçları bu rehberde."
@@ -15,8 +15,7 @@ image_credit_url: "https://unsplash.com/@tonchik?utm_source=hobibul&utm_medium=r
 subcategory: "bisiklet"
 draft: "false"
 ---
-
-Bisiklet pedalı sökerken kafanı en çok karıştıracak şey, iki tarafın vidalanma yönünün birbirine zıt olmasıdır. Kural aslında son derece basit: Sağ pedal, yani zincirin ve vites dişlilerinin bulunduğu taraf saat yönünün tersine gevşer; sol pedal ise günlük hayatta alıştığımız vidaların tam aksine saat yönünde çevrilerek sökülür. İşe yeni başlayanların ilk denemede anahtarı kaydırmasının, vidaları sıyırmasının veya krank kolunu zedelemesinin asıl sebebi de sol taraftaki bu ters diş yapısıdır.
+Bisiklet pedalı sökerken kafanı en çok karıştıracak şey, iki tarafın vidalanma yönünün birbirine zıt olmasıdır. Kural aslında son derece basit: Sağ pedal, yani zincirin ve vites dişlilerinin bulunduğu taraf saat yönünün tersine gevşer; sol pedal ise günlük hayatta alıştığımız vidaların tam aksine saat yönünde çevrilerek sökülür. İşe yeni başlayanların ilk denemede anahtarı kaydırmasının, vidaları sıyırmasının veya krank kolunu zedelemesinin asıl sebebi de sol taraftaki bu ters diş yapısıdır. Aynı bisiklet işinin devamı [Adım Adım Kolay Öğrenme Rehberi](/makale/bisiklet-nasil-ogrenilir-adim-adim-kolay-ogrenme-rehberi/) rehberinde.
 
 Bisikletini arabanın bagajına sığdırmak, taşıma çantasına yerleştirmek, eskiyen parçaları yenilemek ya da rulman temizliği yapmak istediğinde bu işlemi kendi başına halletmen gerekir. Doğru aleti seçip kuvveti de doğru açıyla uyguladığın sürece pedalları sökmek birkaç dakikadan fazla sürmez. Buna karşılık yönü karıştırıp tüm gücünle yanlış tarafa yüklenirsen aynakolun yumuşak dişlerini sıyırabilir, sonrasında krank kolunu tamamen yenilemek zorunda kalabilirsin.
 
