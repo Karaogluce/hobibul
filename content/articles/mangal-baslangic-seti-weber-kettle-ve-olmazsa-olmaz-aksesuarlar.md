@@ -4,7 +4,7 @@ slug: "mangal-baslangic-seti-weber-kettle-ve-olmazsa-olmaz-aksesuarlar"
 category: "yemek-mutfak"
 subcategory: "mangal-bbq"
 date: "2026-10-28"
-updated: "2026-10-29"
+updated: "2026-12-28"
 meta_title: "Mangal Seti: Weber Kettle ve Aksesuar | Hobi Bul"
 meta_description: "Weber Original Kettle ile mangala başlamak: baca, et termometresi, maşa ve fırça. Kime uyar, kime uymaz ve üç paket bir arada."
 excerpt: "Kömürlü mangala Weber Original Kettle ile başla. Baca kömürü yakar, termometre eti tahminle pişirmeyi bırakır."
@@ -19,8 +19,7 @@ starter_label: "Weber Kettle başlangıç ızgarasına bak"
 starter_text: "Başlangıç mangalı Weber Original Kettle 57 cm. Yanına baca, maşa ve bir et termometresi koy. Güncel fiyatı Amazon'da kontrol et."
 draft: "false"
 ---
-
-Kömürlü mangalda sadece et pişirmek değil, o eti kurutmadan ve yakmadan sofraya getirmek istiyorsan kapaklı bir sistem kullanman şart. Weber Original Kettle 57 cm bu işin temel taşı diyebilirim. Yanına bir tutuşturma bacası, iyi bir maşa ve termometre eklediğinde, rüzgarla veya kömürün dengesiz ısısıyla uğraşmayı bırakıp doğrudan lezzete odaklanabilirsin. Izgara tek başına yeterli değil; düzgün bir set kurmazsan etin dışı yanarken içi çiğ kalabilir ya da o meşhur isli tadı kimyasal kokularla bozabilirsin.
+Kömürlü mangalda sadece et pişirmek değil, o eti kurutmadan ve yakmadan sofraya getirmek istiyorsan kapaklı bir sistem kullanman şart. Weber Original Kettle 57 cm bu işin temel taşı diyebilirim. Yanına bir tutuşturma bacası, iyi bir maşa ve termometre eklediğinde, rüzgarla veya kömürün dengesiz ısısıyla uğraşmayı bırakıp doğrudan lezzete odaklanabilirsin. Izgara tek başına yeterli değil; düzgün bir set kurmazsan etin dışı yanarken içi çiğ kalabilir ya da o meşhur isli tadı kimyasal kokularla bozabilirsin. Aynı mangal işinin devamı [Mangalda Etin Kurumasını Önleyen](/makale/mangalda-etin-kurumasini-onleyen-basit-yontemler/) rehberinde.
 
 ## Neden İlk Mangalın Kapaklı Bir Kettle Olmalı?
 
@@ -149,4 +148,3 @@ Bunun net bir süresi yok. Ancak fırça kılları dökülmeye başladıysa veya
 | **Tam Set** | Standart Paket + | Mangalı düzenli bir hobi haline getiren ve ekipmanına iyi bakmak isteyenlere. |
 
 Yeni setinle ilk denemende çok pahalı etlerle başlamamanı öneririm. Önce tavuk kanat veya köfte gibi ürünlerle mangalın hava deliklerine ve ısısına alış, ardından termometrenin gücünü kullanarak daha kalın parçalara geçiş yaparsın. Afiyet olsun!
-

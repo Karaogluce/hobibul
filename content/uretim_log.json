@@ -136,7 +136,13 @@
   "bilgi:muzik:davul-perkusyon:davul-nasil-calinir",
   "bilgi:outdoor:bisiklet:bisiklet-nasil-ogrenilir",
   "bilgi:seyahat-gezi:karavan:karavan-nasil-baglanir",
-  "bilgi:yazilim-kodlama:siber-guvenlik:siber-guvenlik-bolumu"
+  "bilgi:yazilim-kodlama:siber-guvenlik:siber-guvenlik-bolumu",
+  "bilgi:yemek-mutfak:mangal-bbq:mangalda-etin-kurumasini-onleyen-basit-yontemler",
+  "bilgi:yazi-edebiyat:blog-yazarligi:blog-yazarligi-yaparak-para-kazanmak",
+  "bilgi:spor-fitness:raket-sporlari:raket-sporlari-nelerdir",
+  "bilgi:bilim-astronomi:kimya-deney:kimya-deney-defteri",
+  "bilgi:evcil-hayvan:kedi-bakimi:kedi-bakimi-armut",
+  "bilgi:sanat:dikis-nakis:dikis-nakis-a-word"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -272,7 +278,13 @@
   "OVv6YuN5_QE",
   "v633jpx5O9U",
   "24DipyQRQJQ",
-  "M1yPeeHZ08w"
+  "M1yPeeHZ08w",
+  "RO6Ke69Szhg",
+  "5p_7M5MP2Iw",
+  "RPgZaavC9I4",
+  "6q2bK2x5pGw",
+  "RJbQQqd9xuw",
+  "IMaQN8ib31Q"
  ],
  "atlanan": [
   {
@@ -2574,6 +2586,11 @@
    "anahtar": "bilgi:seyahat-gezi:karavan:karavan-nasil-kullanilir",
    "neden": "kısa (795 kelime, güvenlik tabanı 800)",
    "tarih": "2026-12-27"
+  },
+  {
+   "anahtar": "sss:bahce-bitki:bonsai:bonsai-nasil-kullanilir",
+   "neden": "yetersiz H2 bölümü",
+   "tarih": "2026-12-28"
   }
  ],
  "makaleler": [
@@ -3246,6 +3263,36 @@
    "anahtar": "bilgi:yazilim-kodlama:siber-guvenlik:siber-guvenlik-bolumu",
    "tarih": "2026-12-27",
    "slug": "siber-guvenlik-bolumu-nedir-gelecegin-meslegini-kesfet"
+  },
+  {
+   "anahtar": "bilgi:yemek-mutfak:mangal-bbq:mangalda-etin-kurumasini-onleyen-basit-yontemler",
+   "tarih": "2026-12-28",
+   "slug": "mangalda-etin-kurumasini-onleyen-basit-yontemler"
+  },
+  {
+   "anahtar": "bilgi:yazi-edebiyat:blog-yazarligi:blog-yazarligi-yaparak-para-kazanmak",
+   "tarih": "2026-12-28",
+   "slug": "blog-yazarligi-yaparak-nasil-para-kazanilir"
+  },
+  {
+   "anahtar": "bilgi:spor-fitness:raket-sporlari:raket-sporlari-nelerdir",
+   "tarih": "2026-12-28",
+   "slug": "raket-sporlari-nelerdir-hangi-branslar-sizin-icin-uygun"
+  },
+  {
+   "anahtar": "bilgi:bilim-astronomi:kimya-deney:kimya-deney-defteri",
+   "tarih": "2026-12-28",
+   "slug": "kimya-deney-defteri-nasil-tutulur-bilimsel-not-alma-rehberi"
+  },
+  {
+   "anahtar": "bilgi:evcil-hayvan:kedi-bakimi:kedi-bakimi-armut",
+   "tarih": "2026-12-28",
+   "slug": "kedi-bakimi-nasil-yapilir-saglikli-ve-mutlu-yasam-rehberi"
+  },
+  {
+   "anahtar": "bilgi:sanat:dikis-nakis:dikis-nakis-a-word",
+   "tarih": "2026-12-28",
+   "slug": "dikis-nakis-bilginizi-test-edin-a-word-bulmacasi-nasil-cozulur"
   }
  ],
  "talep": [

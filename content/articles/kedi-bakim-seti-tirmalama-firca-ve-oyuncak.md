@@ -4,7 +4,7 @@ slug: "kedi-bakim-seti-tirmalama-firca-ve-oyuncak"
 category: "evcil-hayvan"
 subcategory: "kedi-bakimi"
 date: "2026-10-28"
-updated: "2026-12-19"
+updated: "2026-12-28"
 meta_title: "Kedi Bakım Seti: Tırmalama, Fırça, Tuvalet | Hobi Bul"
 meta_description: "Kedi bakım seti: SmartCat tırmalama, KONG fırça, GoCat olta, Catit pist ve Petstages kule. Kum kabı sayfası doğrulanmadı."
 excerpt: "Önce tırmalama direği, sonra fırça. Oyuncak üçüncü. Kum kabının temiz ürün sayfası bu turda yok."
@@ -28,7 +28,7 @@ Yeni bir kediyle hayata başlıyorsan ya da evdeki düzeni oturtmaya çalışıy
 Kediler sadece tırnak bilemek için değil, vücutlarını tam germek için de tırmalarlar. SmartCat Ultimate tırmalama direği 80 cm yüksekliğiyle tam olarak bu gerinme ihtiyacına hitap ediyor. Eğer alçak bir tahta alırsan kedin o meşhur gerinme hareketini yapamaz ve yine koltuğun kenarına döner. Sisal kaplı olması dayanıklılık açısından iyi ama bir noktaya dikkat etmen lazım: Kedin çok iri ve güçlüyse, tabanı sabit olsa bile altına ek bir ağırlık koyman gerekebilir. Kutusundan ekstra bir ağırlık çıkmıyor, o yüzden devrilme riskine karşı yerini iyi ayarlamalısın.
 
 **Kime uymaz?**
-Yavru kedisi olanlar veya bütçesini daha düşük tutmak isteyenler için 80 cm'lik bu direk fazla büyük ve pahalı gelebilir. Yer kaplamasın istiyorsan daha minimal çözümlere bakmalısın. Aynı Kedi Bakımı işinin devamı [Kedi Bakımı Aylık Masrafı](/makale/kedi-bakimi-aylik-masrafi-ne-kadar-butce-planlama-rehberi/) rehberinde.
+Yavru kedisi olanlar veya bütçesini daha düşük tutmak isteyenler için 80 cm'lik bu direk fazla büyük ve pahalı gelebilir. Yer kaplamasın istiyorsan daha minimal çözümlere bakmalısın. Aynı Kedi Bakımı işinin devamı [Kedi Bakımı Aylık Masrafı](/makale/kedi-bakimi-aylik-masrafi-ne-kadar-butce-planlama-rehberi/) rehberinde. Aynı Kedi Bakımı işinin devamı [Yaşam Rehberi](/makale/kedi-bakimi-nasil-yapilir-saglikli-ve-mutlu-yasam-rehberi/) rehberinde.
 
 **Artıları:**
 - 80 cm boyuyla tam gerinme sağlar.

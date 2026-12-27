@@ -3,7 +3,7 @@ title: "Kimya & Deney Başlangıç Seti: İlk Alınacaklar (2026)"
 slug: "kimya-deney-baslangic-seti-ilk-alinacaklar-2026"
 category: "bilim-astronomi"
 date: "2026-10-30"
-updated: "2026-12-19"
+updated: "2026-12-28"
 meta_title: "Kimya & Deney Başlangıç Seti: İlk Alınacaklar | Hobi Bul"
 meta_description: "Kimya deney başlangıç seti seçiminde borosilikat cam, hazır kitler ve güvenlik önerileri. Evde bilime başlamak için rehber."
 excerpt: "Kimya deney başlangıç seti seçiminde borosilikat cam, hazır kitler ve güvenlik önerileri. Evde bilime başlamak için rehber."
@@ -26,7 +26,7 @@ Bir deney seti seçerken ilk bakman gereken nokta, setin içindeki kapların ve 
 
 İkinci kritik konu, setin içeriğindeki sarf malzemelerin sürekliliğidir. Bazı hazır kutular, sadece iki üç kere yapılabilecek miktarda reaktif barındırır ve kimyasallar bittiğinde kutu işlevsiz bir plastik yığınına dönüşebilir. Kılavuz kitapçığında yer alan deneylerin sıradan ev malzemeleriyle devam ettirilip ettirilemediğini kontrol etmelisin. Reaktiflerin bittiği anda kutunun kenara atılmaması için ya zengin içerikli bir set seçmeli ya da temel laboratuvar camlarını ayrı alarak bağımsız deneyler kurgulamalısın.
 
-Son olarak deney kılavuzunun dili ve seviyesi belirleyicidir. Yalnızca "A maddesini B kabına dök" diyen yüzeysel tarifler, kimya mantığını öğretmez. Neden köpürme olduğunu, gaz çıkışının hangi moleküler bağın kopmasıyla gerçekleştiğini veya çökelmenin ne anlama geldiğini anlatan yönergeler seçilmelidir. Bilimsel prensipleri anlaşılır dille aktaran bir kılavuz, deney setinin kullanım ömrünü ve öğrenme değerini doğrudan artırır.
+Son olarak deney kılavuzunun dili ve seviyesi belirleyicidir. Yalnızca "A maddesini B kabına dök" diyen yüzeysel tarifler, kimya mantığını öğretmez. Neden köpürme olduğunu, gaz çıkışının hangi moleküler bağın kopmasıyla gerçekleştiğini veya çökelmenin ne anlama geldiğini anlatan yönergeler seçilmelidir. Bilimsel prensipleri anlaşılır dille aktaran bir kılavuz, deney setinin kullanım ömrünü ve öğrenme değerini doğrudan artırır. Aynı kimya işinin devamı [Bilimsel Not Alma Rehberi](/makale/kimya-deney-defteri-nasil-tutulur-bilimsel-not-alma-rehberi/) rehberinde.
 
 ## Evde Kimya Laboratuvarı Kurarken Güvenlik ve Malzeme Yönetimi
 

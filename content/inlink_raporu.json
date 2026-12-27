@@ -1,11 +1,11 @@
 {
  "tanim": "govde_gelen, başka bir makalenin gövdesinden gelen benzersiz iç linktir. Üst menü, altbilgi ve ekmek kırıntısı bu sayıda yoktur. yetim: yayındaki makale ya da içinde makalesi olan kategori sayfası, govde_gelen 0 veya 1 ise. Makalesi olmayan kategori sayfası menüden ulaşılır; alakasız gövde linki eklenmez ve makalesiz listesindedir. toplam_gelen, üretilmiş HTML içindeki diğer sayfalardan gelen benzersiz linktir. tik, ana sayfadan tıklama derinliğidir. gsc_oncelik, analytics_gsc.json içinde ortalama pozisyonu 8-20 olan sorguya denk sayfadır; dosya yoksa veya ok değilse boş kalır.",
  "ozet": {
-  "makale": 181,
+  "makale": 187,
   "kategori": 82,
-  "yetim_makale": 100,
-  "yetim_kategori": 41,
-  "yetim": 141,
+  "yetim_makale": 101,
+  "yetim_kategori": 39,
+  "yetim": 140,
   "makalesiz_kategori": 1,
   "sitemap_linksiz": [],
   "uc_tik_disi": [],
@@ -141,7 +141,7 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 275,
+   "toplam_gelen": 281,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -201,7 +201,7 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 275,
+   "toplam_gelen": 281,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -225,8 +225,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "ahsap-isleri",
    "govde_gelen": 0,
-   "toplam_gelen": 12,
-   "tik": 1,
+   "toplam_gelen": 11,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -321,7 +321,7 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
    "govde_gelen": 0,
-   "toplam_gelen": 11,
+   "toplam_gelen": 12,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -658,7 +658,7 @@
    "alt_kategori": "kahve",
    "govde_gelen": 0,
    "toplam_gelen": 13,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -669,8 +669,8 @@
    "kategori": "evcil-hayvan",
    "alt_kategori": "kus-bakimi",
    "govde_gelen": 0,
-   "toplam_gelen": 10,
-   "tik": 1,
+   "toplam_gelen": 7,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -717,7 +717,7 @@
    "kategori": "bilim-astronomi",
    "alt_kategori": "kimya-deney",
    "govde_gelen": 0,
-   "toplam_gelen": 4,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -909,7 +909,7 @@
    "kategori": "spor-fitness",
    "alt_kategori": "yoga-pilates",
    "govde_gelen": 0,
-   "toplam_gelen": 14,
+   "toplam_gelen": 11,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -966,20 +966,6 @@
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/mikroskopta-preparat-hazirlarken-hava-kabarcigindan-kacinma/"
-   ]
-  },
-  {
-   "yol": "/kategori/evcil-hayvan/kedi-bakimi/",
-   "tur": "kategori",
-   "baslik": "Kedi Bakımı",
-   "kategori": "evcil-hayvan",
-   "alt_kategori": "kedi-bakimi",
-   "govde_gelen": 1,
-   "toplam_gelen": 6,
-   "tik": 2,
-   "gsc_oncelik": false,
-   "govde_kaynaklar": [
-    "/makale/kedi-bakim-seti-tirmalama-firca-ve-oyuncak/"
    ]
   },
   {
@@ -1123,20 +1109,6 @@
    ]
   },
   {
-   "yol": "/kategori/spor-fitness/raket-sporlari/",
-   "tur": "kategori",
-   "baslik": "Raket Sporları",
-   "kategori": "spor-fitness",
-   "alt_kategori": "raket-sporlari",
-   "govde_gelen": 1,
-   "toplam_gelen": 8,
-   "tik": 2,
-   "gsc_oncelik": false,
-   "govde_kaynaklar": [
-    "/makale/raket-sporlari-omru-uzatir-mi-bilimsel-arastirma-sonuclari/"
-   ]
-  },
-  {
    "yol": "/kategori/spor-fitness/yoga-pilates/",
    "tur": "kategori",
    "baslik": "Yoga & Pilates",
@@ -1157,7 +1129,7 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "blog-yazarligi",
    "govde_gelen": 1,
-   "toplam_gelen": 5,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1255,7 +1227,7 @@
    "kategori": "yemek-mutfak",
    "alt_kategori": "mangal-bbq",
    "govde_gelen": 1,
-   "toplam_gelen": 5,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1311,11 +1283,25 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "blog-yazarligi",
    "govde_gelen": 1,
-   "toplam_gelen": 7,
+   "toplam_gelen": 6,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w52/"
+   ]
+  },
+  {
+   "yol": "/makale/blog-yazarligi-yaparak-nasil-para-kazanilir/",
+   "tur": "makale",
+   "baslik": "Blog Yazarlığı Yaparak Nasıl Para Kazanılır?",
+   "kategori": "yazi-edebiyat",
+   "alt_kategori": "blog-yazarligi",
+   "govde_gelen": 1,
+   "toplam_gelen": 281,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/blog-yazarligi-egitimi-nereden-ve-nasil-baslamalisin/"
    ]
   },
   {
@@ -1325,7 +1311,7 @@
    "kategori": "muzik",
    "alt_kategori": "davul-perkusyon",
    "govde_gelen": 1,
-   "toplam_gelen": 275,
+   "toplam_gelen": 7,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1437,7 +1423,7 @@
    "kategori": "sanat",
    "alt_kategori": "fotografcilik",
    "govde_gelen": 1,
-   "toplam_gelen": 8,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1494,7 +1480,7 @@
    "alt_kategori": "teleskop-astronomi",
    "govde_gelen": 1,
    "toplam_gelen": 10,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/teleskop-astronomi-fizik/"
@@ -1549,7 +1535,7 @@
    "kategori": "sanat",
    "alt_kategori": "kaligrafi-cizim",
    "govde_gelen": 1,
-   "toplam_gelen": 10,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1577,7 +1563,7 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "karavan",
    "govde_gelen": 1,
-   "toplam_gelen": 275,
+   "toplam_gelen": 9,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1689,7 +1675,7 @@
    "kategori": "sanat",
    "alt_kategori": "dikis-nakis",
    "govde_gelen": 1,
-   "toplam_gelen": 7,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1703,7 +1689,7 @@
    "kategori": "spor-fitness",
    "alt_kategori": "raket-sporlari",
    "govde_gelen": 1,
-   "toplam_gelen": 4,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1746,7 +1732,7 @@
    "alt_kategori": "seramik-comlek",
    "govde_gelen": 1,
    "toplam_gelen": 12,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/seramik-comlek-atolyesi/"
@@ -1773,7 +1759,7 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "siber-guvenlik",
    "govde_gelen": 1,
-   "toplam_gelen": 275,
+   "toplam_gelen": 9,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1932,9 +1918,9 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "ahsap-isleri",
    "govde_gelen": 0,
-   "icerik_gelen": 12,
-   "toplam_gelen": 12,
-   "tik": 1,
+   "icerik_gelen": 11,
+   "toplam_gelen": 11,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
    "makale_sayisi": null
@@ -1968,8 +1954,8 @@
    "kategori": "evcil-hayvan",
    "alt_kategori": "akvaryum",
    "govde_gelen": 3,
-   "icerik_gelen": 13,
-   "toplam_gelen": 13,
+   "icerik_gelen": 11,
+   "toplam_gelen": 11,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2119,7 +2105,7 @@
    "alt_kategori": "bisiklet",
    "govde_gelen": 2,
    "icerik_gelen": 17,
-   "toplam_gelen": 275,
+   "toplam_gelen": 17,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2149,12 +2135,28 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "blog-yazarligi",
    "govde_gelen": 1,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w52/"
+   ],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/blog-yazarligi-yaparak-nasil-para-kazanilir/",
+   "tur": "makale",
+   "baslik": "Blog Yazarlığı Yaparak Nasıl Para Kazanılır?",
+   "kategori": "yazi-edebiyat",
+   "alt_kategori": "blog-yazarligi",
+   "govde_gelen": 1,
+   "icerik_gelen": 7,
+   "toplam_gelen": 281,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/blog-yazarligi-egitimi-nereden-ve-nasil-baslamalisin/"
    ],
    "makale_sayisi": null
   },
@@ -2280,8 +2282,8 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
    "govde_gelen": 0,
-   "icerik_gelen": 11,
-   "toplam_gelen": 11,
+   "icerik_gelen": 12,
+   "toplam_gelen": 12,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2309,7 +2311,7 @@
    "alt_kategori": "davul-perkusyon",
    "govde_gelen": 1,
    "icerik_gelen": 7,
-   "toplam_gelen": 275,
+   "toplam_gelen": 7,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2404,13 +2406,30 @@
    "kategori": "sanat",
    "alt_kategori": "dikis-nakis",
    "govde_gelen": 2,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/punch-nakisi-nasil-yapilir-baslangic-seti/",
     "/makale/seramik-comlek-atolyesi/"
+   ],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/dikis-nakis-bilginizi-test-edin-a-word-bulmacasi-nasil-cozulur/",
+   "tur": "makale",
+   "baslik": "Dikiş Nakış Bilginizi Test Edin: A Word Bulmacası Nasıl Çözülür?",
+   "kategori": "sanat",
+   "alt_kategori": "dikis-nakis",
+   "govde_gelen": 2,
+   "icerik_gelen": 12,
+   "toplam_gelen": 281,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/dikis-nakis-atolyesi-ile-kendi-tasarimlarini-hayata-gecir/",
+    "/makale/punch-nakisi-nasil-yapilir-baslangic-seti/"
    ],
    "makale_sayisi": null
   },
@@ -2530,9 +2549,9 @@
    "kategori": "spor-fitness",
    "alt_kategori": "dovus-sporlari",
    "govde_gelen": 3,
-   "icerik_gelen": 15,
-   "toplam_gelen": 15,
-   "tik": 1,
+   "icerik_gelen": 13,
+   "toplam_gelen": 13,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/dovus-sporlari-adlari/",
@@ -2597,8 +2616,8 @@
    "kategori": "yemek-mutfak",
    "alt_kategori": "ekmek-pasta",
    "govde_gelen": 2,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3142,7 +3161,7 @@
    "govde_gelen": 0,
    "icerik_gelen": 13,
    "toplam_gelen": 13,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
    "makale_sayisi": null
@@ -3172,8 +3191,8 @@
    "kategori": "spor-fitness",
    "alt_kategori": "evde-fitness",
    "govde_gelen": 3,
-   "icerik_gelen": 9,
-   "toplam_gelen": 9,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3208,9 +3227,9 @@
    "kategori": "evcil-hayvan",
    "alt_kategori": "kus-bakimi",
    "govde_gelen": 0,
-   "icerik_gelen": 10,
-   "toplam_gelen": 10,
-   "tik": 1,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
    "makale_sayisi": null
@@ -3274,8 +3293,8 @@
    "kategori": "sanat",
    "alt_kategori": "fotografcilik",
    "govde_gelen": 1,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 4,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3392,7 +3411,7 @@
    "govde_gelen": 1,
    "icerik_gelen": 10,
    "toplam_gelen": 10,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/teleskop-astronomi-fizik/"
@@ -3471,8 +3490,8 @@
    "kategori": "sanat",
    "alt_kategori": "kaligrafi-cizim",
    "govde_gelen": 1,
-   "icerik_gelen": 10,
-   "toplam_gelen": 10,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3536,7 +3555,7 @@
    "alt_kategori": "karavan",
    "govde_gelen": 1,
    "icerik_gelen": 9,
-   "toplam_gelen": 275,
+   "toplam_gelen": 9,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3582,7 +3601,7 @@
    "alt_kategori": "kart-oyunlari",
    "govde_gelen": 3,
    "icerik_gelen": 11,
-   "toplam_gelen": 275,
+   "toplam_gelen": 11,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3615,8 +3634,8 @@
    "kategori": "evcil-hayvan",
    "alt_kategori": "kedi-bakimi",
    "govde_gelen": 2,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3632,14 +3651,31 @@
    "kategori": "evcil-hayvan",
    "alt_kategori": "kedi-bakimi",
    "govde_gelen": 3,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/akvaryum-ekipmani-secimi-tank-filtre-isitici/",
     "/makale/akvaryum-kurulumu-baslangic-seti/",
     "/makale/kedi-bakim-seti-tirmalama-firca-ve-oyuncak/"
+   ],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/kedi-bakimi-nasil-yapilir-saglikli-ve-mutlu-yasam-rehberi/",
+   "tur": "makale",
+   "baslik": "Kedi Bakımı Nasıl Yapılır? Sağlıklı ve Mutlu Yaşam Rehberi",
+   "kategori": "evcil-hayvan",
+   "alt_kategori": "kedi-bakimi",
+   "govde_gelen": 2,
+   "icerik_gelen": 11,
+   "toplam_gelen": 281,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/kedi-bakim-seti-tirmalama-firca-ve-oyuncak/",
+    "/makale/kedi-bakimi-aylik-masrafi-ne-kadar-butce-planlama-rehberi/"
    ],
    "makale_sayisi": null
   },
@@ -3667,8 +3703,8 @@
    "kategori": "bilim-astronomi",
    "alt_kategori": "kimya-deney",
    "govde_gelen": 2,
-   "icerik_gelen": 9,
-   "toplam_gelen": 9,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3684,11 +3720,29 @@
    "kategori": "bilim-astronomi",
    "alt_kategori": "kimya-deney",
    "govde_gelen": 0,
-   "icerik_gelen": 4,
-   "toplam_gelen": 4,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/kimya-deney-defteri-nasil-tutulur-bilimsel-not-alma-rehberi/",
+   "tur": "makale",
+   "baslik": "Kimya Deney Defteri Nasıl Tutulur? Bilimsel Not Alma Rehberi",
+   "kategori": "bilim-astronomi",
+   "alt_kategori": "kimya-deney",
+   "govde_gelen": 3,
+   "icerik_gelen": 11,
+   "toplam_gelen": 281,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/kimya-deney-aletleri-nelerdir-evde-hangi-malzemelerle-baslanir/",
+    "/makale/kimya-deney-baslangic-seti-ilk-alinacaklar-2026/",
+    "/makale/teleskop-astronomi-fizik/"
+   ],
    "makale_sayisi": null
   },
   {
@@ -3716,8 +3770,8 @@
    "kategori": "evcil-hayvan",
    "alt_kategori": "kopek-bakimi",
    "govde_gelen": 3,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3897,13 +3951,30 @@
    "kategori": "yemek-mutfak",
    "alt_kategori": "mangal-bbq",
    "govde_gelen": 2,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/evde-pizza-firini-g3-ferrari-delizia-ile-baslangic/",
     "/makale/evde-yapilacak-hobiler/"
+   ],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/mangalda-etin-kurumasini-onleyen-basit-yontemler/",
+   "tur": "makale",
+   "baslik": "Mangalda Etin Kurumasını Önleyen Basit Yöntemler",
+   "kategori": "yemek-mutfak",
+   "alt_kategori": "mangal-bbq",
+   "govde_gelen": 2,
+   "icerik_gelen": 9,
+   "toplam_gelen": 281,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/mangal-baslangic-seti-weber-kettle-ve-olmazsa-olmaz-aksesuarlar/",
+    "/makale/yemek-pisirme-baslangic-seti-ilk-alinacaklar-2026/"
    ],
    "makale_sayisi": null
   },
@@ -3914,8 +3985,8 @@
    "kategori": "bilim-astronomi",
    "alt_kategori": "meteoroloji",
    "govde_gelen": 3,
-   "icerik_gelen": 9,
-   "toplam_gelen": 9,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3964,7 +4035,7 @@
    "alt_kategori": "mum-sabun",
    "govde_gelen": 3,
    "icerik_gelen": 16,
-   "toplam_gelen": 275,
+   "toplam_gelen": 16,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4094,8 +4165,8 @@
    "kategori": "sanat",
    "alt_kategori": "dikis-nakis",
    "govde_gelen": 1,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4139,14 +4210,31 @@
    "makale_sayisi": null
   },
   {
+   "yol": "/makale/raket-sporlari-nelerdir-hangi-branslar-sizin-icin-uygun/",
+   "tur": "makale",
+   "baslik": "Raket Sporları Nelerdir? Hangi Branşlar Sizin İçin Uygun?",
+   "kategori": "spor-fitness",
+   "alt_kategori": "raket-sporlari",
+   "govde_gelen": 2,
+   "icerik_gelen": 16,
+   "toplam_gelen": 281,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/evde-fitness-icin-ayarlanabilir-dambil-rehberi/",
+    "/makale/raket-sporlari-omru-uzatir-mi-bilimsel-arastirma-sonuclari/"
+   ],
+   "makale_sayisi": null
+  },
+  {
    "yol": "/makale/raket-sporlari-omru-uzatir-mi-bilimsel-arastirma-sonuclari/",
    "tur": "makale",
    "baslik": "Raket Sporları Ömrü Uzatır mı? Bilimsel Araştırma Sonuçları",
    "kategori": "spor-fitness",
    "alt_kategori": "raket-sporlari",
    "govde_gelen": 1,
-   "icerik_gelen": 4,
-   "toplam_gelen": 4,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4276,7 +4364,7 @@
    "govde_gelen": 1,
    "icerik_gelen": 12,
    "toplam_gelen": 12,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/seramik-comlek-atolyesi/"
@@ -4321,7 +4409,7 @@
    "alt_kategori": "siber-guvenlik",
    "govde_gelen": 1,
    "icerik_gelen": 9,
-   "toplam_gelen": 275,
+   "toplam_gelen": 9,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4645,7 +4733,7 @@
    "govde_gelen": 3,
    "icerik_gelen": 7,
    "toplam_gelen": 7,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/blog-yazarligi-egitimi-nereden-ve-nasil-baslamalisin/",
@@ -4767,8 +4855,8 @@
    "kategori": "spor-fitness",
    "alt_kategori": "yoga-pilates",
    "govde_gelen": 0,
-   "icerik_gelen": 14,
-   "toplam_gelen": 14,
+   "icerik_gelen": 11,
+   "toplam_gelen": 11,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -4812,7 +4900,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 11,
-   "toplam_gelen": 275,
+   "toplam_gelen": 281,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4904,7 +4992,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 25,
-   "toplam_gelen": 275,
+   "toplam_gelen": 281,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5044,7 +5132,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 23,
-   "toplam_gelen": 275,
+   "toplam_gelen": 281,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5138,7 +5226,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 20,
-   "toplam_gelen": 275,
+   "toplam_gelen": 281,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5241,7 +5329,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 26,
-   "toplam_gelen": 275,
+   "toplam_gelen": 281,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5357,15 +5445,15 @@
    "kategori": "spor-fitness",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 14,
-   "toplam_gelen": 275,
+   "icerik_gelen": 15,
+   "toplam_gelen": 281,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/evde-fitness-icin-ayarlanabilir-dambil-rehberi/",
     "/makale/kosu-ayakkabisi-secimi-yeni-baslayanlar-icin/"
    ],
-   "makale_sayisi": 12
+   "makale_sayisi": 13
   },
   {
    "yol": "/kategori/spor-fitness/kosu/",
@@ -5465,15 +5553,16 @@
    "baslik": "Raket Sporları",
    "kategori": "spor-fitness",
    "alt_kategori": "raket-sporlari",
-   "govde_gelen": 1,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "govde_gelen": 2,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
+    "/makale/raket-sporlari-nelerdir-hangi-branslar-sizin-icin-uygun/",
     "/makale/raket-sporlari-omru-uzatir-mi-bilimsel-arastirma-sonuclari/"
    ],
-   "makale_sayisi": 1
+   "makale_sayisi": 2
   },
   {
    "yol": "/kategori/sanat/",
@@ -5482,15 +5571,15 @@
    "kategori": "sanat",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 10,
-   "toplam_gelen": 275,
+   "icerik_gelen": 11,
+   "toplam_gelen": 281,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/fotograf-makinesi-secimi-canon-eos-r100-ile-baslangic/",
     "/makale/punch-nakisi-nasil-yapilir-baslangic-seti/"
    ],
-   "makale_sayisi": 8
+   "makale_sayisi": 9
   },
   {
    "yol": "/kategori/sanat/fotografcilik/",
@@ -5548,15 +5637,15 @@
    "kategori": "sanat",
    "alt_kategori": "dikis-nakis",
    "govde_gelen": 2,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/evde-yapilacak-hobiler/",
     "/makale/punch-nakisi-nasil-yapilir-baslangic-seti/"
    ],
-   "makale_sayisi": 2
+   "makale_sayisi": 3
   },
   {
    "yol": "/kategori/sanat/heykel/",
@@ -5579,15 +5668,15 @@
    "kategori": "yemek-mutfak",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 12,
-   "toplam_gelen": 275,
+   "icerik_gelen": 13,
+   "toplam_gelen": 281,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/evde-filtre-kahve-baslangic-seti-ogutucu-v60-ve-tarti/",
     "/makale/mangal-baslangic-seti-weber-kettle-ve-olmazsa-olmaz-aksesuarlar/"
    ],
-   "makale_sayisi": 10
+   "makale_sayisi": 11
   },
   {
    "yol": "/kategori/yemek-mutfak/yemek-pisirme/",
@@ -5646,14 +5735,14 @@
    "kategori": "yemek-mutfak",
    "alt_kategori": "mangal-bbq",
    "govde_gelen": 1,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/mangal-baslangic-seti-weber-kettle-ve-olmazsa-olmaz-aksesuarlar/"
    ],
-   "makale_sayisi": 1
+   "makale_sayisi": 2
   },
   {
    "yol": "/kategori/bahce-bitki/",
@@ -5663,7 +5752,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 17,
-   "toplam_gelen": 275,
+   "toplam_gelen": 281,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5745,8 +5834,8 @@
    "kategori": "evcil-hayvan",
    "alt_kategori": "",
    "govde_gelen": 3,
-   "icerik_gelen": 15,
-   "toplam_gelen": 275,
+   "icerik_gelen": 16,
+   "toplam_gelen": 281,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5754,7 +5843,7 @@
     "/makale/kedi-bakim-seti-tirmalama-firca-ve-oyuncak/",
     "/makale/kopek-yuruyus-ve-egitim-seti/"
    ],
-   "makale_sayisi": 13
+   "makale_sayisi": 14
   },
   {
    "yol": "/kategori/evcil-hayvan/kopek-bakimi/",
@@ -5779,15 +5868,16 @@
    "baslik": "Kedi Bakımı",
    "kategori": "evcil-hayvan",
    "alt_kategori": "kedi-bakimi",
-   "govde_gelen": 1,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "govde_gelen": 2,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
-    "/makale/kedi-bakim-seti-tirmalama-firca-ve-oyuncak/"
+    "/makale/kedi-bakim-seti-tirmalama-firca-ve-oyuncak/",
+    "/makale/kedi-bakimi-nasil-yapilir-saglikli-ve-mutlu-yasam-rehberi/"
    ],
-   "makale_sayisi": 2
+   "makale_sayisi": 3
   },
   {
    "yol": "/kategori/evcil-hayvan/akvaryum/",
@@ -5829,15 +5919,15 @@
    "kategori": "bilim-astronomi",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 9,
-   "toplam_gelen": 275,
+   "icerik_gelen": 10,
+   "toplam_gelen": 281,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/hava-meteoroloji-baslangic-seti-ilk-alinacaklar-2026/",
     "/makale/kimya-deney-baslangic-seti-ilk-alinacaklar-2026/"
    ],
-   "makale_sayisi": 7
+   "makale_sayisi": 8
   },
   {
    "yol": "/kategori/bilim-astronomi/teleskop-astronomi/",
@@ -5875,16 +5965,17 @@
    "baslik": "Kimya & Deney",
    "kategori": "bilim-astronomi",
    "alt_kategori": "kimya-deney",
-   "govde_gelen": 2,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "govde_gelen": 3,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/kimya-deney-aletleri-nelerdir-evde-hangi-malzemelerle-baslanir/",
-    "/makale/kimya-deney-baslangic-seti-ilk-alinacaklar-2026/"
+    "/makale/kimya-deney-baslangic-seti-ilk-alinacaklar-2026/",
+    "/makale/kimya-deney-defteri-nasil-tutulur-bilimsel-not-alma-rehberi/"
    ],
-   "makale_sayisi": 2
+   "makale_sayisi": 3
   },
   {
    "yol": "/kategori/bilim-astronomi/meteoroloji/",
@@ -5910,7 +6001,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 8,
-   "toplam_gelen": 275,
+   "toplam_gelen": 281,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -5984,7 +6075,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 8,
-   "toplam_gelen": 275,
+   "toplam_gelen": 281,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -6059,8 +6150,8 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "",
    "govde_gelen": 4,
-   "icerik_gelen": 11,
-   "toplam_gelen": 275,
+   "icerik_gelen": 12,
+   "toplam_gelen": 281,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -6069,7 +6160,7 @@
     "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w50/",
     "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w51/"
    ],
-   "makale_sayisi": 9
+   "makale_sayisi": 10
   },
   {
    "yol": "/kategori/yazi-edebiyat/yazarlik/",
@@ -6094,14 +6185,14 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "blog-yazarligi",
    "govde_gelen": 1,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/blog-yazarligi-egitimi-nereden-ve-nasil-baslamalisin/"
    ],
-   "makale_sayisi": 1
+   "makale_sayisi": 2
   },
   {
    "yol": "/kategori/yazi-edebiyat/yaratici-yazarlik/",

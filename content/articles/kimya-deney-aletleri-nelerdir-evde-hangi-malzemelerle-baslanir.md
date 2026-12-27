@@ -3,7 +3,7 @@ title: "Kimya deney aletleri nelerdir, evde hangi malzemelerle başlanır?"
 slug: "kimya-deney-aletleri-nelerdir-evde-hangi-malzemelerle-baslanir"
 category: "bilim-astronomi"
 date: "2026-12-19"
-updated: "2026-12-19"
+updated: "2026-12-28"
 meta_title: "Kimya deney aletleri ve evde kullanım rehberi | Hobi Bul"
 meta_description: "Kimya deney aletleri nelerdir ve evde hangi malzemelerle başlanır? Merak edilen temel ekipmanlar ve pratik başlangıç rehberi."
 excerpt: "Kimya deney aletleri nelerdir ve evde hangi malzemelerle başlanır? Merak edilen temel ekipmanlar ve pratik başlangıç rehberi."
@@ -15,8 +15,7 @@ image_credit_url: "https://unsplash.com/@vonshnauzer?utm_source=hobibul&utm_medi
 subcategory: "kimya-deney"
 draft: "false"
 ---
-
-Kimya deney aletleri, laboratuvar ortamında güvenli ve doğru sonuçlar elde etmek için kullanılan özel cam, porselen ve metal ekipmanlardan oluşur. Evde bu heyecan verici alana adım atmak istiyorsan, karmaşık ve pahalı cihazlar yerine öncelikle temel cam malzemeleri temin ederek işe başlamalısın. Mutfaktaki sıradan kaplar ısı değişimlerine ve kimyasal maddelere karşı dayanıklı olmadığı için reaksiyonlar sırasında tehlike yaratabilir. Bu yüzden [Kimya & Deney](/kategori/bilim-astronomi/kimya-deney/) kategorisindeki temel bilgileri inceleyerek doğru adımlarla ilerlemek en güvenli yoldur.
+Kimya deney aletleri, laboratuvar ortamında güvenli ve doğru sonuçlar elde etmek için kullanılan özel cam, porselen ve metal ekipmanlardan oluşur. Evde bu heyecan verici alana adım atmak istiyorsan, karmaşık ve pahalı cihazlar yerine öncelikle temel cam malzemeleri temin ederek işe başlamalısın. Mutfaktaki sıradan kaplar ısı değişimlerine ve kimyasal maddelere karşı dayanıklı olmadığı için reaksiyonlar sırasında tehlike yaratabilir. Bu yüzden [Kimya & Deney](/kategori/bilim-astronomi/kimya-deney/) kategorisindeki temel bilgileri inceleyerek doğru adımlarla ilerlemek en güvenli yoldur. Aynı kimya işinin devamı [Kimya Deney Defteri Nasıl Tutulur](/makale/kimya-deney-defteri-nasil-tutulur-bilimsel-not-alma-rehberi/) rehberinde.
 
 ## Temel Bilgiler
 
