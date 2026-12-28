@@ -142,7 +142,13 @@
   "bilgi:spor-fitness:raket-sporlari:raket-sporlari-nelerdir",
   "bilgi:bilim-astronomi:kimya-deney:kimya-deney-defteri",
   "bilgi:evcil-hayvan:kedi-bakimi:kedi-bakimi-armut",
-  "bilgi:sanat:dikis-nakis:dikis-nakis-a-word"
+  "bilgi:sanat:dikis-nakis:dikis-nakis-a-word",
+  "sss:bahce-bitki:bonsai:bonsai-nasil-kullanilir",
+  "bilgi:yemek-mutfak:yemek-pisirme:yemek-pisirme-alarmi",
+  "bilgi:teknoloji:3d-yazici:3d-yazici-araba",
+  "bilgi:el-sanatlari:taki-yapimi:taki-yapma-aksesuarlari",
+  "bilgi:yazilim-kodlama:veri-bilimi:veri-bilimi-ve-yapay-zeka-lisansustu-programlari-bogazici",
+  "bilgi:seyahat-gezi:seyahat-fotograf:seyahat-fotograf-kitabi"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -284,7 +290,13 @@
   "RPgZaavC9I4",
   "6q2bK2x5pGw",
   "RJbQQqd9xuw",
-  "IMaQN8ib31Q"
+  "IMaQN8ib31Q",
+  "o08lTHSjjU8",
+  "bMOIEj0sLfM",
+  "c66WOk-1vhM",
+  "JcL5sCUnBeI",
+  "zFSo6bnZJTw",
+  "0K14NTqsHbc"
  ],
  "atlanan": [
   {
@@ -2591,6 +2603,11 @@
    "anahtar": "sss:bahce-bitki:bonsai:bonsai-nasil-kullanilir",
    "neden": "yetersiz H2 bölümü",
    "tarih": "2026-12-28"
+  },
+  {
+   "anahtar": "bilgi:seyahat-gezi:seyahat-fotograf:seyahat-fotograf-makinesi",
+   "neden": "yapay kalıplar: vazgeçilmez, sınırlarını zorla",
+   "tarih": "2026-12-29"
   }
  ],
  "makaleler": [
@@ -3293,6 +3310,36 @@
    "anahtar": "bilgi:sanat:dikis-nakis:dikis-nakis-a-word",
    "tarih": "2026-12-28",
    "slug": "dikis-nakis-bilginizi-test-edin-a-word-bulmacasi-nasil-cozulur"
+  },
+  {
+   "anahtar": "sss:bahce-bitki:bonsai:bonsai-nasil-kullanilir",
+   "tarih": "2026-12-29",
+   "slug": "bonsai-evde-nasil-kullanilir-dekorasyon-ve-bakim-rehberi"
+  },
+  {
+   "anahtar": "bilgi:yemek-mutfak:yemek-pisirme:yemek-pisirme-alarmi",
+   "tarih": "2026-12-29",
+   "slug": "yemek-pisirme-alarmi-ile-mutfakta-tam-kivami-yakalayin"
+  },
+  {
+   "anahtar": "bilgi:teknoloji:3d-yazici:3d-yazici-araba",
+   "tarih": "2026-12-29",
+   "slug": "3d-yazici-araba-modelleri-nasil-basilir-ve-birlestirilir"
+  },
+  {
+   "anahtar": "bilgi:el-sanatlari:taki-yapimi:taki-yapma-aksesuarlari",
+   "tarih": "2026-12-29",
+   "slug": "taki-yapma-aksesuarlari-ile-kendi-tasarimlarini-nasil-yaparsin"
+  },
+  {
+   "anahtar": "bilgi:yazilim-kodlama:veri-bilimi:veri-bilimi-ve-yapay-zeka-lisansustu-programlari-bogazici",
+   "tarih": "2026-12-29",
+   "slug": "veri-bilimi-ve-yapay-zeka-lisansustu-programlari-rehberi"
+  },
+  {
+   "anahtar": "bilgi:seyahat-gezi:seyahat-fotograf:seyahat-fotograf-kitabi",
+   "tarih": "2026-12-29",
+   "slug": "seyahat-fotograf-kitabi-nasil-hazirlanir-adim-adim-rehber"
   }
  ],
  "talep": [

@@ -3,7 +3,7 @@ title: "3D Yazıcı Anahtarlık Nasıl Basılır? Tasarım ve Üretim Rehberi"
 slug: "3d-yazici-anahtarlik-nasil-basilir-tasarim-ve-uretim-rehberi"
 category: "teknoloji"
 date: "2026-12-19"
-updated: "2026-12-19"
+updated: "2026-12-29"
 meta_title: "3D Yazıcı Anahtarlık Yapımı ve Modelleri | Hobi Bul"
 meta_description: "3d yazıcı anahtarlık basmak isteyenler için tasarım aşamaları, filament seçimi ve üretim sırasında dikkat edilmesi gereken pratik ipuçları."
 excerpt: "3d yazıcı anahtarlık basmak isteyenler için tasarım aşamaları, filament seçimi ve üretim sırasında dikkat edilmesi gereken pratik ipuçları."
@@ -15,7 +15,6 @@ image_credit_url: "https://unsplash.com/@jakubzerdzicki?utm_source=hobibul&utm_m
 subcategory: "3d-yazici"
 draft: "false"
 ---
-
 3D yazıcı anahtarlık üretimi, atölyede ya da masanın köşesinde küçük projelerle vakit geçirmek isteyenler için en keyifli başlangıç noktalarından biridir. Filament makarasını cihaza takıp birkaç dakika içinde, tamamen kendi çizdiğin veya özelleştirdiğin bir objeyi elde etmek hobinin en tatmin edici taraflarındandır. Evdeki [3D Yazıcı](/kategori/teknoloji/3d-yazici/) potansiyelini küçük hediyelikler veya kişisel aksesuarlar için kullanmak istiyorsan, ilk katmanın tablasına yapışmasından son detayların temizlenmesine kadar bilmen gereken bazı incelikler var. Bu projelerde başarılı olmak, sadece cihazın düğmesine basmaktan ibaret değildir; doğru modeli seçmek ve dilimleme yazılımında ufak ayarlar yapmak gerekir.
 
 ## Temel Bilgiler
@@ -36,7 +35,7 @@ Eğer el becerini geliştirmek, katman mantığını kavramak ve küçük mekani
 
 ## Pratik İpuçları
 
-Küçük boyutlu baskılarda en sık karşılaşılan sorun, parçanın baskı tablasından ayrılmasıdır; bunu önlemek için tablası iyice temizlenmeli ve gerekirse hafif bir yapıştırıcı destekleyici kullanılmalıdır. Anahtarlığın halka takılacak deliğinin tasarım aşamasında yeterince geniş bırakılması, baskı sonrasında ince bir matkap veya zımpara ile uğraşma zorunluluğunu ortadan kaldırır. [3d yazıcı baskı modelleri](/kategori/teknoloji/3d-yazici/) ararken, alt yüzeyi tamamen düz olan tasarımları seçmek ilk katman tutunmasını doğrudan artırır ve tablanın performansını maksimuma çıkarır.
+Küçük boyutlu baskılarda en sık karşılaşılan sorun, parçanın baskı tablasından ayrılmasıdır; bunu önlemek için tablası iyice temizlenmeli ve gerekirse hafif bir yapıştırıcı destekleyici kullanılmalıdır. Anahtarlığın halka takılacak deliğinin tasarım aşamasında yeterince geniş bırakılması, baskı sonrasında ince bir matkap veya zımpara ile uğraşma zorunluluğunu ortadan kaldırır. [3d yazıcı baskı modelleri](/kategori/teknoloji/3d-yazici/) ararken, alt yüzeyi tamamen düz olan tasarımları seçmek ilk katman tutunmasını doğrudan artırır ve tablanın performansını maksimuma çıkarır. Aynı 3D Yazıcı işinin devamı [3D Yazıcı Araba Modelleri](/makale/3d-yazici-araba-modelleri-nasil-basilir-ve-birlestirilir/) rehberinde.
 
 İki farklı rengi tek bir anahtarlıkta buluşturmak istiyorsan, katman durdurma komutlarını kullanarak filament değişimini tam renk geçiş seviyesine denk getirebilirsin. Bu işlem, ekstrüder sıcaklığının sabit kalmasını sağlarken model üzerinde harika bir kontrast oluşturur. Baskı bittikten sonra parçayı tabladan sökerken spatula kullanırken dikkatli olmalı, ince detaylara zarar vermemek için tablanın tamamen soğumasını beklemelisin.
 

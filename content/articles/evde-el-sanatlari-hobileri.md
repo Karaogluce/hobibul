@@ -6,7 +6,7 @@ meta_title: "Evde El Sanatları: 8 Hobi Fikri | Hobi Bul"
 meta_description: "Evde başlayabileceğin 8 el sanatı hobisi ve gerekli malzemeler: örgü, takı, ahşap ve resim için ürün önerileri ve satın alma bağlantıları."
 excerpt: "Örgüden sulu boyaya, ahşap oymacılığından takı tasarımına evde başlayabileceğin 8 el sanatı hobisini ve her biri için ihtiyacın olan malzemeleri keşfet."
 date: "2026-10-27"
-updated: "2026-12-27"
+updated: "2026-12-29"
 image: "/img/makale/el-sanatlari.webp"
 image_alt: "El sanatları için fırça, ip ve yapıştırıcılar"
 image_credit: "Unsplash"
@@ -75,7 +75,7 @@ Tığ işinde en büyük sorun, uzun süre örgü yaptıktan sonra elin ve bile�
 
 ### Darice Boncuk Seti
 
-Takı yapmaya niyetlendiğinde hangi boncuğu alacağına karar vermek zordur. Bu set, içinde farklı renk ve boyutları barındırdığı için sana geniş bir oyun alanı sunuyor. Malzeme bitecek kaygısı yaşamadan dilediğince deneme yapabilirsin.
+Takı yapmaya niyetlendiğinde hangi boncuğu alacağına karar vermek zordur. Bu set, içinde farklı renk ve boyutları barındırdığı için sana geniş bir oyun alanı sunuyor. Malzeme bitecek kaygısı yaşamadan dilediğince deneme yapabilirsin. Aynı Takı Yapımı işinin devamı [yapma aksesuarları](/makale/taki-yapma-aksesuarlari-ile-kendi-tasarimlarini-nasil-yaparsin/) rehberinde.
 
 **Artıları:**
 - Tek pakette çok fazla çeşit sunması ekonomiktir.
