@@ -1,10 +1,10 @@
 {
  "tanim": "govde_gelen, başka bir makalenin gövdesinden gelen benzersiz iç linktir. Üst menü, altbilgi ve ekmek kırıntısı bu sayıda yoktur. yetim: yayındaki makale ya da içinde makalesi olan kategori sayfası, govde_gelen 0 veya 1 ise. Makalesi olmayan kategori sayfası menüden ulaşılır; alakasız gövde linki eklenmez ve makalesiz listesindedir. toplam_gelen, üretilmiş HTML içindeki diğer sayfalardan gelen benzersiz linktir. tik, ana sayfadan tıklama derinliğidir. gsc_oncelik, analytics_gsc.json içinde ortalama pozisyonu 8-20 olan sorguya denk sayfadır; dosya yoksa veya ok değilse boş kalır.",
  "ozet": {
-  "makale": 202,
+  "makale": 203,
   "kategori": 82,
-  "yetim_makale": 109,
-  "yetim_kategori": 37,
+  "yetim_makale": 110,
+  "yetim_kategori": 36,
   "yetim": 146,
   "makalesiz_kategori": 1,
   "sitemap_linksiz": [],
@@ -141,7 +141,7 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 296,
+   "toplam_gelen": 297,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -201,7 +201,7 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 296,
+   "toplam_gelen": 297,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -730,7 +730,7 @@
    "alt_kategori": "meteoroloji",
    "govde_gelen": 0,
    "toplam_gelen": 5,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -998,20 +998,6 @@
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/en-cok-satan-bahce-alet-2026-w46/"
-   ]
-  },
-  {
-   "yol": "/kategori/bilim-astronomi/meteoroloji/",
-   "tur": "kategori",
-   "baslik": "Hava & Meteoroloji",
-   "kategori": "bilim-astronomi",
-   "alt_kategori": "meteoroloji",
-   "govde_gelen": 1,
-   "toplam_gelen": 6,
-   "tik": 2,
-   "gsc_oncelik": false,
-   "govde_kaynaklar": [
-    "/makale/hava-meteoroloji-baslangic-seti-ilk-alinacaklar-2026/"
    ]
   },
   {
@@ -1505,6 +1491,20 @@
    ]
   },
   {
+   "yol": "/makale/hava-basinci-nedir-ve-hava-durumunu-nasil-etkiler/",
+   "tur": "makale",
+   "baslik": "Hava Basıncı Nedir ve Hava Durumunu Nasıl Etkiler?",
+   "kategori": "bilim-astronomi",
+   "alt_kategori": "meteoroloji",
+   "govde_gelen": 1,
+   "toplam_gelen": 297,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/meteoroloji-hava-balonu-nasil-yapilir-gokyuzunu-kesfet/"
+   ]
+  },
+  {
    "yol": "/makale/hobi-odasi-nasil-kurulur/",
    "tur": "makale",
    "baslik": "Hobi Odası Nasıl Kurulur? Gerekli Eşyalar, Düzen ve Depolama Fikirleri",
@@ -1525,7 +1525,7 @@
    "kategori": "bilim-astronomi",
    "alt_kategori": "teleskop-astronomi",
    "govde_gelen": 1,
-   "toplam_gelen": 10,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1651,7 +1651,7 @@
    "kategori": "muzik",
    "alt_kategori": "keman-yayli",
    "govde_gelen": 1,
-   "toplam_gelen": 296,
+   "toplam_gelen": 297,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1861,7 +1861,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "vintage-antika",
    "govde_gelen": 1,
-   "toplam_gelen": 296,
+   "toplam_gelen": 297,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1975,7 +1975,7 @@
    "alt_kategori": "3d-yazici",
    "govde_gelen": 2,
    "icerik_gelen": 17,
-   "toplam_gelen": 296,
+   "toplam_gelen": 17,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3544,6 +3544,22 @@
    "makale_sayisi": null
   },
   {
+   "yol": "/makale/hava-basinci-nedir-ve-hava-durumunu-nasil-etkiler/",
+   "tur": "makale",
+   "baslik": "Hava Basıncı Nedir ve Hava Durumunu Nasıl Etkiler?",
+   "kategori": "bilim-astronomi",
+   "alt_kategori": "meteoroloji",
+   "govde_gelen": 1,
+   "icerik_gelen": 12,
+   "toplam_gelen": 297,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/meteoroloji-hava-balonu-nasil-yapilir-gokyuzunu-kesfet/"
+   ],
+   "makale_sayisi": null
+  },
+  {
    "yol": "/makale/hava-meteoroloji-baslangic-seti-ilk-alinacaklar-2026/",
    "tur": "makale",
    "baslik": "Hava & Meteoroloji Başlangıç Seti: İlk Alınacaklar (2026)",
@@ -3552,7 +3568,7 @@
    "govde_gelen": 0,
    "icerik_gelen": 5,
    "toplam_gelen": 5,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
    "makale_sayisi": null
@@ -3580,8 +3596,8 @@
    "kategori": "bilim-astronomi",
    "alt_kategori": "teleskop-astronomi",
    "govde_gelen": 1,
-   "icerik_gelen": 10,
-   "toplam_gelen": 10,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3806,7 +3822,7 @@
    "alt_kategori": "kaya-tirmanis",
    "govde_gelen": 2,
    "icerik_gelen": 13,
-   "toplam_gelen": 296,
+   "toplam_gelen": 297,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3892,7 +3908,7 @@
    "alt_kategori": "keman-yayli",
    "govde_gelen": 1,
    "icerik_gelen": 8,
-   "toplam_gelen": 296,
+   "toplam_gelen": 297,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3940,7 +3956,7 @@
    "govde_gelen": 3,
    "icerik_gelen": 11,
    "toplam_gelen": 11,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/kimya-deney-aletleri-nelerdir-evde-hangi-malzemelerle-baslanir/",
@@ -4907,7 +4923,7 @@
    "alt_kategori": "vintage-antika",
    "govde_gelen": 1,
    "icerik_gelen": 10,
-   "toplam_gelen": 296,
+   "toplam_gelen": 297,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4969,7 +4985,7 @@
    "alt_kategori": "vucut-gelistirme",
    "govde_gelen": 2,
    "icerik_gelen": 17,
-   "toplam_gelen": 296,
+   "toplam_gelen": 297,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5002,7 +5018,7 @@
    "alt_kategori": "yaratici-yazarlik",
    "govde_gelen": 2,
    "icerik_gelen": 8,
-   "toplam_gelen": 296,
+   "toplam_gelen": 297,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5221,7 +5237,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 12,
-   "toplam_gelen": 296,
+   "toplam_gelen": 297,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5313,7 +5329,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 26,
-   "toplam_gelen": 296,
+   "toplam_gelen": 297,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5454,7 +5470,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 25,
-   "toplam_gelen": 296,
+   "toplam_gelen": 297,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5548,7 +5564,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 21,
-   "toplam_gelen": 296,
+   "toplam_gelen": 297,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5652,7 +5668,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 28,
-   "toplam_gelen": 296,
+   "toplam_gelen": 297,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5770,7 +5786,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 16,
-   "toplam_gelen": 296,
+   "toplam_gelen": 297,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5896,7 +5912,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 11,
-   "toplam_gelen": 296,
+   "toplam_gelen": 297,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5993,7 +6009,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 14,
-   "toplam_gelen": 296,
+   "toplam_gelen": 297,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -6076,7 +6092,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 19,
-   "toplam_gelen": 296,
+   "toplam_gelen": 297,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -6159,7 +6175,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 16,
-   "toplam_gelen": 296,
+   "toplam_gelen": 297,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -6243,15 +6259,15 @@
    "kategori": "bilim-astronomi",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 10,
-   "toplam_gelen": 296,
+   "icerik_gelen": 11,
+   "toplam_gelen": 297,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/hava-meteoroloji-baslangic-seti-ilk-alinacaklar-2026/",
     "/makale/kimya-deney-baslangic-seti-ilk-alinacaklar-2026/"
    ],
-   "makale_sayisi": 8
+   "makale_sayisi": 9
   },
   {
    "yol": "/kategori/bilim-astronomi/teleskop-astronomi/",
@@ -6307,15 +6323,16 @@
    "baslik": "Hava & Meteoroloji",
    "kategori": "bilim-astronomi",
    "alt_kategori": "meteoroloji",
-   "govde_gelen": 1,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "govde_gelen": 2,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
+    "/makale/hava-basinci-nedir-ve-hava-durumunu-nasil-etkiler/",
     "/makale/hava-meteoroloji-baslangic-seti-ilk-alinacaklar-2026/"
    ],
-   "makale_sayisi": 2
+   "makale_sayisi": 3
   },
   {
    "yol": "/kategori/seyahat-gezi/",
@@ -6325,7 +6342,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 9,
-   "toplam_gelen": 296,
+   "toplam_gelen": 297,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -6399,7 +6416,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 9,
-   "toplam_gelen": 296,
+   "toplam_gelen": 297,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -6475,7 +6492,7 @@
    "alt_kategori": "",
    "govde_gelen": 4,
    "icerik_gelen": 14,
-   "toplam_gelen": 296,
+   "toplam_gelen": 297,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [

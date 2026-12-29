@@ -153,7 +153,8 @@
   "bilgi:muzik:keman-yayli:keman-nasil-tutulur",
   "bilgi:koleksiyon:vintage-antika:vintage-antika-fotograflar",
   "bilgi:spor-fitness:vucut-gelistirme:vucut-gelistirme-kursu",
-  "bilgi:yazi-edebiyat:yaratici-yazarlik:yaratici-yazarlik-atolyeleri"
+  "bilgi:yazi-edebiyat:yaratici-yazarlik:yaratici-yazarlik-atolyeleri",
+  "bilgi:bilim-astronomi:meteoroloji:meteoroloji-hava-basinci"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -306,7 +307,8 @@
   "BOyvqSZ-p2A",
   "spAkZnUleVw",
   "rD0poLlu57M",
-  "nCk22aqZjlM"
+  "nCk22aqZjlM",
+  "AtxeOe04PQ8"
  ],
  "atlanan": [
   {
@@ -3375,6 +3377,11 @@
    "anahtar": "bilgi:yazi-edebiyat:yaratici-yazarlik:yaratici-yazarlik-atolyeleri",
    "tarih": "2026-12-30",
    "slug": "yaratici-yazarlik-atolyeleri-ile-kaleminizi-nasil-gelistirirsiniz"
+  },
+  {
+   "anahtar": "bilgi:bilim-astronomi:meteoroloji:meteoroloji-hava-basinci",
+   "tarih": "2026-12-30",
+   "slug": "hava-basinci-nedir-ve-hava-durumunu-nasil-etkiler"
   }
  ],
  "talep": [

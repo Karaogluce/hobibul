@@ -3,7 +3,7 @@ title: "Meteoroloji Hava Balonu Nasıl Yapılır? Gökyüzünü Keşfet"
 slug: "meteoroloji-hava-balonu-nasil-yapilir-gokyuzunu-kesfet"
 category: "bilim-astronomi"
 date: "2026-12-21"
-updated: "2026-12-21"
+updated: "2026-12-30"
 meta_title: "Meteoroloji Hava Balonu Yapımı ve Gökyüzü Keşfi | Hobi Bul"
 meta_description: "Meteoroloji hava balonu nasıl yapılır merak ediyorsanız gökyüzünü keşfetmek için gereken temel malzemeleri ve hazırlık adımlarını öğrenin."
 excerpt: "Meteoroloji hava balonu nasıl yapılır merak ediyorsanız gökyüzünü keşfetmek için gereken temel malzemeleri ve hazırlık adımlarını öğrenin."
@@ -15,7 +15,6 @@ image_credit_url: "https://unsplash.com/@bymatthewansley?utm_source=hobibul&utm_
 subcategory: "meteoroloji"
 draft: "false"
 ---
-
 Sabahın erken saatlerinde, henüz rüzgar ortalığı kasıp kavurmadan önce, lateks kütleyi gazla doldururken hissettiğin heyecan, başka hiçbir hobi dalında yoktur. Doğanın kurallarına saygı duymak ve hazırlığı sıkı tutmak başarının anahtarıdır. Gökyüzünün katmanlarını incelemek, rüzgar hızlarını kendi gözlerinle test etmek ve belki de stratosferden yeryüzünün eğrisini fotoğraflamak istiyorsan, bu rehber sana yol gösterecektir.
 
 ## Temel Bilgiler
@@ -24,7 +23,7 @@ Bir hava balonu projesine başlarken elindeki malzemelerin fiziksel sınırları
 
 Balonun gövdesine bağlanacak olan yükseklik takip cihazı, GPS modülü ve varsa kamera sistemi, toplam ağırlık sınırını asla aşmamalıdır. Fırlatma öncesi rüzgar tahmin raporlarını incelemek, akış yönünü hesaplamak ve iniş bölgesinde yerleşim yeri veya su kütlesi olup olmadığını kontrol etmek güvenli bir uçuşun temelini oluşturur. En iyi tahminleri veren haritaları ve verileri inceleyerek yola çıkmak, binbir emekle hazırladığın ekipmanı kaybetme riskini en aza indirir.
 
-Atmosferin üst katmanlarına doğru tırmanış sırasında basınç değişimleri sadece balonu etkilemekle kalmaz, aynı zamanda yük sepetindeki malzemenin mekanik bütünlüğünü de zorlar. Yükseldikçe hava sıcaklığı eksi kırk derecelere kadar düşerken, güneş ışığı doğrudan filtrelenmediği için plastik aksamlar termal şoka uğrayabilir. Bu nedenle kullanılan malzemelerin hafif olmasının yanı sıra aşırı soğuğa dayanıklı polimerlerden seçilmesi gerekir. Kablo bağlantılarında esnek yapıştırıcılar kullanmak, tırmanış anındaki titreşimlerin lehim noktalarını koparmasını engeller.
+Atmosferin üst katmanlarına doğru tırmanış sırasında basınç değişimleri sadece balonu etkilemekle kalmaz, aynı zamanda yük sepetindeki malzemenin mekanik bütünlüğünü de zorlar. Yükseldikçe hava sıcaklığı eksi kırk derecelere kadar düşerken, güneş ışığı doğrudan filtrelenmediği için plastik aksamlar termal şoka uğrayabilir. Bu nedenle kullanılan malzemelerin hafif olmasının yanı sıra aşırı soğuğa dayanıklı polimerlerden seçilmesi gerekir. Kablo bağlantılarında esnek yapıştırıcılar kullanmak, tırmanış anındaki titreşimlerin lehim noktalarını koparmasını engeller. Aynı hava işinin devamı [Hava Basıncı Nedir](/makale/hava-basinci-nedir-ve-hava-durumunu-nasil-etkiler/) rehberinde.
 
 ## Kimler İçin Uygun, Kimler İçin Değil?
 
