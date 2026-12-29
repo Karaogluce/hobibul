@@ -148,7 +148,12 @@
   "bilgi:teknoloji:3d-yazici:3d-yazici-araba",
   "bilgi:el-sanatlari:taki-yapimi:taki-yapma-aksesuarlari",
   "bilgi:yazilim-kodlama:veri-bilimi:veri-bilimi-ve-yapay-zeka-lisansustu-programlari-bogazici",
-  "bilgi:seyahat-gezi:seyahat-fotograf:seyahat-fotograf-kitabi"
+  "bilgi:seyahat-gezi:seyahat-fotograf:seyahat-fotograf-kitabi",
+  "bilgi:outdoor:kaya-tirmanis:kaya-tirmanisi-belgeseli",
+  "bilgi:muzik:keman-yayli:keman-nasil-tutulur",
+  "bilgi:koleksiyon:vintage-antika:vintage-antika-fotograflar",
+  "bilgi:spor-fitness:vucut-gelistirme:vucut-gelistirme-kursu",
+  "bilgi:yazi-edebiyat:yaratici-yazarlik:yaratici-yazarlik-atolyeleri"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -296,7 +301,12 @@
   "c66WOk-1vhM",
   "JcL5sCUnBeI",
   "zFSo6bnZJTw",
-  "0K14NTqsHbc"
+  "0K14NTqsHbc",
+  "DazNmzbwC1w",
+  "BOyvqSZ-p2A",
+  "spAkZnUleVw",
+  "rD0poLlu57M",
+  "nCk22aqZjlM"
  ],
  "atlanan": [
   {
@@ -3340,6 +3350,31 @@
    "anahtar": "bilgi:seyahat-gezi:seyahat-fotograf:seyahat-fotograf-kitabi",
    "tarih": "2026-12-29",
    "slug": "seyahat-fotograf-kitabi-nasil-hazirlanir-adim-adim-rehber"
+  },
+  {
+   "anahtar": "bilgi:outdoor:kaya-tirmanis:kaya-tirmanisi-belgeseli",
+   "tarih": "2026-12-30",
+   "slug": "kaya-tirmanisi-belgeseli-onerileri-zirveye-tasiyan-yapimlar"
+  },
+  {
+   "anahtar": "bilgi:muzik:keman-yayli:keman-nasil-tutulur",
+   "tarih": "2026-12-30",
+   "slug": "keman-nasil-tutulur-yeni-baslayanlar-icin-dogru-tutus-teknikleri"
+  },
+  {
+   "anahtar": "bilgi:koleksiyon:vintage-antika:vintage-antika-fotograflar",
+   "tarih": "2026-12-30",
+   "slug": "vintage-antika-fotograflar-nasil-toplanir-ve-saklanir"
+  },
+  {
+   "anahtar": "bilgi:spor-fitness:vucut-gelistirme:vucut-gelistirme-kursu",
+   "tarih": "2026-12-30",
+   "slug": "vucut-gelistirme-kursu-ile-guclu-bir-vucuda-nasil-sahip-olunur"
+  },
+  {
+   "anahtar": "bilgi:yazi-edebiyat:yaratici-yazarlik:yaratici-yazarlik-atolyeleri",
+   "tarih": "2026-12-30",
+   "slug": "yaratici-yazarlik-atolyeleri-ile-kaleminizi-nasil-gelistirirsiniz"
   }
  ],
  "talep": [

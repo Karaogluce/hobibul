@@ -3,7 +3,7 @@ title: "Kaya Tırmanışı Ayakkabısı Seçerken Nelere Bakılmalı?"
 slug: "kaya-tirmanisi-ayakkabisi-secerken-nelere-bakilmali"
 category: "outdoor"
 date: "2026-12-20"
-updated: "2026-12-20"
+updated: "2026-12-30"
 meta_title: "Kaya Tırmanışı Ayakkabısı Nasıl Seçilir? | Hobi Bul"
 meta_description: "Kaya tırmanışı ayakkabısı seçerken taban yapısı, kalıp sertliği ve numara uyumuna dair bilmen gereken tüm detayları bu rehberde bulabilirsin."
 excerpt: "Kaya tırmanışı ayakkabısı seçerken taban yapısı, kalıp sertliği ve numara uyumuna dair bilmen gereken tüm detayları bu rehberde bulabilirsin."
@@ -15,8 +15,7 @@ image_credit_url: "https://unsplash.com/@jonmsailer?utm_source=hobibul&utm_mediu
 subcategory: "kaya-tirmanis"
 draft: "false"
 ---
-
-Kaya tırmanışı ayakkabısı seçerken doğrudan ayak yapına, tırmandığın rotaların profiline ve tabanın sertlik ile kıvrım derecesine odaklanman gerekir. Ayak parmaklarının ucundaki kuvveti doğrudan duvara aktaran bu özel tasarım, sokakta giydiğin spor ayakkabılardan bambaşka kurallarla seçilir ve ayağı hiçbir noktada boşluk bırakmadan kavraması beklenir.
+Kaya tırmanışı ayakkabısı seçerken doğrudan ayak yapına, tırmandığın rotaların profiline ve tabanın sertlik ile kıvrım derecesine odaklanman gerekir. Ayak parmaklarının ucundaki kuvveti doğrudan duvara aktaran bu özel tasarım, sokakta giydiğin spor ayakkabılardan bambaşka kurallarla seçilir ve ayağı hiçbir noktada boşluk bırakmadan kavraması beklenir. Aynı Kaya Tırmanışı işinin devamı [Kaya Tırmanışı Belgeseli Önerileri](/makale/kaya-tirmanisi-belgeseli-onerileri-zirveye-tasiyan-yapimlar/) rehberinde.
 
 Doğru kalıbı bulmak, sadece ayaklarını küçük bir numaraya sıkıştırıp acı çekmek anlamına gelmez. Ayakkabının tabanındaki kauçuk malzemenin esnekliği, burun profilinin ne kadar aşağı kıvrık olduğu ve üst sayanın esneme payı gibi detaylar, duvarda ne kadar rahat duracağını belirler. Ayağına tam oturan bir ayakkabı, parmaklarını doğal bir kuvvet aktarma pozisyonunda tutarken gereksiz kas yorgunluğunun da önüne geçer.
 

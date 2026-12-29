@@ -3,7 +3,7 @@ title: "Vintage ve Antika Arasındaki Farklar Nelerdir? Nasıl Anlaşılır?"
 slug: "vintage-ve-antika-arasindaki-farklar-nelerdir-nasil-anlasilir"
 category: "koleksiyon"
 date: "2026-12-20"
-updated: "2026-12-20"
+updated: "2026-12-30"
 meta_title: "Vintage ve antika arasındaki farklar nelerdir? | Hobi Bul"
 meta_description: "Vintage ile antika arasındaki fark nedir, nasıl anlaşılır? Koleksiyon yaparken eski eşyaların yaşını ve değerini ayırt etmenin püf noktaları."
 excerpt: "Vintage ile antika arasındaki fark nedir, nasıl anlaşılır? Koleksiyon yaparken eski eşyaların yaşını ve değerini ayırt etmenin püf noktaları."
@@ -15,8 +15,7 @@ image_credit_url: "https://unsplash.com/@eprouzet?utm_source=hobibul&utm_medium=
 subcategory: "vintage-antika"
 draft: "false"
 ---
-
-Vintage ile antika arasındaki fark, eşyanın üretildiği döneme ve taşıdığı tarihsel niteliğe göre belirlenir; genellikle yüz yıllık sınır antika tanımını belirlerken, daha yakın geçmişe ait tasarımlar vintage kategorisinde yer alır. Evinde ya da atölyesinde eski eşyalara yer açmak isteyen biri olarak, bitpazarlarında veya eski eşya dükkanlarında karşılaştığın objelerin hangi gruba girdiğini bilmek sana hem koleksiyon yönetimi hem de bütçe planlaması açısından büyük kolaylık sağlar. [Vintage & Antika](/kategori/koleksiyon/vintage-antika/) dünyasında dolaşırken karşına çıkan terimlerin birbirinin yerine kullanılması kafanı karıştırmasın, çünkü aradaki çizgiyi belirleyen net kriterler bulunur. 
+Vintage ile antika arasındaki fark, eşyanın üretildiği döneme ve taşıdığı tarihsel niteliğe göre belirlenir; genellikle yüz yıllık sınır antika tanımını belirlerken, daha yakın geçmişe ait tasarımlar vintage kategorisinde yer alır. Evinde ya da atölyesinde eski eşyalara yer açmak isteyen biri olarak, bitpazarlarında veya eski eşya dükkanlarında karşılaştığın objelerin hangi gruba girdiğini bilmek sana hem koleksiyon yönetimi hem de bütçe planlaması açısından büyük kolaylık sağlar. [Vintage & Antika](/kategori/koleksiyon/vintage-antika/) dünyasında dolaşırken karşına çıkan terimlerin birbirinin yerine kullanılması kafanı karıştırmasın, çünkü aradaki çizgiyi belirleyen net kriterler bulunur. Aynı vintage işinin devamı [Vintage antika fotoğraflar](/makale/vintage-antika-fotograflar-nasil-toplanir-ve-saklanir/) rehberinde.
 
 ## Temel Bilgiler
 
