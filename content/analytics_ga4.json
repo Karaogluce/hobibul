@@ -1,11 +1,7 @@
 {
- "generated_at": "2026-12-30",
+ "generated_at": "2026-12-31",
  "period_days": 30,
  "visitors_daily": [
-  {
-   "date": "2026-11-30",
-   "users": 1
-  },
   {
    "date": "2026-12-04",
    "users": 1
@@ -73,12 +69,20 @@
   {
    "date": "2026-12-29",
    "users": 5
+  },
+  {
+   "date": "2026-12-30",
+   "users": 1
+  },
+  {
+   "date": "2026-12-31",
+   "users": 1
   }
  ],
  "channels": [
   {
    "name": "Organic Search",
-   "sessions": 32
+   "sessions": 33
   },
   {
    "name": "Direct",
@@ -127,6 +131,12 @@
    "views": 1
   },
   {
+   "path": "/makale/barista-kahve-aksesuarlari-ile-evde-mukemmel-kahve-deneyimi/",
+   "slug": "barista-kahve-aksesuarlari-ile-evde-mukemmel-kahve-deneyimi",
+   "title": "Barista Kahve Aksesuarları ile Evde Mükemmel Kahve Deneyimi",
+   "views": 1
+  },
+  {
    "path": "/makale/bebek-battaniye-modelleri-orgu-ve-tig-isi-fikirleri/",
    "slug": "bebek-battaniye-modelleri-orgu-ve-tig-isi-fikirleri",
    "title": "Bebek Battaniye Modelleri: Örgü ve Tığ İşi Fikirleri",
@@ -142,12 +152,6 @@
    "path": "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w50/",
    "slug": "bu-haftanin-en-cok-satan-kitaplari-2026-w50",
    "title": "Bu Haftanın En Çok Satan 3 Kitabı (7 Aralık 2026)",
-   "views": 1
-  },
-  {
-   "path": "/makale/davul-ipi-nasil-baglanir/",
-   "slug": "davul-ipi-nasil-baglanir",
-   "title": "Davul İpi Nasıl Bağlanır?",
    "views": 1
   }
  ]
