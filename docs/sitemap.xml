@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://hobibul.com.tr/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://hobibul.com.tr/rehberler/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://hobibul.com.tr/hangi-hobi/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://hobibul.com.tr/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://hobibul.com.tr/rehberler/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://hobibul.com.tr/hangi-hobi/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://hobibul.com.tr/hakkimizda/</loc><lastmod>2026-10-29</lastmod></url>
   <url><loc>https://hobibul.com.tr/yazar/hobi-bul-editor/</loc><lastmod>2026-10-29</lastmod></url>
   <url><loc>https://hobibul.com.tr/iletisim/</loc><lastmod>2026-10-29</lastmod></url>
@@ -52,15 +52,15 @@
   <url><loc>https://hobibul.com.tr/kategori/spor-fitness/vucut-gelistirme/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://hobibul.com.tr/kategori/spor-fitness/dovus-sporlari/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://hobibul.com.tr/kategori/spor-fitness/raket-sporlari/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://hobibul.com.tr/kategori/sanat/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://hobibul.com.tr/kategori/sanat/fotografcilik/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://hobibul.com.tr/kategori/sanat/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://hobibul.com.tr/kategori/sanat/fotografcilik/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://hobibul.com.tr/kategori/sanat/kaligrafi-cizim/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://hobibul.com.tr/kategori/sanat/seramik-comlek/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://hobibul.com.tr/kategori/sanat/dikis-nakis/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://hobibul.com.tr/kategori/sanat/heykel/</loc></url>
-  <url><loc>https://hobibul.com.tr/kategori/yemek-mutfak/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://hobibul.com.tr/kategori/yemek-mutfak/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://hobibul.com.tr/kategori/yemek-mutfak/yemek-pisirme/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://hobibul.com.tr/kategori/yemek-mutfak/kahve/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://hobibul.com.tr/kategori/yemek-mutfak/kahve/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://hobibul.com.tr/kategori/yemek-mutfak/ekmek-pasta/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://hobibul.com.tr/kategori/yemek-mutfak/mangal-bbq/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://hobibul.com.tr/kategori/bahce-bitki/</loc><lastmod>2026-12-29</lastmod></url>
@@ -68,8 +68,8 @@
   <url><loc>https://hobibul.com.tr/kategori/bahce-bitki/ev-bitkileri/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://hobibul.com.tr/kategori/bahce-bitki/bonsai/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://hobibul.com.tr/kategori/bahce-bitki/teraryum/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://hobibul.com.tr/kategori/evcil-hayvan/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://hobibul.com.tr/kategori/evcil-hayvan/kopek-bakimi/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://hobibul.com.tr/kategori/evcil-hayvan/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://hobibul.com.tr/kategori/evcil-hayvan/kopek-bakimi/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://hobibul.com.tr/kategori/evcil-hayvan/kedi-bakimi/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://hobibul.com.tr/kategori/evcil-hayvan/akvaryum/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://hobibul.com.tr/kategori/evcil-hayvan/kus-bakimi/</loc><lastmod>2026-12-25</lastmod></url>
@@ -108,6 +108,7 @@
   <url><loc>https://hobibul.com.tr/makale/amigurumi-baslangic-seti/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://hobibul.com.tr/makale/balikcilik-atis-eldiveni-secimi-atislarda-performansi-artirin/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://hobibul.com.tr/makale/balikcilik-av-yasagi/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://hobibul.com.tr/makale/barista-kahve-aksesuarlari-ile-evde-mukemmel-kahve-deneyimi/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://hobibul.com.tr/makale/bebek-battaniye-modelleri-orgu-ve-tig-isi-fikirleri/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://hobibul.com.tr/makale/bisiklet-nasil-ogrenilir-adim-adim-kolay-ogrenme-rehberi/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://hobibul.com.tr/makale/bisiklet-pedali-nasil-sokulur/</loc><lastmod>2026-12-27</lastmod></url>
@@ -187,8 +188,9 @@
   <url><loc>https://hobibul.com.tr/makale/evde-kus-bakimi-mutlu-ve-saglikli-bir-dost-icin-ipuclari/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://hobibul.com.tr/makale/evde-pizza-firini-g3-ferrari-delizia-ile-baslangic/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://hobibul.com.tr/makale/evde-yapilacak-hobiler/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://hobibul.com.tr/makale/fotograf-makinesi-secimi-canon-eos-r100-ile-baslangic/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://hobibul.com.tr/makale/fotografcilikta-altin-oran-nasil-uygulanir-kompozisyon-rehberi/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://hobibul.com.tr/makale/fotograf-makinesi-secimi-canon-eos-r100-ile-baslangic/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://hobibul.com.tr/makale/fotografcilik-bolumu-siralamasi-hangi-universiteyi-secmelisin/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://hobibul.com.tr/makale/fotografcilikta-altin-oran-nasil-uygulanir-kompozisyon-rehberi/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://hobibul.com.tr/makale/gitar-ekipmani-alirken-yapilan-7-hata-ve-nasil-kacinilir/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://hobibul.com.tr/makale/gitar-hakkinda-sik-sorulan-sorular-cevaplariyla-kisa-rehber/</loc><lastmod>2026-11-06</lastmod></url>
   <url><loc>https://hobibul.com.tr/makale/gitar-nasil-calinir/</loc><lastmod>2026-12-22</lastmod></url>
@@ -220,9 +222,10 @@
   <url><loc>https://hobibul.com.tr/makale/kimya-deney-baslangic-seti-ilk-alinacaklar-2026/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://hobibul.com.tr/makale/kimya-deney-defteri-nasil-tutulur-bilimsel-not-alma-rehberi/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://hobibul.com.tr/makale/klavye-ile-piyano-farki-muzige-hangisiyle-baslamalisin/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://hobibul.com.tr/makale/kopek-bakimi-aylik-masrafi-ne-kadar-butce-rehberi/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://hobibul.com.tr/makale/kopek-bakimi-baslangic-seti-ilk-alinacaklar-2026/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://hobibul.com.tr/makale/kopek-yuruyus-ve-egitim-seti/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://hobibul.com.tr/makale/kopek-agiz-bakimi-nasil-yapilir-dis-sagligi-rehberi/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://hobibul.com.tr/makale/kopek-bakimi-aylik-masrafi-ne-kadar-butce-rehberi/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://hobibul.com.tr/makale/kopek-bakimi-baslangic-seti-ilk-alinacaklar-2026/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://hobibul.com.tr/makale/kopek-yuruyus-ve-egitim-seti/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://hobibul.com.tr/makale/kosu-ayakkabisi-secimi-yeni-baslayanlar-icin/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://hobibul.com.tr/makale/kus-konmaz-cicegi-bakimi/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://hobibul.com.tr/makale/lego-model-ai/</loc><lastmod>2026-12-25</lastmod></url>

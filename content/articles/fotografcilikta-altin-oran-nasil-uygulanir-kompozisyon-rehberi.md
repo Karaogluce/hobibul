@@ -3,7 +3,7 @@ title: "Fotoğrafçılıkta Altın Oran Nasıl Uygulanır? Kompozisyon Rehberi"
 slug: "fotografcilikta-altin-oran-nasil-uygulanir-kompozisyon-rehberi"
 category: "sanat"
 date: "2026-12-21"
-updated: "2026-12-21"
+updated: "2026-12-31"
 meta_title: "Fotoğrafçılıkta Altın Oran Rehberi | Hobi Bul"
 meta_description: "Fotoğrafçılıkta altın oran kurallarını ve kompozisyon geliştirme yöntemlerini öğrenerek karelerinizi çok daha dengeli ve etkileyici hale getirin."
 excerpt: "Fotoğrafçılıkta altın oran kurallarını ve kompozisyon geliştirme yöntemlerini öğrenerek karelerinizi çok daha dengeli ve etkileyici hale getirin."
@@ -15,8 +15,7 @@ image_credit_url: "https://unsplash.com/@rajucreddy?utm_source=hobibul&utm_mediu
 subcategory: "fotografcilik"
 draft: "false"
 ---
-
-Fotoğrafçılıkta altın oran kuralı, vizörden baktığın sahneyi rastgele bir kareye sıkıştırmak yerine insan gözünün doğası gereği takip ettiği denge hatlarını yakalamanı sağlar. Deklanşöre basmadan önce çerçeveyi dikey ve yatay çizgilerle dokuz eşit parçaya bölen hayali bir ızgara düşünebilirsen, ana öznenin nerede durması gerektiğine anında karar verebilirsin. Bu teknik, eski ressamların ve mimarların kullandığı estetik oranların kameralara uyarlanmış halidir; böylece bakan kişinin gözü doğrudan odak noktasına yönelir. Çoğu zaman yeni başlayanlar özneyi tam ortaya yerleştirme eğilimindedir ancak bu yaklaşım karenin derinliğini öldürebilir. Bunun yerine konuyu bu kılavuz çizgilerinin kesişim noktalarına yerleştirdiğinde sahnede anında bir hareket ve akıcılık oluşur. Fotoğrafçılık alanında ilerlemek istiyorsan bu temel görsel dili erken aşamada içselleştirmen gerekir.
+Fotoğrafçılıkta altın oran kuralı, vizörden baktığın sahneyi rastgele bir kareye sıkıştırmak yerine insan gözünün doğası gereği takip ettiği denge hatlarını yakalamanı sağlar. Deklanşöre basmadan önce çerçeveyi dikey ve yatay çizgilerle dokuz eşit parçaya bölen hayali bir ızgara düşünebilirsen, ana öznenin nerede durması gerektiğine anında karar verebilirsin. Bu teknik, eski ressamların ve mimarların kullandığı estetik oranların kameralara uyarlanmış halidir; böylece bakan kişinin gözü doğrudan odak noktasına yönelir. Çoğu zaman yeni başlayanlar özneyi tam ortaya yerleştirme eğilimindedir ancak bu yaklaşım karenin derinliğini öldürebilir. Bunun yerine konuyu bu kılavuz çizgilerinin kesişim noktalarına yerleştirdiğinde sahnede anında bir hareket ve akıcılık oluşur. Fotoğrafçılık alanında ilerlemek istiyorsan bu temel görsel dili erken aşamada içselleştirmen gerekir. Aynı fotoğrafçılık işinin devamı [fotoğrafçılık bölümü sıralama](/makale/fotografcilik-bolumu-siralamasi-hangi-universiteyi-secmelisin/) rehberinde.
 
 ## Kompozisyonda Kılavuz Çizgileri Kullanmak
 

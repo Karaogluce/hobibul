@@ -154,7 +154,10 @@
   "bilgi:koleksiyon:vintage-antika:vintage-antika-fotograflar",
   "bilgi:spor-fitness:vucut-gelistirme:vucut-gelistirme-kursu",
   "bilgi:yazi-edebiyat:yaratici-yazarlik:yaratici-yazarlik-atolyeleri",
-  "bilgi:bilim-astronomi:meteoroloji:meteoroloji-hava-basinci"
+  "bilgi:bilim-astronomi:meteoroloji:meteoroloji-hava-basinci",
+  "bilgi:sanat:fotografcilik:fotografcilik-bolumu-siralama",
+  "bilgi:evcil-hayvan:kopek-bakimi:kopek-agiz-bakimi",
+  "bilgi:yemek-mutfak:kahve:barista-kahve-aksesuarlari"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -308,7 +311,10 @@
   "spAkZnUleVw",
   "rD0poLlu57M",
   "nCk22aqZjlM",
-  "AtxeOe04PQ8"
+  "AtxeOe04PQ8",
+  "hiX-VBSVMi0",
+  "LW1o5TJpdC4",
+  "K2PgknHWDDQ"
  ],
  "atlanan": [
   {
@@ -2620,6 +2626,16 @@
    "anahtar": "bilgi:seyahat-gezi:seyahat-fotograf:seyahat-fotograf-makinesi",
    "neden": "yapay kalıplar: vazgeçilmez, sınırlarını zorla",
    "tarih": "2026-12-29"
+  },
+  {
+   "anahtar": "bilgi:sanat:fotografcilik:fotografcilik-bolumu-dersleri",
+   "neden": "aynı kelimeyle başlayan cümle çok",
+   "tarih": "2026-12-31"
+  },
+  {
+   "anahtar": "bilgi:el-sanatlari:resim-boyama:resim-boyama-araba",
+   "neden": "kısa (714 kelime, güvenlik tabanı 800)",
+   "tarih": "2026-12-31"
   }
  ],
  "makaleler": [
@@ -3382,6 +3398,21 @@
    "anahtar": "bilgi:bilim-astronomi:meteoroloji:meteoroloji-hava-basinci",
    "tarih": "2026-12-30",
    "slug": "hava-basinci-nedir-ve-hava-durumunu-nasil-etkiler"
+  },
+  {
+   "anahtar": "bilgi:sanat:fotografcilik:fotografcilik-bolumu-siralama",
+   "tarih": "2026-12-31",
+   "slug": "fotografcilik-bolumu-siralamasi-hangi-universiteyi-secmelisin"
+  },
+  {
+   "anahtar": "bilgi:evcil-hayvan:kopek-bakimi:kopek-agiz-bakimi",
+   "tarih": "2026-12-31",
+   "slug": "kopek-agiz-bakimi-nasil-yapilir-dis-sagligi-rehberi"
+  },
+  {
+   "anahtar": "bilgi:yemek-mutfak:kahve:barista-kahve-aksesuarlari",
+   "tarih": "2026-12-31",
+   "slug": "barista-kahve-aksesuarlari-ile-evde-mukemmel-kahve-deneyimi"
   }
  ],
  "talep": [
