@@ -1,11 +1,11 @@
 {
  "tanim": "govde_gelen, başka bir makalenin gövdesinden gelen benzersiz iç linktir. Üst menü, altbilgi ve ekmek kırıntısı bu sayıda yoktur. yetim: yayındaki makale ya da içinde makalesi olan kategori sayfası, govde_gelen 0 veya 1 ise. Makalesi olmayan kategori sayfası menüden ulaşılır; alakasız gövde linki eklenmez ve makalesiz listesindedir. toplam_gelen, üretilmiş HTML içindeki diğer sayfalardan gelen benzersiz linktir. tik, ana sayfadan tıklama derinliğidir. gsc_oncelik, analytics_gsc.json içinde ortalama pozisyonu 8-20 olan sorguya denk sayfadır; dosya yoksa veya ok değilse boş kalır.",
  "ozet": {
-  "makale": 209,
+  "makale": 215,
   "kategori": 82,
-  "yetim_makale": 113,
+  "yetim_makale": 114,
   "yetim_kategori": 35,
-  "yetim": 148,
+  "yetim": 149,
   "makalesiz_kategori": 1,
   "sitemap_linksiz": [],
   "uc_tik_disi": [],
@@ -46,18 +46,6 @@
    "alt_kategori": "ahsap-isleri",
    "govde_gelen": 0,
    "toplam_gelen": 9,
-   "tik": 2,
-   "gsc_oncelik": false,
-   "govde_kaynaklar": []
-  },
-  {
-   "yol": "/kategori/koleksiyon/pul-para/",
-   "tur": "kategori",
-   "baslik": "Pul & Para",
-   "kategori": "koleksiyon",
-   "alt_kategori": "pul-para",
-   "govde_gelen": 0,
-   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -141,7 +129,7 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 303,
+   "toplam_gelen": 309,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -165,7 +153,7 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "vlog",
    "govde_gelen": 0,
-   "toplam_gelen": 5,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -201,7 +189,7 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 303,
+   "toplam_gelen": 309,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -225,7 +213,7 @@
    "kategori": "evcil-hayvan",
    "alt_kategori": "akvaryum",
    "govde_gelen": 0,
-   "toplam_gelen": 8,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -249,7 +237,7 @@
    "kategori": "yemek-mutfak",
    "alt_kategori": "kahve",
    "govde_gelen": 0,
-   "toplam_gelen": 303,
+   "toplam_gelen": 16,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -333,7 +321,7 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
    "govde_gelen": 0,
-   "toplam_gelen": 14,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -585,7 +573,7 @@
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 0,
-   "toplam_gelen": 18,
+   "toplam_gelen": 15,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -957,7 +945,7 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "vlog",
    "govde_gelen": 0,
-   "toplam_gelen": 3,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -1026,6 +1014,20 @@
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/evde-kus-bakimi-mutlu-ve-saglikli-bir-dost-icin-ipuclari/"
+   ]
+  },
+  {
+   "yol": "/kategori/koleksiyon/pul-para/",
+   "tur": "kategori",
+   "baslik": "Pul & Para",
+   "kategori": "koleksiyon",
+   "alt_kategori": "pul-para",
+   "govde_gelen": 1,
+   "toplam_gelen": 8,
+   "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/para-pul-koleksiyonu-nasil-yapilir-baslangic-rehberi/"
    ]
   },
   {
@@ -1161,7 +1163,7 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "yazarlik",
    "govde_gelen": 1,
-   "toplam_gelen": 5,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1259,7 +1261,7 @@
    "kategori": "evcil-hayvan",
    "alt_kategori": "akvaryum",
    "govde_gelen": 1,
-   "toplam_gelen": 8,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1287,7 +1289,7 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 1,
-   "toplam_gelen": 303,
+   "toplam_gelen": 23,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1301,7 +1303,7 @@
    "kategori": "outdoor",
    "alt_kategori": "balikcilik",
    "govde_gelen": 1,
-   "toplam_gelen": 11,
+   "toplam_gelen": 6,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1329,7 +1331,7 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "blog-yazarligi",
    "govde_gelen": 1,
-   "toplam_gelen": 8,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1609,7 +1611,7 @@
    "kategori": "outdoor",
    "alt_kategori": "kampcilik",
    "govde_gelen": 1,
-   "toplam_gelen": 5,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1623,7 +1625,7 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "karavan",
    "govde_gelen": 1,
-   "toplam_gelen": 10,
+   "toplam_gelen": 9,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1679,7 +1681,7 @@
    "kategori": "muzik",
    "alt_kategori": "klavye-piyano",
    "govde_gelen": 1,
-   "toplam_gelen": 303,
+   "toplam_gelen": 9,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1791,7 +1793,7 @@
    "kategori": "teknoloji",
    "alt_kategori": "raspberry-pi-elektronik",
    "govde_gelen": 1,
-   "toplam_gelen": 7,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1805,7 +1807,7 @@
    "kategori": "teknoloji",
    "alt_kategori": "raspberry-pi-elektronik",
    "govde_gelen": 1,
-   "toplam_gelen": 6,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1890,10 +1892,24 @@
    "alt_kategori": "vintage-antika",
    "govde_gelen": 1,
    "toplam_gelen": 10,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/vintage-ve-antika-arasindaki-farklar-nelerdir-nasil-anlasilir/"
+   ]
+  },
+  {
+   "yol": "/makale/vlog-cekimi-icin-kamera-secimi-en-iyi-modeller-nasil-bulunur/",
+   "tur": "makale",
+   "baslik": "Vlog Çekimi İçin Kamera Seçimi: En İyi Modeller Nasıl Bulunur?",
+   "kategori": "seyahat-gezi",
+   "alt_kategori": "vlog",
+   "govde_gelen": 1,
+   "toplam_gelen": 309,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/vlog-kamerasi-nasil-kullanilir-baslangic-rehberi-ve-ipuclari/"
    ]
   },
   {
@@ -1917,7 +1933,7 @@
    "kategori": "spor-fitness",
    "alt_kategori": "yuzme",
    "govde_gelen": 1,
-   "toplam_gelen": 4,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2002,9 +2018,9 @@
    "kategori": "teknoloji",
    "alt_kategori": "3d-yazici",
    "govde_gelen": 2,
-   "icerik_gelen": 17,
-   "toplam_gelen": 17,
-   "tik": 1,
+   "icerik_gelen": 13,
+   "toplam_gelen": 13,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/3d-yazici-alirken-nelere-bakmali-ender-3-v3-vs-bambu-lab-a1-mini/",
@@ -2069,6 +2085,23 @@
    "makale_sayisi": null
   },
   {
+   "yol": "/makale/akvaryum-balik-adam/",
+   "tur": "makale",
+   "baslik": "Akvaryum Balık Adam",
+   "kategori": "evcil-hayvan",
+   "alt_kategori": "akvaryum",
+   "govde_gelen": 2,
+   "icerik_gelen": 15,
+   "toplam_gelen": 309,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/akvaryum-balik-agi-nasil-secilir-dogru-model-secimi/",
+    "/makale/akvaryum-ekipmani-secimi-tank-filtre-isitici/"
+   ],
+   "makale_sayisi": null
+  },
+  {
    "yol": "/makale/akvaryum-balik-agi-nasil-secilir-dogru-model-secimi/",
    "tur": "makale",
    "baslik": "Akvaryum Balık Ağı Nasıl Seçilir? Doğru Model Seçimi",
@@ -2077,7 +2110,7 @@
    "govde_gelen": 3,
    "icerik_gelen": 9,
    "toplam_gelen": 9,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/akvaryum-ekipmani-secimi-tank-filtre-isitici/",
@@ -2093,8 +2126,8 @@
    "kategori": "evcil-hayvan",
    "alt_kategori": "akvaryum",
    "govde_gelen": 1,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2109,8 +2142,8 @@
    "kategori": "evcil-hayvan",
    "alt_kategori": "akvaryum",
    "govde_gelen": 0,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2178,7 +2211,7 @@
    "alt_kategori": "resim-boyama",
    "govde_gelen": 1,
    "icerik_gelen": 23,
-   "toplam_gelen": 303,
+   "toplam_gelen": 23,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2193,8 +2226,8 @@
    "kategori": "outdoor",
    "alt_kategori": "balikcilik",
    "govde_gelen": 1,
-   "icerik_gelen": 11,
-   "toplam_gelen": 11,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2224,7 +2257,7 @@
    "alt_kategori": "kahve",
    "govde_gelen": 0,
    "icerik_gelen": 16,
-   "toplam_gelen": 303,
+   "toplam_gelen": 16,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2255,8 +2288,8 @@
    "kategori": "outdoor",
    "alt_kategori": "bisiklet",
    "govde_gelen": 2,
-   "icerik_gelen": 15,
-   "toplam_gelen": 15,
+   "icerik_gelen": 13,
+   "toplam_gelen": 13,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2302,8 +2335,8 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "blog-yazarligi",
    "govde_gelen": 1,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2466,8 +2499,8 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
    "govde_gelen": 0,
-   "icerik_gelen": 14,
-   "toplam_gelen": 14,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -3063,8 +3096,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "masaustu-oyun",
    "govde_gelen": 0,
-   "icerik_gelen": 18,
-   "toplam_gelen": 18,
+   "icerik_gelen": 15,
+   "toplam_gelen": 15,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -3189,8 +3222,8 @@
    "kategori": "evcil-hayvan",
    "alt_kategori": "akvaryum",
    "govde_gelen": 2,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3238,8 +3271,8 @@
    "kategori": "outdoor",
    "alt_kategori": "kampcilik",
    "govde_gelen": 2,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3300,8 +3333,8 @@
    "kategori": "teknoloji",
    "alt_kategori": "raspberry-pi-elektronik",
    "govde_gelen": 2,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3522,7 +3555,7 @@
    "alt_kategori": "fotografcilik",
    "govde_gelen": 2,
    "icerik_gelen": 13,
-   "toplam_gelen": 303,
+   "toplam_gelen": 13,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3782,8 +3815,8 @@
    "kategori": "outdoor",
    "alt_kategori": "kampcilik",
    "govde_gelen": 3,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3794,14 +3827,31 @@
    "makale_sayisi": null
   },
   {
+   "yol": "/makale/kampcilik-hakkinda-bilmeniz-gerekenler-ve-temel-ipuclari/",
+   "tur": "makale",
+   "baslik": "Kampçılık Hakkında Bilmeniz Gerekenler ve Temel İpuçları",
+   "kategori": "outdoor",
+   "alt_kategori": "kampcilik",
+   "govde_gelen": 2,
+   "icerik_gelen": 14,
+   "toplam_gelen": 309,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/en-iyi-kamp-cadiri-secimi-2026-2-ve-4-kisilik-karsilastirma/",
+    "/makale/kampcilik-baslangic-rehberi/"
+   ],
+   "makale_sayisi": null
+  },
+  {
    "yol": "/makale/kampcilik-spor-mu-kamp-yapmanin-fiziksel-ve-zihinsel-faydalari/",
    "tur": "makale",
    "baslik": "Kampçılık Spor mu? Kamp Yapmanın Fiziksel ve Zihinsel Faydaları",
    "kategori": "outdoor",
    "alt_kategori": "kampcilik",
    "govde_gelen": 1,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3816,8 +3866,8 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "karavan",
    "govde_gelen": 1,
-   "icerik_gelen": 10,
-   "toplam_gelen": 10,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3862,8 +3912,8 @@
    "kategori": "koleksiyon",
    "alt_kategori": "kart-oyunlari",
    "govde_gelen": 3,
-   "icerik_gelen": 9,
-   "toplam_gelen": 9,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3896,9 +3946,9 @@
    "kategori": "outdoor",
    "alt_kategori": "kaya-tirmanis",
    "govde_gelen": 2,
-   "icerik_gelen": 13,
-   "toplam_gelen": 13,
-   "tik": 1,
+   "icerik_gelen": 10,
+   "toplam_gelen": 10,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/kampcilik-baslangic-rehberi/",
@@ -3948,8 +3998,8 @@
    "kategori": "evcil-hayvan",
    "alt_kategori": "kedi-bakimi",
    "govde_gelen": 2,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4066,7 +4116,7 @@
    "alt_kategori": "klavye-piyano",
    "govde_gelen": 1,
    "icerik_gelen": 9,
-   "toplam_gelen": 303,
+   "toplam_gelen": 9,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4081,9 +4131,9 @@
    "kategori": "evcil-hayvan",
    "alt_kategori": "kopek-bakimi",
    "govde_gelen": 3,
-   "icerik_gelen": 12,
-   "toplam_gelen": 303,
-   "tik": 1,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/kopek-bakimi-aylik-masrafi-ne-kadar-butce-rehberi/",
@@ -4381,8 +4431,8 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "okuma",
    "govde_gelen": 3,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4471,14 +4521,32 @@
    "makale_sayisi": null
   },
   {
+   "yol": "/makale/para-pul-koleksiyonu-nasil-yapilir-baslangic-rehberi/",
+   "tur": "makale",
+   "baslik": "Para pul koleksiyonu nasıl yapılır? Başlangıç rehberi",
+   "kategori": "koleksiyon",
+   "alt_kategori": "pul-para",
+   "govde_gelen": 3,
+   "icerik_gelen": 12,
+   "toplam_gelen": 309,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/kart-oyunlari-alisveris-rehberi-koleksiyon-icin-en-dogru-secimler/",
+    "/makale/lego-model-ai/",
+    "/makale/pul-koleksiyonu-kac-para-eder/"
+   ],
+   "makale_sayisi": null
+  },
+  {
    "yol": "/makale/pul-koleksiyonu-kac-para-eder/",
    "tur": "makale",
    "baslik": "Pul Koleksiyonu Kaç Para Eder",
    "kategori": "koleksiyon",
    "alt_kategori": "pul-para",
    "govde_gelen": 2,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4597,12 +4665,30 @@
    "kategori": "teknoloji",
    "alt_kategori": "raspberry-pi-elektronik",
    "govde_gelen": 1,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/raspberry-pi-5-baslangic-kiti/"
+   ],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/raspberry-pi-elektronik-rehberi-projeler-icin-temel-bilgiler/",
+   "tur": "makale",
+   "baslik": "Raspberry Pi Elektronik Rehberi: Projeler İçin Temel Bilgiler",
+   "kategori": "teknoloji",
+   "alt_kategori": "raspberry-pi-elektronik",
+   "govde_gelen": 3,
+   "icerik_gelen": 23,
+   "toplam_gelen": 309,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/en-iyi-raspberry-pi-elektronik-ekipmanlari-2026-alim-rehberi/",
+    "/makale/raspberry-pi-5-baslangic-kiti/",
+    "/makale/raspberry-pi-elektronik-seti-ile-neler-yapabilirsiniz/"
    ],
    "makale_sayisi": null
   },
@@ -4613,8 +4699,8 @@
    "kategori": "teknoloji",
    "alt_kategori": "raspberry-pi-elektronik",
    "govde_gelen": 2,
-   "icerik_gelen": 13,
-   "toplam_gelen": 13,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4630,8 +4716,8 @@
    "kategori": "teknoloji",
    "alt_kategori": "raspberry-pi-elektronik",
    "govde_gelen": 1,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 4,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4660,8 +4746,8 @@
    "kategori": "teknoloji",
    "alt_kategori": "robotik",
    "govde_gelen": 2,
-   "icerik_gelen": 13,
-   "toplam_gelen": 13,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4725,7 +4811,7 @@
    "govde_gelen": 3,
    "icerik_gelen": 10,
    "toplam_gelen": 10,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/karavan-nasil-baglanir-adim-adim-guvenli-cekici-montaji/",
@@ -4807,8 +4893,8 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "backpacking",
    "govde_gelen": 3,
-   "icerik_gelen": 9,
-   "toplam_gelen": 9,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5033,7 +5119,7 @@
    "govde_gelen": 1,
    "icerik_gelen": 10,
    "toplam_gelen": 10,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/vintage-ve-antika-arasindaki-farklar-nelerdir-nasil-anlasilir/"
@@ -5055,14 +5141,30 @@
    "makale_sayisi": null
   },
   {
+   "yol": "/makale/vlog-cekimi-icin-kamera-secimi-en-iyi-modeller-nasil-bulunur/",
+   "tur": "makale",
+   "baslik": "Vlog Çekimi İçin Kamera Seçimi: En İyi Modeller Nasıl Bulunur?",
+   "kategori": "seyahat-gezi",
+   "alt_kategori": "vlog",
+   "govde_gelen": 1,
+   "icerik_gelen": 11,
+   "toplam_gelen": 309,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/vlog-kamerasi-nasil-kullanilir-baslangic-rehberi-ve-ipuclari/"
+   ],
+   "makale_sayisi": null
+  },
+  {
    "yol": "/makale/vlog-kamerasi-nasil-kullanilir-baslangic-rehberi-ve-ipuclari/",
    "tur": "makale",
    "baslik": "Vlog Kamerası Nasıl Kullanılır? Başlangıç Rehberi ve İpuçları",
    "kategori": "seyahat-gezi",
    "alt_kategori": "vlog",
    "govde_gelen": 0,
-   "icerik_gelen": 3,
-   "toplam_gelen": 3,
+   "icerik_gelen": 4,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -5111,7 +5213,7 @@
    "alt_kategori": "web-gelistirme",
    "govde_gelen": 2,
    "icerik_gelen": 11,
-   "toplam_gelen": 303,
+   "toplam_gelen": 11,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5145,7 +5247,7 @@
    "govde_gelen": 2,
    "icerik_gelen": 8,
    "toplam_gelen": 8,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/yaratici-yazarlik-atolyesi-ile-kendi-hikayeni-yazmaya-basla/",
@@ -5167,6 +5269,24 @@
    "govde_kaynaklar": [
     "/makale/blog-yazarligi-egitimi-nereden-ve-nasil-baslamalisin/",
     "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w52/"
+   ],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/yazarlik-atolyesi-ismek-ile-kaleminizi-nasil-gelistirirsiniz/",
+   "tur": "makale",
+   "baslik": "Yazarlık Atölyesi İsmek ile Kaleminizi Nasıl Geliştirirsiniz?",
+   "kategori": "yazi-edebiyat",
+   "alt_kategori": "yazarlik",
+   "govde_gelen": 3,
+   "icerik_gelen": 10,
+   "toplam_gelen": 309,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/yaratici-yazarlik-atolyeleri-ile-kaleminizi-nasil-gelistirirsiniz/",
+    "/makale/yaratici-yazarlik-atolyesi-ile-kendi-hikayeni-yazmaya-basla/",
+    "/makale/yazarlik-atolyesi-ucretsiz-kendini-gelistirmenin-yollari/"
    ],
    "makale_sayisi": null
   },
@@ -5332,8 +5452,8 @@
    "kategori": "spor-fitness",
    "alt_kategori": "yuzme",
    "govde_gelen": 1,
-   "icerik_gelen": 4,
-   "toplam_gelen": 4,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5362,15 +5482,15 @@
    "kategori": "outdoor",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 12,
-   "toplam_gelen": 303,
+   "icerik_gelen": 13,
+   "toplam_gelen": 309,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/en-iyi-kamp-cadiri-secimi-2026-2-ve-4-kisilik-karsilastirma/",
     "/makale/kampcilik-baslangic-rehberi/"
    ],
-   "makale_sayisi": 10
+   "makale_sayisi": 11
   },
   {
    "yol": "/kategori/outdoor/kampcilik/",
@@ -5378,16 +5498,17 @@
    "baslik": "Kampçılık",
    "kategori": "outdoor",
    "alt_kategori": "kampcilik",
-   "govde_gelen": 2,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "govde_gelen": 3,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/en-iyi-kamp-cadiri-secimi-2026-2-ve-4-kisilik-karsilastirma/",
-    "/makale/kampcilik-baslangic-rehberi/"
+    "/makale/kampcilik-baslangic-rehberi/",
+    "/makale/kampcilik-hakkinda-bilmeniz-gerekenler-ve-temel-ipuclari/"
    ],
-   "makale_sayisi": 3
+   "makale_sayisi": 4
   },
   {
    "yol": "/kategori/outdoor/dagcilik-trekking/",
@@ -5455,7 +5576,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 27,
-   "toplam_gelen": 303,
+   "toplam_gelen": 309,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5597,7 +5718,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 26,
-   "toplam_gelen": 303,
+   "toplam_gelen": 309,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5690,8 +5811,8 @@
    "kategori": "teknoloji",
    "alt_kategori": "",
    "govde_gelen": 3,
-   "icerik_gelen": 21,
-   "toplam_gelen": 303,
+   "icerik_gelen": 22,
+   "toplam_gelen": 309,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5699,7 +5820,7 @@
     "/makale/oyuncu-mouse-ve-klavye-seti-redragon-ve-logitech/",
     "/makale/raspberry-pi-5-baslangic-kiti/"
    ],
-   "makale_sayisi": 19
+   "makale_sayisi": 20
   },
   {
    "yol": "/kategori/teknoloji/raspberry-pi-elektronik/",
@@ -5707,16 +5828,17 @@
    "baslik": "Raspberry Pi & Elektronik",
    "kategori": "teknoloji",
    "alt_kategori": "raspberry-pi-elektronik",
-   "govde_gelen": 2,
-   "icerik_gelen": 10,
-   "toplam_gelen": 10,
+   "govde_gelen": 3,
+   "icerik_gelen": 11,
+   "toplam_gelen": 11,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/en-iyi-raspberry-pi-elektronik-ekipmanlari-2026-alim-rehberi/",
-    "/makale/raspberry-pi-5-baslangic-kiti/"
+    "/makale/raspberry-pi-5-baslangic-kiti/",
+    "/makale/raspberry-pi-elektronik-rehberi-projeler-icin-temel-bilgiler/"
    ],
-   "makale_sayisi": 5
+   "makale_sayisi": 6
   },
   {
    "yol": "/kategori/teknoloji/3d-yazici/",
@@ -5794,15 +5916,15 @@
    "kategori": "koleksiyon",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 28,
-   "toplam_gelen": 303,
+   "icerik_gelen": 29,
+   "toplam_gelen": 309,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/aile-kutu-oyunlari/",
     "/makale/en-iyi-kutu-oyunlari-2026/"
    ],
-   "makale_sayisi": 26
+   "makale_sayisi": 27
   },
   {
    "yol": "/kategori/koleksiyon/pul-para/",
@@ -5810,13 +5932,15 @@
    "baslik": "Pul & Para",
    "kategori": "koleksiyon",
    "alt_kategori": "pul-para",
-   "govde_gelen": 0,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "govde_gelen": 1,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
-   "govde_kaynaklar": [],
-   "makale_sayisi": 1
+   "govde_kaynaklar": [
+    "/makale/para-pul-koleksiyonu-nasil-yapilir-baslangic-rehberi/"
+   ],
+   "makale_sayisi": 2
   },
   {
    "yol": "/kategori/koleksiyon/lego-model/",
@@ -5913,7 +6037,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 16,
-   "toplam_gelen": 303,
+   "toplam_gelen": 309,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -6039,7 +6163,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 12,
-   "toplam_gelen": 303,
+   "toplam_gelen": 309,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -6137,7 +6261,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 15,
-   "toplam_gelen": 303,
+   "toplam_gelen": 309,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -6221,7 +6345,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 19,
-   "toplam_gelen": 303,
+   "toplam_gelen": 309,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -6303,8 +6427,8 @@
    "kategori": "evcil-hayvan",
    "alt_kategori": "",
    "govde_gelen": 3,
-   "icerik_gelen": 17,
-   "toplam_gelen": 303,
+   "icerik_gelen": 18,
+   "toplam_gelen": 309,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -6312,7 +6436,7 @@
     "/makale/kedi-bakim-seti-tirmalama-firca-ve-oyuncak/",
     "/makale/kopek-yuruyus-ve-egitim-seti/"
    ],
-   "makale_sayisi": 15
+   "makale_sayisi": 16
   },
   {
    "yol": "/kategori/evcil-hayvan/kopek-bakimi/",
@@ -6355,15 +6479,15 @@
    "kategori": "evcil-hayvan",
    "alt_kategori": "akvaryum",
    "govde_gelen": 2,
-   "icerik_gelen": 10,
-   "toplam_gelen": 10,
+   "icerik_gelen": 11,
+   "toplam_gelen": 11,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/akvaryum-ekipmani-secimi-tank-filtre-isitici/",
     "/makale/akvaryum-kurulumu-baslangic-seti/"
    ],
-   "makale_sayisi": 6
+   "makale_sayisi": 7
   },
   {
    "yol": "/kategori/evcil-hayvan/kus-bakimi/",
@@ -6389,7 +6513,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 11,
-   "toplam_gelen": 303,
+   "toplam_gelen": 309,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -6470,12 +6594,12 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "icerik_gelen": 9,
-   "toplam_gelen": 303,
+   "icerik_gelen": 10,
+   "toplam_gelen": 309,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
-   "makale_sayisi": 7
+   "makale_sayisi": 8
   },
   {
    "yol": "/kategori/seyahat-gezi/backpacking/",
@@ -6530,12 +6654,12 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "vlog",
    "govde_gelen": 0,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
-   "makale_sayisi": 1
+   "makale_sayisi": 2
   },
   {
    "yol": "/kategori/yazilim-kodlama/",
@@ -6545,7 +6669,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 10,
-   "toplam_gelen": 303,
+   "toplam_gelen": 309,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -6622,8 +6746,8 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "",
    "govde_gelen": 4,
-   "icerik_gelen": 14,
-   "toplam_gelen": 303,
+   "icerik_gelen": 15,
+   "toplam_gelen": 309,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -6632,7 +6756,7 @@
     "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w50/",
     "/makale/bu-haftanin-en-cok-satan-kitaplari-2026-w51/"
    ],
-   "makale_sayisi": 12
+   "makale_sayisi": 13
   },
   {
    "yol": "/kategori/yazi-edebiyat/yazarlik/",
@@ -6641,14 +6765,14 @@
    "kategori": "yazi-edebiyat",
    "alt_kategori": "yazarlik",
    "govde_gelen": 1,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/yazarlik-atolyesi-ucretsiz-kendini-gelistirmenin-yollari/"
    ],
-   "makale_sayisi": 1
+   "makale_sayisi": 2
   },
   {
    "yol": "/kategori/yazi-edebiyat/blog-yazarligi/",

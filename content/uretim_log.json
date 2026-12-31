@@ -160,7 +160,13 @@
   "bilgi:yemek-mutfak:kahve:barista-kahve-aksesuarlari",
   "bilgi:el-sanatlari:resim-boyama:resim-boyama-araba",
   "bilgi:yazilim-kodlama:web-gelistirme:web-gelistirme-araclari",
-  "bilgi:muzik:klavye-piyano:klavye-piyano-farki"
+  "bilgi:muzik:klavye-piyano:klavye-piyano-farki",
+  "bilgi:seyahat-gezi:vlog:vlog-cekimi-icin-kamera",
+  "bilgi:koleksiyon:pul-para:para-pul-koleksiyon",
+  "bilgi:yazi-edebiyat:yazarlik:yazarlik-atolyesi-ismek",
+  "bilgi:outdoor:kampcilik:kampcilik-ile-ilgili-bilgiler",
+  "bilgi:teknoloji:raspberry-pi-elektronik:raspberry-pi-elektronik-kompendium",
+  "bilgi:evcil-hayvan:akvaryum:akvaryum-balik-adam"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -320,7 +326,13 @@
   "K2PgknHWDDQ",
   "lI1z94nf0RM",
   "ZOS4XDaMjR0",
-  "88iQMVZBqBo"
+  "88iQMVZBqBo",
+  "hrqMHFKC6g8",
+  "81eOv8Vox8k",
+  "05RTFIYfgNc",
+  "FhDyEDf2mLo",
+  "SXy9vacoA7M",
+  "21hpHNuO5II"
  ],
  "atlanan": [
   {
@@ -3434,6 +3446,36 @@
    "anahtar": "bilgi:muzik:klavye-piyano:klavye-piyano-farki",
    "tarih": "2026-12-31",
    "slug": "klavye-piyano-farki"
+  },
+  {
+   "anahtar": "bilgi:seyahat-gezi:vlog:vlog-cekimi-icin-kamera",
+   "tarih": "2027-01-01",
+   "slug": "vlog-cekimi-icin-kamera-secimi-en-iyi-modeller-nasil-bulunur"
+  },
+  {
+   "anahtar": "bilgi:koleksiyon:pul-para:para-pul-koleksiyon",
+   "tarih": "2027-01-01",
+   "slug": "para-pul-koleksiyonu-nasil-yapilir-baslangic-rehberi"
+  },
+  {
+   "anahtar": "bilgi:yazi-edebiyat:yazarlik:yazarlik-atolyesi-ismek",
+   "tarih": "2027-01-01",
+   "slug": "yazarlik-atolyesi-ismek-ile-kaleminizi-nasil-gelistirirsiniz"
+  },
+  {
+   "anahtar": "bilgi:outdoor:kampcilik:kampcilik-ile-ilgili-bilgiler",
+   "tarih": "2027-01-01",
+   "slug": "kampcilik-hakkinda-bilmeniz-gerekenler-ve-temel-ipuclari"
+  },
+  {
+   "anahtar": "bilgi:teknoloji:raspberry-pi-elektronik:raspberry-pi-elektronik-kompendium",
+   "tarih": "2027-01-01",
+   "slug": "raspberry-pi-elektronik-rehberi-projeler-icin-temel-bilgiler"
+  },
+  {
+   "anahtar": "bilgi:evcil-hayvan:akvaryum:akvaryum-balik-adam",
+   "tarih": "2027-01-01",
+   "slug": "akvaryum-balik-adam"
   }
  ],
  "talep": [

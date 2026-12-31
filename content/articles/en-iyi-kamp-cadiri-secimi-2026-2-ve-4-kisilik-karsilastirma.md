@@ -4,7 +4,7 @@ slug: "en-iyi-kamp-cadiri-secimi-2026-2-ve-4-kisilik-karsilastirma"
 category: "outdoor"
 subcategory: "kampcilik"
 date: "2026-10-28"
-updated: "2026-12-27"
+updated: "2027-01-01"
 meta_title: "En İyi Kamp Çadırı 2026: 2 ve 4 Kişilik | Hobi Bul"
 meta_description: "2 ve 4 kişilik kamp çadırı seçimi: Andoutdoor Monodome A ile Coleman Sundome 4, kime uyar, kime uymaz ve bütçe paketleri."
 excerpt: "İki kişiysen ve eşyan içeride kalacaksa 4 kişilik daha rahat eder. Yalnızca yatmak için çıkıyorsan 2 kişilik kubbe yeter."
@@ -27,7 +27,7 @@ Cuma akşamı işten çıkıp bagajı doldurduğunda, çadırın içindeki o faz
 
 Dört kişilik bir çadırı iki kişi kullandığında ise dışarıda yağmur yağarken eşyalarını kapı önünde bırakmak zorunda kalmazsın. Coleman Sundome 4 gibi modellerde, dört kişi kalmak alanı biraz zorlamak demek olsa da, iki kişi için içeride ciddi bir hareket alanı kalıyor. Kısacası, sadece yatıp çıkacaksan 2 kişilik, "mutfağım ve çantam da yanımda dursun" dersen 4 kişilik modellere bakmalısın.
 
-Daha detaylı bir liste için [kampçılık ekipmanları](/kategori/outdoor/kampcilik/) sayfamıza göz atabilirsin. Eğer sıfırdan başlıyorsan [kampçılık başlangıç rehberi](/makale/kampcilik-baslangic-rehberi/) de işine yarayacaktır.
+Daha detaylı bir liste için [kampçılık ekipmanları](/kategori/outdoor/kampcilik/) sayfamıza göz atabilirsin. Eğer sıfırdan başlıyorsan [kampçılık başlangıç rehberi](/makale/kampcilik-baslangic-rehberi/) de işine yarayacaktır. Aynı kampçılık işinin devamı [Kampçılık Hakkında Bilmeniz](/makale/kampcilik-hakkinda-bilmeniz-gerekenler-ve-temel-ipuclari/) rehberinde.
 
 ## Araç kampı mı yoksa sırt çantalı yürüyüş mü?
 

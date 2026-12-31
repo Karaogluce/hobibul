@@ -3,7 +3,7 @@ title: "En İyi Raspberry Pi & Elektronik Ekipmanları (2026): Alım Rehberi"
 slug: "en-iyi-raspberry-pi-elektronik-ekipmanlari-2026-alim-rehberi"
 category: "teknoloji"
 date: "2026-11-05"
-updated: "2026-12-23"
+updated: "2027-01-01"
 meta_title: "En İyi Raspberry Pi & Elektronik Ekipmanları | Hobi Bul"
 meta_description: "Raspberry Pi 5 8GB ve elektronik ekipmanları seçerken dikkat edilmesi gerekenler, en iyi modeller ve alım rehberi. Yeni başlayan için artı ve eksi notu da var."
 excerpt: "Raspberry Pi 5 8GB ve elektronik ekipmanları seçerken dikkat edilmesi gerekenler, en iyi modeller ve alım rehberi."
@@ -45,7 +45,7 @@ Ancak bu adaptör özel olarak yeni nesil kartlar düşünülerek tasarlandığ�
 
 ## Hangisini Seçmeli?
 
-Amacın akıllı ev otomasyonu kurmak, büyük kod blokları derlemek ve aynı anda birkaç servis çalıştırmaksa, güçlü işlemcisiyle [Satın Al: Raspberry Pi 5 (8GB)](aff://raspberry-pi-5) senin için mantıklı bir temel olacaktır. Fakat amacın sadece motor kontrol etmek, butonlardan sinyal almak ve temel elektronik devre mantığını öğrenmekse [Arduino Tabanlı UNO R3 Geliştirme Kartı (CH340)](https://www.amazon.com.tr/dp/B08YDLWQYP?tag=hobibulsite-21) daha doğru bir tercihtir. Hangi kartı seçersen seç, kararlı bir çalışma ortamı yaratmak adına [Raspberry Pi 5 için 27 W USB-C Güç Adaptörü](https://www.amazon.com.tr/dp/B0FPX3B3GD?tag=hobibulsite-21) gibi güç kaynaklarını sistemine dahil etmeyi ihmal etme. Tüm bu detayların bir arada durduğu yer [Raspberry Pi & Elektronik](/kategori/teknoloji/raspberry-pi-elektronik/) sayfasıdır.
+Amacın akıllı ev otomasyonu kurmak, büyük kod blokları derlemek ve aynı anda birkaç servis çalıştırmaksa, güçlü işlemcisiyle [Satın Al: Raspberry Pi 5 (8GB)](aff://raspberry-pi-5) senin için mantıklı bir temel olacaktır. Fakat amacın sadece motor kontrol etmek, butonlardan sinyal almak ve temel elektronik devre mantığını öğrenmekse [Arduino Tabanlı UNO R3 Geliştirme Kartı (CH340)](https://www.amazon.com.tr/dp/B08YDLWQYP?tag=hobibulsite-21) daha doğru bir tercihtir. Hangi kartı seçersen seç, kararlı bir çalışma ortamı yaratmak adına [Raspberry Pi 5 için 27 W USB-C Güç Adaptörü](https://www.amazon.com.tr/dp/B0FPX3B3GD?tag=hobibulsite-21) gibi güç kaynaklarını sistemine dahil etmeyi ihmal etme. Tüm bu detayların bir arada durduğu yer [Raspberry Pi & Elektronik](/kategori/teknoloji/raspberry-pi-elektronik/) sayfasıdır. Aynı Raspberry Pi işinin devamı [Temel Bilgiler](/makale/raspberry-pi-elektronik-rehberi-projeler-icin-temel-bilgiler/) rehberinde.
 
 ## Sıkça Sorulan Sorular
 

@@ -3,7 +3,7 @@ title: "Raspberry Pi Elektronik Seti ile Neler Yapabilirsiniz?"
 slug: "raspberry-pi-elektronik-seti-ile-neler-yapabilirsiniz"
 category: "teknoloji"
 date: "2026-12-23"
-updated: "2026-12-23"
+updated: "2027-01-01"
 meta_title: "Raspberry Pi Elektronik Seti ile Projeler | Hobi Bul"
 meta_description: "Raspberry pi elektronik seti ile yapabileceğiniz projeleri, doğru kart tercihlerini ve hobi elektroniğine başlarken dikkat etmeniz gerekenleri öğrenin."
 excerpt: "Raspberry pi elektronik seti ile yapabileceğiniz projeleri, doğru kart tercihlerini ve hobi elektroniğine başlarken dikkat etmeniz gerekenleri öğrenin."
@@ -15,8 +15,7 @@ image_credit_url: "https://unsplash.com/@harrisonbroadbent?utm_source=hobibul&ut
 subcategory: "raspberry-pi-elektronik"
 draft: "false"
 ---
-
-Raspberry Pi elektronik seti, küçük bir bilgisayarı sensörler, kablolar ve motorlarla bir araya getirerek aklına gelen donanım projelerini gerçeğe dönüştürmeni sağlar. Masanın üzerine bir geliştirme ortamı kurup yazdığın kodlarla fiziksel bileşenleri yönetmek istediğinde bu paketler en derli toplu başlangıç noktasını oluşturur. Elektronik devre elemanlarını doğrudan bilgisayar kodlarıyla tetikleyebildiğin için deneme yanılma yoluyla hızla ilerleyebilirsin. Akıllı bir oda termostatından hareket algılayan güvenlik sistemine, hatta kendi hava istasyonuna kadar geniş bir yelpazede çalışma yapman mümkün hale gelir.
+Raspberry Pi elektronik seti, küçük bir bilgisayarı sensörler, kablolar ve motorlarla bir araya getirerek aklına gelen donanım projelerini gerçeğe dönüştürmeni sağlar. Masanın üzerine bir geliştirme ortamı kurup yazdığın kodlarla fiziksel bileşenleri yönetmek istediğinde bu paketler en derli toplu başlangıç noktasını oluşturur. Elektronik devre elemanlarını doğrudan bilgisayar kodlarıyla tetikleyebildiğin için deneme yanılma yoluyla hızla ilerleyebilirsin. Akıllı bir oda termostatından hareket algılayan güvenlik sistemine, hatta kendi hava istasyonuna kadar geniş bir yelpazede çalışma yapman mümkün hale gelir. Aynı Raspberry Pi işinin devamı [Elektronik Rehberi](/makale/raspberry-pi-elektronik-rehberi-projeler-icin-temel-bilgiler/) rehberinde.
 
 ## Temel Bilgiler
 
