@@ -3,7 +3,7 @@ title: "Web Sitesi Geliştirme Nasıl Öğrenilir? Sıfırdan Kodlama Rehberi"
 slug: "web-sitesi-gelistirme-nasil-ogrenilir-sifirdan-kodlama-rehberi"
 category: "yazilim-kodlama"
 date: "2026-12-22"
-updated: "2026-12-26"
+updated: "2026-12-31"
 meta_title: "Sıfırdan Web Sitesi Geliştirme Rehberi | Hobi Bul"
 meta_description: "Web sitesi geliştirme sürecini sıfırdan öğrenmek isteyenler için kodlama dilleri, eğitim kaynakları ve pratik ipuçları içeren rehber."
 excerpt: "Web sitesi geliştirme sürecini sıfırdan öğrenmek isteyenler için kodlama dilleri, eğitim kaynakları ve pratik ipuçları içeren rehber."
@@ -21,7 +21,7 @@ Web sitesi geliştirme süreci, mantığını kavradıktan sonra dışarıdan g�
 
 İnternet sayfalarının iskeletini oluşturan üç temel dil vardır ve bu dillerin görevleri birbirinden kesin çizgilerle ayrılır. Sayfanın metinlerini, görsellerini ve genel yapısını HTML belirlerken, bu yapının renklerini, yazı tiplerini ve yerleşim düzenini CSS şekillendirir. Tarayıcını açtığında gördüğün düzgün hizalanmış butonlar ve menüler bu ikisinin ortak çalışmasının birer ürünüdür. Arka planda çalışan ve kullanıcıların doğrudan göremediği veri tabanı bağlantıları, üyelik sistemleri veya form gönderimleri ise JavaScript gibi programlama dilleriyle hayat bulur. 
 
-Bir projeye başlarken kullanılan geliştirme araçları işini büyük ölçüde kolaylaştırır; zira doğru metin düzenleyicisini seçmek kod yazma hızını doğrudan etkiler. Kod satırlarını renklendiren, hataları önceden fark etmeni sağlayan bu yazılımlar sayesinde saatlerce eksik noktalı virgül aramak zorunda kalmazsın. Tarayıcıların sunduğu geliştirici araçları ise yazdığın kodun anlık olarak ekranda nasıl göründüğünü test etmene olanak tanır. Bilgisayarına kuracağın bu basit araç seti, büyük projelerin altından kalkabilmen için yeterli gücü sana sunar.
+Bir projeye başlarken kullanılan geliştirme araçları işini büyük ölçüde kolaylaştırır; zira doğru metin düzenleyicisini seçmek kod yazma hızını doğrudan etkiler. Kod satırlarını renklendiren, hataları önceden fark etmeni sağlayan bu yazılımlar sayesinde saatlerce eksik noktalı virgül aramak zorunda kalmazsın. Tarayıcıların sunduğu geliştirici araçları ise yazdığın kodun anlık olarak ekranda nasıl göründüğünü test etmene olanak tanır. Bilgisayarına kuracağın bu basit araç seti, büyük projelerin altından kalkabilmen için yeterli gücü sana sunar. Aynı Web Geliştirme işinin devamı [Web Geliştirme Araçları](/makale/web-gelistirme-araclari-ile-sifirdan-proje-nasil-uretilir/) rehberinde.
 
 Veri yapılarının ve sayfa akışının düzenli tutulması, projenin ilerleyen aşamalarında karmaşayı önleyen unsurların başında gelir. Dosya hiyerarşisini mantıklı bir düzene oturtmadığında, birkaç sayfalık küçük bir çalışma bile kısa sürede yönetilemez bir koda dönüşebilir. Görsel dosyalarını ayrı bir klasörde, stil dosyalarını başka bir dizinde tutmak hem tarayıcının sayfayı yükleme hızını optimize eder hem de düzenleme yaparken aradığın satırı saniyeler içinde bulmanı sağlar.
 

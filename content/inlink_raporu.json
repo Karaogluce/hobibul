@@ -1,11 +1,11 @@
 {
  "tanim": "govde_gelen, başka bir makalenin gövdesinden gelen benzersiz iç linktir. Üst menü, altbilgi ve ekmek kırıntısı bu sayıda yoktur. yetim: yayındaki makale ya da içinde makalesi olan kategori sayfası, govde_gelen 0 veya 1 ise. Makalesi olmayan kategori sayfası menüden ulaşılır; alakasız gövde linki eklenmez ve makalesiz listesindedir. toplam_gelen, üretilmiş HTML içindeki diğer sayfalardan gelen benzersiz linktir. tik, ana sayfadan tıklama derinliğidir. gsc_oncelik, analytics_gsc.json içinde ortalama pozisyonu 8-20 olan sorguya denk sayfadır; dosya yoksa veya ok değilse boş kalır.",
  "ozet": {
-  "makale": 206,
+  "makale": 209,
   "kategori": 82,
-  "yetim_makale": 111,
+  "yetim_makale": 113,
   "yetim_kategori": 35,
-  "yetim": 146,
+  "yetim": 148,
   "makalesiz_kategori": 1,
   "sitemap_linksiz": [],
   "uc_tik_disi": [],
@@ -93,7 +93,7 @@
    "kategori": "muzik",
    "alt_kategori": "klavye-piyano",
    "govde_gelen": 0,
-   "toplam_gelen": 6,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -141,7 +141,7 @@
    "kategori": "seyahat-gezi",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 300,
+   "toplam_gelen": 303,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -201,20 +201,8 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "toplam_gelen": 300,
+   "toplam_gelen": 303,
    "tik": 1,
-   "gsc_oncelik": false,
-   "govde_kaynaklar": []
-  },
-  {
-   "yol": "/kategori/yazilim-kodlama/web-gelistirme/",
-   "tur": "kategori",
-   "baslik": "Web Geliştirme",
-   "kategori": "yazilim-kodlama",
-   "alt_kategori": "web-gelistirme",
-   "govde_gelen": 0,
-   "toplam_gelen": 5,
-   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -225,7 +213,7 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "ahsap-isleri",
    "govde_gelen": 0,
-   "toplam_gelen": 10,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -261,7 +249,7 @@
    "kategori": "yemek-mutfak",
    "alt_kategori": "kahve",
    "govde_gelen": 0,
-   "toplam_gelen": 300,
+   "toplam_gelen": 303,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -501,7 +489,7 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
-   "toplam_gelen": 6,
+   "toplam_gelen": 3,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -513,7 +501,7 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
-   "toplam_gelen": 8,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -525,7 +513,7 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
-   "toplam_gelen": 8,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -537,7 +525,7 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
-   "toplam_gelen": 8,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -693,7 +681,7 @@
    "kategori": "muzik",
    "alt_kategori": "gitar",
    "govde_gelen": 0,
-   "toplam_gelen": 18,
+   "toplam_gelen": 17,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
@@ -946,7 +934,7 @@
    "alt_kategori": "veri-bilimi",
    "govde_gelen": 0,
    "toplam_gelen": 10,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": []
   },
@@ -1223,6 +1211,20 @@
    ]
   },
   {
+   "yol": "/kategori/yazilim-kodlama/web-gelistirme/",
+   "tur": "kategori",
+   "baslik": "Web Geliştirme",
+   "kategori": "yazilim-kodlama",
+   "alt_kategori": "web-gelistirme",
+   "govde_gelen": 1,
+   "toplam_gelen": 6,
+   "tik": 2,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/web-gelistirme-araclari-ile-sifirdan-proje-nasil-uretilir/"
+   ]
+  },
+  {
    "yol": "/kategori/yemek-mutfak/ekmek-pasta/",
    "tur": "kategori",
    "baslik": "Ekmek & Pasta",
@@ -1276,6 +1278,20 @@
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/evde-yapilacak-hobiler/"
+   ]
+  },
+  {
+   "yol": "/makale/araba-boyama-resimleri-ile-keyifli-ve-kolay-hobi-onerisi/",
+   "tur": "makale",
+   "baslik": "Araba Boyama Resimleri ile Keyifli ve Kolay Hobi Önerisi",
+   "kategori": "el-sanatlari",
+   "alt_kategori": "resim-boyama",
+   "govde_gelen": 1,
+   "toplam_gelen": 303,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/en-cok-satan-el-isi-2026-w46/"
    ]
   },
   {
@@ -1341,7 +1357,7 @@
    "kategori": "muzik",
    "alt_kategori": "davul-perkusyon",
    "govde_gelen": 1,
-   "toplam_gelen": 7,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1495,7 +1511,7 @@
    "kategori": "bilim-astronomi",
    "alt_kategori": "meteoroloji",
    "govde_gelen": 1,
-   "toplam_gelen": 300,
+   "toplam_gelen": 12,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1649,11 +1665,25 @@
    "kategori": "muzik",
    "alt_kategori": "keman-yayli",
    "govde_gelen": 1,
-   "toplam_gelen": 300,
-   "tik": 1,
+   "toplam_gelen": 8,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/keman-nasil-calinir-yeni-baslayanlar-icin-temel-rehber/"
+   ]
+  },
+  {
+   "yol": "/makale/klavye-piyano-farki/",
+   "tur": "makale",
+   "baslik": "Klavye Piyano Farkı",
+   "kategori": "muzik",
+   "alt_kategori": "klavye-piyano",
+   "govde_gelen": 1,
+   "toplam_gelen": 303,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/klavye-ile-piyano-farki-muzige-hangisiyle-baslamalisin/"
    ]
   },
   {
@@ -1817,7 +1847,7 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "siber-guvenlik",
    "govde_gelen": 1,
-   "toplam_gelen": 9,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -1873,7 +1903,7 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "web-gelistirme",
    "govde_gelen": 1,
-   "toplam_gelen": 4,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2008,8 +2038,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "ahsap-isleri",
    "govde_gelen": 0,
-   "icerik_gelen": 10,
-   "toplam_gelen": 10,
+   "icerik_gelen": 4,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2141,6 +2171,22 @@
    "makale_sayisi": null
   },
   {
+   "yol": "/makale/araba-boyama-resimleri-ile-keyifli-ve-kolay-hobi-onerisi/",
+   "tur": "makale",
+   "baslik": "Araba Boyama Resimleri ile Keyifli ve Kolay Hobi Önerisi",
+   "kategori": "el-sanatlari",
+   "alt_kategori": "resim-boyama",
+   "govde_gelen": 1,
+   "icerik_gelen": 23,
+   "toplam_gelen": 303,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/en-cok-satan-el-isi-2026-w46/"
+   ],
+   "makale_sayisi": null
+  },
+  {
    "yol": "/makale/balikcilik-atis-eldiveni-secimi-atislarda-performansi-artirin/",
    "tur": "makale",
    "baslik": "Balıkçılık Atış Eldiveni Seçimi: Atışlarda Performansı Artırın",
@@ -2178,7 +2224,7 @@
    "alt_kategori": "kahve",
    "govde_gelen": 0,
    "icerik_gelen": 16,
-   "toplam_gelen": 300,
+   "toplam_gelen": 303,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2448,8 +2494,8 @@
    "kategori": "muzik",
    "alt_kategori": "davul-perkusyon",
    "govde_gelen": 1,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 4,
+   "toplam_gelen": 4,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -2905,8 +2951,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 3,
+   "toplam_gelen": 3,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2919,8 +2965,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2933,8 +2979,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -2947,8 +2993,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
    "govde_gelen": 0,
-   "icerik_gelen": 8,
-   "toplam_gelen": 8,
+   "icerik_gelen": 9,
+   "toplam_gelen": 9,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -3129,8 +3175,8 @@
    "kategori": "muzik",
    "alt_kategori": "gitar",
    "govde_gelen": 0,
-   "icerik_gelen": 18,
-   "toplam_gelen": 18,
+   "icerik_gelen": 17,
+   "toplam_gelen": 17,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -3476,7 +3522,7 @@
    "alt_kategori": "fotografcilik",
    "govde_gelen": 2,
    "icerik_gelen": 13,
-   "toplam_gelen": 300,
+   "toplam_gelen": 303,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3580,7 +3626,7 @@
    "alt_kategori": "meteoroloji",
    "govde_gelen": 1,
    "icerik_gelen": 12,
-   "toplam_gelen": 300,
+   "toplam_gelen": 12,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3851,7 +3897,7 @@
    "alt_kategori": "kaya-tirmanis",
    "govde_gelen": 2,
    "icerik_gelen": 13,
-   "toplam_gelen": 300,
+   "toplam_gelen": 13,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -3937,8 +3983,8 @@
    "alt_kategori": "keman-yayli",
    "govde_gelen": 1,
    "icerik_gelen": 8,
-   "toplam_gelen": 300,
-   "tik": 1,
+   "toplam_gelen": 8,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/keman-nasil-calinir-yeni-baslayanlar-icin-temel-rehber/"
@@ -4001,14 +4047,30 @@
    "kategori": "muzik",
    "alt_kategori": "klavye-piyano",
    "govde_gelen": 3,
-   "icerik_gelen": 7,
-   "toplam_gelen": 7,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/gitar-ekipmani-alirken-yapilan-7-hata-ve-nasil-kacinilir/",
     "/makale/gitar-nasil-calinir/",
     "/makale/keman-nasil-calinir-yeni-baslayanlar-icin-temel-rehber/"
+   ],
+   "makale_sayisi": null
+  },
+  {
+   "yol": "/makale/klavye-piyano-farki/",
+   "tur": "makale",
+   "baslik": "Klavye Piyano Farkı",
+   "kategori": "muzik",
+   "alt_kategori": "klavye-piyano",
+   "govde_gelen": 1,
+   "icerik_gelen": 9,
+   "toplam_gelen": 303,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/klavye-ile-piyano-farki-muzige-hangisiyle-baslamalisin/"
    ],
    "makale_sayisi": null
   },
@@ -4020,7 +4082,7 @@
    "alt_kategori": "kopek-bakimi",
    "govde_gelen": 3,
    "icerik_gelen": 12,
-   "toplam_gelen": 300,
+   "toplam_gelen": 303,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4301,8 +4363,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "mum-sabun",
    "govde_gelen": 3,
-   "icerik_gelen": 13,
-   "toplam_gelen": 13,
+   "icerik_gelen": 10,
+   "toplam_gelen": 10,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4354,8 +4416,8 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "oyun-gelistirme",
    "govde_gelen": 2,
-   "icerik_gelen": 10,
-   "toplam_gelen": 10,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4693,8 +4755,8 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "siber-guvenlik",
    "govde_gelen": 1,
-   "icerik_gelen": 9,
-   "toplam_gelen": 9,
+   "icerik_gelen": 8,
+   "toplam_gelen": 8,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -4799,9 +4861,9 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "taki-yapimi",
    "govde_gelen": 2,
-   "icerik_gelen": 16,
-   "toplam_gelen": 16,
-   "tik": 1,
+   "icerik_gelen": 12,
+   "toplam_gelen": 12,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/evde-el-sanatlari-hobileri/",
@@ -4957,7 +5019,7 @@
    "govde_gelen": 0,
    "icerik_gelen": 10,
    "toplam_gelen": 10,
-   "tik": 1,
+   "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
    "makale_sayisi": null
@@ -5042,14 +5104,31 @@
    "makale_sayisi": null
   },
   {
+   "yol": "/makale/web-gelistirme-araclari-ile-sifirdan-proje-nasil-uretilir/",
+   "tur": "makale",
+   "baslik": "Web Geliştirme Araçları ile Sıfırdan Proje Nasıl Üretilir?",
+   "kategori": "yazilim-kodlama",
+   "alt_kategori": "web-gelistirme",
+   "govde_gelen": 2,
+   "icerik_gelen": 11,
+   "toplam_gelen": 303,
+   "tik": 1,
+   "gsc_oncelik": false,
+   "govde_kaynaklar": [
+    "/makale/oyun-gelistirme-akademisi-ile-kodlamadan-sifirdan-oyun-tasarla/",
+    "/makale/web-sitesi-gelistirme-nasil-ogrenilir-sifirdan-kodlama-rehberi/"
+   ],
+   "makale_sayisi": null
+  },
+  {
    "yol": "/makale/web-sitesi-gelistirme-nasil-ogrenilir-sifirdan-kodlama-rehberi/",
    "tur": "makale",
    "baslik": "Web Sitesi Geliştirme Nasıl Öğrenilir? Sıfırdan Kodlama Rehberi",
    "kategori": "yazilim-kodlama",
    "alt_kategori": "web-gelistirme",
    "govde_gelen": 1,
-   "icerik_gelen": 4,
-   "toplam_gelen": 4,
+   "icerik_gelen": 5,
+   "toplam_gelen": 5,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5284,7 +5363,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 12,
-   "toplam_gelen": 300,
+   "toplam_gelen": 303,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5375,8 +5454,8 @@
    "kategori": "el-sanatlari",
    "alt_kategori": "",
    "govde_gelen": 3,
-   "icerik_gelen": 26,
-   "toplam_gelen": 300,
+   "icerik_gelen": 27,
+   "toplam_gelen": 303,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5384,7 +5463,7 @@
     "/makale/hobi-odasi-nasil-kurulur/",
     "/makale/orgu-tig-isi-baslangic-seti-ilk-alinacaklar-2026/"
    ],
-   "makale_sayisi": 24
+   "makale_sayisi": 25
   },
   {
    "yol": "/kategori/el-sanatlari/orgu-tig/",
@@ -5443,19 +5522,20 @@
    "baslik": "Resim & Boyama",
    "kategori": "el-sanatlari",
    "alt_kategori": "resim-boyama",
-   "govde_gelen": 5,
-   "icerik_gelen": 18,
-   "toplam_gelen": 18,
+   "govde_gelen": 6,
+   "icerik_gelen": 19,
+   "toplam_gelen": 19,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
+    "/makale/araba-boyama-resimleri-ile-keyifli-ve-kolay-hobi-onerisi/",
     "/makale/diamond-painting-nedir-nasil-yapilir/",
     "/makale/evde-el-sanatlari-hobileri/",
     "/makale/evde-yapilacak-hobiler/",
     "/makale/hobi-odasi-nasil-kurulur/",
     "/makale/yetiskin-hobi-setleri/"
    ],
-   "makale_sayisi": 6
+   "makale_sayisi": 7
   },
   {
    "yol": "/kategori/el-sanatlari/mum-sabun/",
@@ -5516,15 +5596,15 @@
    "kategori": "muzik",
    "alt_kategori": "",
    "govde_gelen": 2,
-   "icerik_gelen": 25,
-   "toplam_gelen": 300,
+   "icerik_gelen": 26,
+   "toplam_gelen": 303,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
     "/makale/gitar-nasil-calinir/",
     "/makale/sifirdan-gitar-ogrenmek/"
    ],
-   "makale_sayisi": 23
+   "makale_sayisi": 24
   },
   {
    "yol": "/kategori/muzik/gitar/",
@@ -5550,12 +5630,12 @@
    "kategori": "muzik",
    "alt_kategori": "klavye-piyano",
    "govde_gelen": 0,
-   "icerik_gelen": 6,
-   "toplam_gelen": 6,
+   "icerik_gelen": 7,
+   "toplam_gelen": 7,
    "tik": 2,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
-   "makale_sayisi": 1
+   "makale_sayisi": 2
   },
   {
    "yol": "/kategori/muzik/davul-perkusyon/",
@@ -5611,7 +5691,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 21,
-   "toplam_gelen": 300,
+   "toplam_gelen": 303,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5715,7 +5795,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 28,
-   "toplam_gelen": 300,
+   "toplam_gelen": 303,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5833,7 +5913,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 16,
-   "toplam_gelen": 300,
+   "toplam_gelen": 303,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -5959,7 +6039,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 12,
-   "toplam_gelen": 300,
+   "toplam_gelen": 303,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -6057,7 +6137,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 15,
-   "toplam_gelen": 300,
+   "toplam_gelen": 303,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -6141,7 +6221,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 19,
-   "toplam_gelen": 300,
+   "toplam_gelen": 303,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -6224,7 +6304,7 @@
    "alt_kategori": "",
    "govde_gelen": 3,
    "icerik_gelen": 17,
-   "toplam_gelen": 300,
+   "toplam_gelen": 303,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -6309,7 +6389,7 @@
    "alt_kategori": "",
    "govde_gelen": 2,
    "icerik_gelen": 11,
-   "toplam_gelen": 300,
+   "toplam_gelen": 303,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [
@@ -6391,7 +6471,7 @@
    "alt_kategori": "",
    "govde_gelen": 0,
    "icerik_gelen": 9,
-   "toplam_gelen": 300,
+   "toplam_gelen": 303,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
@@ -6464,12 +6544,12 @@
    "kategori": "yazilim-kodlama",
    "alt_kategori": "",
    "govde_gelen": 0,
-   "icerik_gelen": 9,
-   "toplam_gelen": 300,
+   "icerik_gelen": 10,
+   "toplam_gelen": 303,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [],
-   "makale_sayisi": 7
+   "makale_sayisi": 8
   },
   {
    "yol": "/kategori/yazilim-kodlama/web-gelistirme/",
@@ -6477,13 +6557,15 @@
    "baslik": "Web Geliştirme",
    "kategori": "yazilim-kodlama",
    "alt_kategori": "web-gelistirme",
-   "govde_gelen": 0,
-   "icerik_gelen": 5,
-   "toplam_gelen": 5,
+   "govde_gelen": 1,
+   "icerik_gelen": 6,
+   "toplam_gelen": 6,
    "tik": 2,
    "gsc_oncelik": false,
-   "govde_kaynaklar": [],
-   "makale_sayisi": 1
+   "govde_kaynaklar": [
+    "/makale/web-gelistirme-araclari-ile-sifirdan-proje-nasil-uretilir/"
+   ],
+   "makale_sayisi": 2
   },
   {
    "yol": "/kategori/yazilim-kodlama/oyun-gelistirme/",
@@ -6541,7 +6623,7 @@
    "alt_kategori": "",
    "govde_gelen": 4,
    "icerik_gelen": 14,
-   "toplam_gelen": 300,
+   "toplam_gelen": 303,
    "tik": 1,
    "gsc_oncelik": false,
    "govde_kaynaklar": [

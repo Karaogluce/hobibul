@@ -157,7 +157,10 @@
   "bilgi:bilim-astronomi:meteoroloji:meteoroloji-hava-basinci",
   "bilgi:sanat:fotografcilik:fotografcilik-bolumu-siralama",
   "bilgi:evcil-hayvan:kopek-bakimi:kopek-agiz-bakimi",
-  "bilgi:yemek-mutfak:kahve:barista-kahve-aksesuarlari"
+  "bilgi:yemek-mutfak:kahve:barista-kahve-aksesuarlari",
+  "bilgi:el-sanatlari:resim-boyama:resim-boyama-araba",
+  "bilgi:yazilim-kodlama:web-gelistirme:web-gelistirme-araclari",
+  "bilgi:muzik:klavye-piyano:klavye-piyano-farki"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -314,7 +317,10 @@
   "AtxeOe04PQ8",
   "hiX-VBSVMi0",
   "LW1o5TJpdC4",
-  "K2PgknHWDDQ"
+  "K2PgknHWDDQ",
+  "lI1z94nf0RM",
+  "ZOS4XDaMjR0",
+  "88iQMVZBqBo"
  ],
  "atlanan": [
   {
@@ -3413,6 +3419,21 @@
    "anahtar": "bilgi:yemek-mutfak:kahve:barista-kahve-aksesuarlari",
    "tarih": "2026-12-31",
    "slug": "barista-kahve-aksesuarlari-ile-evde-mukemmel-kahve-deneyimi"
+  },
+  {
+   "anahtar": "bilgi:el-sanatlari:resim-boyama:resim-boyama-araba",
+   "tarih": "2026-12-31",
+   "slug": "araba-boyama-resimleri-ile-keyifli-ve-kolay-hobi-onerisi"
+  },
+  {
+   "anahtar": "bilgi:yazilim-kodlama:web-gelistirme:web-gelistirme-araclari",
+   "tarih": "2026-12-31",
+   "slug": "web-gelistirme-araclari-ile-sifirdan-proje-nasil-uretilir"
+  },
+  {
+   "anahtar": "bilgi:muzik:klavye-piyano:klavye-piyano-farki",
+   "tarih": "2026-12-31",
+   "slug": "klavye-piyano-farki"
   }
  ],
  "talep": [

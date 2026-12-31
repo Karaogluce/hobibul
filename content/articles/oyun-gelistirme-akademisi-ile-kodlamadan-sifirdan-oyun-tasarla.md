@@ -3,7 +3,7 @@ title: "Oyun Geliştirme Akademisi ile Kodlamadan Sıfırdan Oyun Tasarla"
 slug: "oyun-gelistirme-akademisi-ile-kodlamadan-sifirdan-oyun-tasarla"
 category: "yazilim-kodlama"
 date: "2026-12-26"
-updated: "2026-12-26"
+updated: "2026-12-31"
 meta_title: "Oyun Geliştirme Akademisi ile Sıfırdan Oyun | Hobi Bul"
 meta_description: "Oyun geliştirme akademisi ile sıfırdan oyun tasarlamak isteyenler için programlama dilleri, eğitim içerikleri ve pratik ipuçları bu rehberde."
 excerpt: "Oyun geliştirme akademisi ile sıfırdan oyun tasarlamak isteyenler için programlama dilleri, eğitim içerikleri ve pratik ipuçları bu rehberde."
@@ -15,8 +15,7 @@ image_credit_url: "https://unsplash.com/@flipsnack?utm_source=hobibul&utm_medium
 subcategory: "oyun-gelistirme"
 draft: "false"
 ---
-
-Oyun geliştirme akademisi programları, bilgisayar başında kendi evrenini kurmak isteyen ama nereden başlayacağını bilemeyenler için rehberlik eder. Bilgisayar ekranında hareket eden ilk karakteri görmek, engelin üzerinden zıplamasını sağlamak veya yazdığın kod satırının ekranda etki yaratması tatmin edici bir duygudur. Sadece oyun oynamak yerine kendi kurallarını koyduğun dijital dünyalar yaratmak istiyorsan, bu eğitim programları teorik bilgiyi pratik projelerle harmanlar. Sıfırdan başlayan birinin kafasını karıştıran yazılım dilleri, motor arayüzü ve tasarım kriterleri sistemli bir müfredat sayesinde anlaşılır hale gelir. 
+Oyun geliştirme akademisi programları, bilgisayar başında kendi evrenini kurmak isteyen ama nereden başlayacağını bilemeyenler için rehberlik eder. Bilgisayar ekranında hareket eden ilk karakteri görmek, engelin üzerinden zıplamasını sağlamak veya yazdığın kod satırının ekranda etki yaratması tatmin edici bir duygudur. Sadece oyun oynamak yerine kendi kurallarını koyduğun dijital dünyalar yaratmak istiyorsan, bu eğitim programları teorik bilgiyi pratik projelerle harmanlar. Sıfırdan başlayan birinin kafasını karıştıran yazılım dilleri, motor arayüzü ve tasarım kriterleri sistemli bir müfredat sayesinde anlaşılır hale gelir. Aynı Web Geliştirme işinin devamı [geliştirme araçları](/makale/web-gelistirme-araclari-ile-sifirdan-proje-nasil-uretilir/) rehberinde.
 
 Eğitim sürecinde sadece kod yazmayı değil, oyunun ruhunu oluşturan mekanikleri de çözersin. Kodlama mantığını oturtmadan doğrudan büyük projelere atılmak yarım kalan klasörlerle sonuçlanır. Akademiler, adım adım ilerleyen projeler sayesinde temelleri sağlam atmanı sağlar. Bu [Oyun Geliştirme](/kategori/yazilim-kodlama/oyun-gelistirme/) kategorisindeki yazılara göz atarak farklı yazılım dilleri ve motorları hakkındaki incelemelere ulaşabilirsin.
 
