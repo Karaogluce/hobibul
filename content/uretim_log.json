@@ -166,7 +166,13 @@
   "bilgi:yazi-edebiyat:yazarlik:yazarlik-atolyesi-ismek",
   "bilgi:outdoor:kampcilik:kampcilik-ile-ilgili-bilgiler",
   "bilgi:teknoloji:raspberry-pi-elektronik:raspberry-pi-elektronik-kompendium",
-  "bilgi:evcil-hayvan:akvaryum:akvaryum-balik-adam"
+  "bilgi:evcil-hayvan:akvaryum:akvaryum-balik-adam",
+  "bilgi:sanat:kaligrafi-cizim:kaligrafi-kagidi-nasil-olmali",
+  "bilgi:el-sanatlari:deri-isleri:deri-isciligi-aletleri",
+  "bilgi:bahce-bitki:ev-bitkileri:ev-bitkileri-alerji-yaparmi",
+  "bilgi:spor-fitness:evde-fitness:evde-fitness-programi",
+  "bilgi:muzik:dj-produksiyon:muzik-produksiyonu-bolumu",
+  "bilgi:koleksiyon:puzzle:puzzle-city-3d-yapi-bloklari"
  ],
  "photos": [
   "Q_7lgvvDLbQ",
@@ -332,7 +338,13 @@
   "05RTFIYfgNc",
   "FhDyEDf2mLo",
   "SXy9vacoA7M",
-  "21hpHNuO5II"
+  "21hpHNuO5II",
+  "i4z3gAm7sKw",
+  "MuRMTbd8s3Y",
+  "HVUSherHy74",
+  "IZOAOjvwhaM",
+  "ptVBlniJi50",
+  "Oj-G9GYlLr0"
  ],
  "atlanan": [
   {
@@ -2654,6 +2666,16 @@
    "anahtar": "bilgi:el-sanatlari:resim-boyama:resim-boyama-araba",
    "neden": "kısa (714 kelime, güvenlik tabanı 800)",
    "tarih": "2026-12-31"
+  },
+  {
+   "anahtar": "bilgi:koleksiyon:puzzle:puzzle-halisi-nasil-kullanilir",
+   "neden": "konuyla eşleşen Unsplash görseli bulunamadı",
+   "tarih": "2027-01-02"
+  },
+  {
+   "anahtar": "bilgi:koleksiyon:puzzle:puzzle-advent-calendar",
+   "neden": "konuyla eşleşen Unsplash görseli bulunamadı",
+   "tarih": "2027-01-02"
   }
  ],
  "makaleler": [
@@ -3476,6 +3498,36 @@
    "anahtar": "bilgi:evcil-hayvan:akvaryum:akvaryum-balik-adam",
    "tarih": "2027-01-01",
    "slug": "akvaryum-balik-adam"
+  },
+  {
+   "anahtar": "bilgi:sanat:kaligrafi-cizim:kaligrafi-kagidi-nasil-olmali",
+   "tarih": "2027-01-02",
+   "slug": "kaligrafi-kagidi-nasil-olmali-dogru-kagit-secimi-ve-ipuclari"
+  },
+  {
+   "anahtar": "bilgi:el-sanatlari:deri-isleri:deri-isciligi-aletleri",
+   "tarih": "2027-01-02",
+   "slug": "deri-isciligi-aletleri-baslangic-icin-gereken-temel-parcalar"
+  },
+  {
+   "anahtar": "bilgi:bahce-bitki:ev-bitkileri:ev-bitkileri-alerji-yaparmi",
+   "tarih": "2027-01-02",
+   "slug": "ev-bitkileri-alerji-yapar-mi-hangi-turler-tehlikeli"
+  },
+  {
+   "anahtar": "bilgi:spor-fitness:evde-fitness:evde-fitness-programi",
+   "tarih": "2027-01-02",
+   "slug": "evde-fitness-programi-ile-saglikli-ve-dinc-kalmanin-yollari"
+  },
+  {
+   "anahtar": "bilgi:muzik:dj-produksiyon:muzik-produksiyonu-bolumu",
+   "tarih": "2027-01-02",
+   "slug": "muzik-produksiyonu-bolumu-nedir-nasil-egitim-alinir"
+  },
+  {
+   "anahtar": "bilgi:koleksiyon:puzzle:puzzle-city-3d-yapi-bloklari",
+   "tarih": "2027-01-02",
+   "slug": "puzzle-city-3d-yapi-bloklari-ile-kendi-sehrini-insa-et"
   }
  ],
  "talep": [

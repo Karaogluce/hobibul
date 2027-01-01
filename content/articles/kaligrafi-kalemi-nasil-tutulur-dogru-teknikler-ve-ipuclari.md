@@ -3,7 +3,7 @@ title: "Kaligrafi Kalemi Nasıl Tutulur? Doğru Teknikler ve İpuçları"
 slug: "kaligrafi-kalemi-nasil-tutulur-dogru-teknikler-ve-ipuclari"
 category: "sanat"
 date: "2026-12-23"
-updated: "2026-12-23"
+updated: "2027-01-02"
 meta_title: "Kaligrafi Kalemi Nasıl Tutulur? Doğru Teknikler | Hobi Bul"
 meta_description: "Kaligrafi kalemi nasıl tutulur merak ediyorsanız, doğru tutuş teknikleri, el açıları ve yeni başlayanlar için pratik ipuçlarıyla hemen öğrenin."
 excerpt: "Kaligrafi kalemi nasıl tutulur merak ediyorsanız, doğru tutuş teknikleri, el açıları ve yeni başlayanlar için pratik ipuçlarıyla hemen öğrenin."
@@ -15,14 +15,13 @@ image_credit_url: "https://unsplash.com/@khoiruabdan?utm_source=hobibul&utm_medi
 subcategory: "kaligrafi-cizim"
 draft: "false"
 ---
-
 Kaligrafi kalemi nasıl tutulur sorusu, bu zanaata yeni adım atan herkesin ilk masaya oturduğunda akşama kadar kafasını kurcalayan temel konudur. Klasik bir tükenmez kalemde parmaklarınızı uca ne kadar yakın tutarsanız tutun yazarsınız ama kaligrafi sanatında işler hiç öyle yürümez; uca belli bir açı verebilmek için elin ve bileğin kâğıtla kurduğu ilişki tamamen değişir. Masaya oturduğunuzda kâğıdın duruş açısı, gövdenin kaleme uyguladığı baskı ve parmakların kalemi kavrama biçimi, o akıcı kaligrafik yazı örnekleri arasında gördüğümüz ince ve kalın hatların ortaya çıkmasını sağlar. 
 
 ## Temel Bilgiler
 
 Kaligrafik yazı yazarken en sık yapılan hata, kalemi sıradan bir günlük imza atar gibi çok sert kavramaktır. Oysa kaligrafi kalemi, parmaklarınızın arasında gergin değil, aksine serbest ama kontrollü bir köprü gibi durmalıdır. Ucu kâğıda bastırırken gücünüzü parmaklarınızdan değil, bileğinizden ve dirseğinizden almalısınız. Eğer parmaklarınızı uca çok fazla yaklaştırıp sıkarsanız, birkaç satır sonra el kaslarınız kaskatı kesilir ve harflerin o zarif akıcılığı anında kaybolur.
 
-Kaligrafi alfabesi üzerinde çalışırken kâğıdın masadaki konumu da en az tutuş açısı kadar mühimdir. Kâğıdı tam düz koymak yerine hafifçe sola veya sağa, kendi yazma yönünüze göre çevirmek bileğinizi bükmeden rahatça hareket etmenizi sağlar. Kalemin ucu ile kâğıt arasındaki açı genellikle kırk beş derece civarında tutulur; bu açı, çapraz hatlarda kalemin ucunun tüm yüzeyiyle kâğıda basmasını ve böylece istenen kalınlığın elde edilmesini kolaylaştırır. Çalışma masanızın ışığı da sol elini kullananlar için sağdan, sağ elini kullananlar için soldan gelmelidir ki elinizin gölgesi yazdığınız alanı kapatmasın.
+Kaligrafi alfabesi üzerinde çalışırken kâğıdın masadaki konumu da en az tutuş açısı kadar mühimdir. Kâğıdı tam düz koymak yerine hafifçe sola veya sağa, kendi yazma yönünüze göre çevirmek bileğinizi bükmeden rahatça hareket etmenizi sağlar. Kalemin ucu ile kâğıt arasındaki açı genellikle kırk beş derece civarında tutulur; bu açı, çapraz hatlarda kalemin ucunun tüm yüzeyiyle kâğıda basmasını ve böylece istenen kalınlığın elde edilmesini kolaylaştırır. Çalışma masanızın ışığı da sol elini kullananlar için sağdan, sağ elini kullananlar için soldan gelmelidir ki elinizin gölgesi yazdığınız alanı kapatmasın. Aynı kaligrafi işinin devamı [Kaligrafi Kağıdı Nasıl Olmalı](/makale/kaligrafi-kagidi-nasil-olmali-dogru-kagit-secimi-ve-ipuclari/) rehberinde.
 
 Doğru tutuş mekaniğini oturturken kalemin gövdesinin parmaklarınızla yaptığı kaldıraç etkisini de hesaba katmalısınız. İşaret parmağı kalemi yukarıdan hafifçe yönlendirirken, başparmak dengeyi sağlar ve orta parmak kalemin altından yatak görevi görür. Bu üçlü denge bozulduğunda, uç kâğıda tam oturmaz ve hatların kenarları tırtıklı çıkar. Özellikle kesik uçlu kalemlerle çalışırken, ucun her iki köşesinin de kâğıt yüzeyine aynı anda basması gerekir; aksi takdirde mürekkep kâğıdın sadece tek köşesinden akarak çizgiyi bozar.
 

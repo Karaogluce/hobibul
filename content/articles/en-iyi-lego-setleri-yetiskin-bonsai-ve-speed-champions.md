@@ -4,7 +4,7 @@ slug: "en-iyi-lego-setleri-yetiskin-bonsai-ve-speed-champions"
 category: "koleksiyon"
 subcategory: "lego-model"
 date: "2026-10-28"
-updated: "2026-12-25"
+updated: "2027-01-02"
 meta_title: "En İyi LEGO Setleri: Bonsai ve Speed Champions | Hobi Bul"
 meta_description: "Yetişkin LEGO setleri: Bonsai 10281, Mini Bonsai 10373, Sukulent 10309, Supra 77260 ve Zaman Makinesi 77256. Vitrin için seç."
 excerpt: "İlk yetişkin setini parçası dağılmayan bir vitrine göre seç. Canlı bonsai ile LEGO bonsai aynı raf değildir."
@@ -25,7 +25,7 @@ draft: "false"
 
 Eğer masanın başında saatlerce kalmak istemiyorsan Kiraz Çiçekleri 40725 tam sana göre. 430 parçadan oluşuyor ve dalların boyu 35 cm civarında. 8 yaş ve üzeri herkesin rahatça yapabileceği, pastel pembe ve beyaz tomurcukların karıştığı bu set aslında bir akşamlık iş. Büyük bir bonsai gövdesi bekleme, bunlar daha çok vazo içine konulacak dalları andırıyor.
 
-Gerçek bir sergi parçası arıyorsan 10281 Bonsai Ağacı daha mantıklı bir adım. İçinden kendine has dikdörtgen saksısı ve ahşap görünümlü standı da çıkıyor. En güzel yanı ise mevsimi senin belirlemen; istersen yeşil yaprakları takarsın, istersen pembe kiraz çiçeklerini. Yapımı bir akşamda bitmeyebilir, masayı bir-iki gece açık bırakman gerekebilir ama sonuçta elinde derli toplu bir model kalıyor.
+Gerçek bir sergi parçası arıyorsan 10281 Bonsai Ağacı daha mantıklı bir adım. İçinden kendine has dikdörtgen saksısı ve ahşap görünümlü standı da çıkıyor. En güzel yanı ise mevsimi senin belirlemen; istersen yeşil yaprakları takarsın, istersen pembe kiraz çiçeklerini. Yapımı bir akşamda bitmeyebilir, masayı bir-iki gece açık bırakman gerekebilir ama sonuçta elinde derli toplu bir model kalıyor. Aynı puzzle işinin devamı [yapı blokları](/makale/puzzle-city-3d-yapi-bloklari-ile-kendi-sehrini-insa-et/) rehberinde.
 
 Birden fazla ağaçla uğraşmayı seviyorsan 10373 kodlu mini bonsai setine bakabilirsin. İçinde mabet ağacı, karaçam ve mor salkım olmak üzere üç farklı ağaç var. İki ayrı standı olduğu için rafına farklı şekillerde dizebilirsin. Tek bir büyük gövde yerine küçük bir bahçe kurmak isteyenler için birebir. Ama unutma, parçalar küçük olduğu için bittiğinde rafın biraz kalabalık görünebilir.
 

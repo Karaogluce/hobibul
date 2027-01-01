@@ -6,7 +6,7 @@ meta_title: "Evde El Sanatları: 8 Hobi Fikri | Hobi Bul"
 meta_description: "Evde başlayabileceğin 8 el sanatı hobisi ve gerekli malzemeler: örgü, takı, ahşap ve resim için ürün önerileri ve satın alma bağlantıları."
 excerpt: "Örgüden sulu boyaya, ahşap oymacılığından takı tasarımına evde başlayabileceğin 8 el sanatı hobisini ve her biri için ihtiyacın olan malzemeleri keşfet."
 date: "2026-10-27"
-updated: "2026-12-29"
+updated: "2027-01-02"
 image: "/img/makale/el-sanatlari.webp"
 image_alt: "El sanatları için fırça, ip ve yapıştırıcılar"
 image_credit: "Unsplash"
@@ -41,7 +41,7 @@ Aşağıda evde rahatça yapabileceğin 8 farklı hobiye değindim. İlgini çek
 
 ## Hobini keyfe dönüştüren malzeme önerileri
 
-Hangi hobiye başlarsan başla, seni yarı yolda bırakmayacak ve elini yormayacak malzemeler seçmek önemlidir. Başlangıç aşamasında işini kolaylaştıracak bazı temel ürünlere birlikte bakalım.
+Hangi hobiye başlarsan başla, seni yarı yolda bırakmayacak ve elini yormayacak malzemeler seçmek önemlidir. Başlangıç aşamasında işini kolaylaştıracak bazı temel ürünlere birlikte bakalım. Aynı Deri İşçiliği işinin devamı [Temel Parçalar](/makale/deri-isciligi-aletleri-baslangic-icin-gereken-temel-parcalar/) rehberinde.
 
 ### Clover Amour Tığ (5mm)
 

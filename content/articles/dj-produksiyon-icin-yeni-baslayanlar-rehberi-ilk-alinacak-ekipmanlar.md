@@ -3,7 +3,7 @@ title: "DJ & Prodüksiyon İçin Yeni Başlayanlar Rehberi: İlk Alınacak Ekipm
 slug: "dj-produksiyon-icin-yeni-baslayanlar-rehberi-ilk-alinacak-ekipmanlar"
 category: "muzik"
 date: "2026-11-07"
-updated: "2026-11-09"
+updated: "2027-01-02"
 meta_title: "DJ & Prodüksiyon İçin Yeni Başlayanlar Rehberi | Hobi Bul"
 meta_description: "DJ ve prodüksiyon dünyasına adım atarken ilk alınacak ekipmanlar nelerdir? DJ'liğe yeni başlayanlar için en doğru cihaz seçim rehberi."
 excerpt: "DJ ve prodüksiyon dünyasına adım atarken ilk alınacak ekipmanlar nelerdir? DJ'liğe yeni başlayanlar için en doğru cihaz seçim rehberi."
@@ -19,7 +19,7 @@ Odanın köşesinde duran bilgisayarın hoparlöründen gelen sesle kendi küç�
 
 ## Başlamadan Önce Bilmen Gerekenler
 
-Müzik yapma isteği ağır bastığında internette kaybolmak ve yüzlerce farklı terim arasında boğulmak oldukça olasıdır. Kimi forumlarda sadece en pahalı analog makinelerin işe yaradığı söylenir, kimi ise telefon uygulamalarıyla bile harikalar yaratılabileceğini iddia eder. Gerçek ise bu iki ucun tam ortasında yer alır. Hangi tarzda çalmak istediğin, masanda ne kadar boş yer olduğu ve yanında laptop taşıyıp taşımayacağın senin ilk filtren olmalıdır. 
+Müzik yapma isteği ağır bastığında internette kaybolmak ve yüzlerce farklı terim arasında boğulmak oldukça olasıdır. Kimi forumlarda sadece en pahalı analog makinelerin işe yaradığı söylenir, kimi ise telefon uygulamalarıyla bile harikalar yaratılabileceğini iddia eder. Gerçek ise bu iki ucun tam ortasında yer alır. Hangi tarzda çalmak istediğin, masanda ne kadar boş yer olduğu ve yanında laptop taşıyıp taşımayacağın senin ilk filtren olmalıdır. Aynı DJ işinin devamı [müzik prodüksiyonu bölümü](/makale/muzik-produksiyonu-bolumu-nedir-nasil-egitim-alinir/) rehberinde.
 
 Bilgisayarın olmadan sadece kulaklıkla dışarı çıkmayı hayal ediyorsan, pazarın en popüler ürünleri olan [Satın Al: Pioneer DDJ-FLX4 DJ Kontrol](aff://pioneer-ddj-flx4) gibi modellerin bir dizüstü bilgisayara ihtiyaç duyduğunu baştan bilmelisin. Öte yandan, masada yer kaplamayan, sırt çantasına atıp başka bir eve taşınabilecek kadar hafif bir model arıyorsan [Satın Al: Numark MixTrack Go DJ Kontrol](aff://numark-mixtrack-go) gibi seçenekler doğrudan dikkatini çekecektir.
 
@@ -71,4 +71,3 @@ Giriş seviyesi kontrol cihazlarının neredeyse tamamı çalışmak için bir d
 Parçaların vokallerini ve enstrümanlarını canlı olarak birbirinden ayırmanı sağlayan stems özelliği, geçişleri yumuşatmak için oldukça pratiktir ve [Satın Al: Numark MixTrack Go DJ Kontrol](aff://numark-mixtrack-go) gibi modellerde bu özellik yer alır.
 
 İhtiyacına uygun olan kontrol cihazını seç, masandaki kablo kalabalığını düzenle ve ilk çalma listeni oluşturarak pratik yapmaya başla.
-

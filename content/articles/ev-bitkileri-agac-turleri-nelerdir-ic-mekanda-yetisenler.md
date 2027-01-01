@@ -3,7 +3,7 @@ title: "Ev Bitkileri Ağaç Türleri Nelerdir? İç Mekanda Yetişenler"
 slug: "ev-bitkileri-agac-turleri-nelerdir-ic-mekanda-yetisenler"
 category: "bahce-bitki"
 date: "2026-12-24"
-updated: "2026-12-24"
+updated: "2027-01-02"
 meta_title: "Ev bitkileri ağaç çeşitleri ve bakımı | Hobi Bul"
 meta_description: "Ev bitkileri ağaç türleri ile iç mekanınızı canlandırın. Büyük yapraklı salon ağaçları, bakım ipuçları ve merak edilenler rehberimizde."
 excerpt: "Ev bitkileri ağaç türleri ile iç mekanınızı canlandırın. Büyük yapraklı salon ağaçları, bakım ipuçları ve merak edilenler rehberimizde."
@@ -15,8 +15,7 @@ image_credit_url: "https://unsplash.com/@ellyendeavours?utm_source=hobibul&utm_m
 subcategory: "ev-bitkileri"
 draft: "false"
 ---
-
-Ev bitkileri ağaç türleri, salonların köşelerini boşluktan kurtarmanın en doğal yoludur. Salonunda minik bir orman havası yaratmak isteyenler, koca yapraklı dev bitkilerle evlerini donatırken işe nereden başlayacağını merak eder. Geniş pencereli bir cepheye sahipsen ve oturma odan günün büyük bölümünde dolaylı güneş alıyorsa, [Ev Bitkileri](/kategori/bahce-bitki/ev-bitkileri/) koleksiyonundan seçeceğin odunsu gövdeli türler uzun yıllar boyunca seninle yaşayabilir. Bu bitkiler sadece birer yeşillik değil, adeta mekanın karakterini değiştiren canlı mobilyalardır.
+Ev bitkileri ağaç türleri, salonların köşelerini boşluktan kurtarmanın en doğal yoludur. Salonunda minik bir orman havası yaratmak isteyenler, koca yapraklı dev bitkilerle evlerini donatırken işe nereden başlayacağını merak eder. Geniş pencereli bir cepheye sahipsen ve oturma odan günün büyük bölümünde dolaylı güneş alıyorsa, [Ev Bitkileri](/kategori/bahce-bitki/ev-bitkileri/) koleksiyonundan seçeceğin odunsu gövdeli türler uzun yıllar boyunca seninle yaşayabilir. Bu bitkiler sadece birer yeşillik değil, adeta mekanın karakterini değiştiren canlı mobilyalardır. Aynı Ev Bitkileri işinin devamı [Hangi Türler Tehlikeli](/makale/ev-bitkileri-alerji-yapar-mi-hangi-turler-tehlikeli/) rehberinde.
 
 ## Temel Bilgiler
 
